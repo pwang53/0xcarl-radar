@@ -29,13 +29,17 @@
   .sweep{position:absolute;left:50%;top:50%;width:46%;height:2px;background:linear-gradient(90deg,transparent,var(--teal));transform-origin:0 50%;animation:sweep 7s linear infinite;opacity:.55}
   @keyframes sweep{from{transform:rotate(0)}to{transform:rotate(360deg)}}
   .blip{position:absolute;transform:translate(-50%,-50%);cursor:pointer;text-align:center;z-index:2}
-  .blip .ava{width:42px;height:42px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;background:#132636;border:2px solid var(--muted);color:var(--text)}
+  .blip .ava{overflow:hidden;width:42px;height:42px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;background:#132636;border:2px solid var(--muted);color:var(--text)}
   .blip.green .ava{border-color:var(--green);box-shadow:0 0 14px rgba(63,185,80,.55)}
   .blip.yellow .ava{border-color:var(--yellow);box-shadow:0 0 12px rgba(210,153,34,.45)}
   .blip.red .ava{border-color:#5b3a3a;color:#c9a3a3}
   .blip.sel .ava{border-color:var(--teal);box-shadow:0 0 18px rgba(45,212,191,.8)}
   .blip .lab{margin-top:3px;display:inline-block;background:rgba(7,16,24,.85);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:11px;white-space:nowrap}
   .blip .chain{font-size:10px;color:var(--muted)}
+  .ava img,.dava img,.mini img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+  .dava{width:46px;height:46px;border-radius:50%;overflow:hidden;background:#132636;border:2px solid var(--teal);display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+  .mini .n{display:flex;align-items:center;gap:8px}
+  .mini .thumb{width:26px;height:26px;border-radius:50%;overflow:hidden;background:#132636;display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex:none}
   .legend{color:var(--muted);font-size:11px;margin-top:8px}
   .detail .head{display:flex;justify-content:space-between;align-items:flex-start}
   .detail .name{font-size:22px;font-weight:800}
@@ -103,10 +107,10 @@
 </section>
 <footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
-let coins=[],chain='all',query='',sel=null,live={};
+let coins=[],chain='all',query='',sel=null,live={},liveImg={};
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
-async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0])live[c.contract]=pairs[0].marketCap||pairs[0].fdv;}catch(e){}}));render();}
+async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}}));render();}
 const tierOf=c=>c.verdict==='green'?'精选':c.verdict==='yellow'?'跟踪':'降温';
 const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 不买'};
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
@@ -135,14 +139,14 @@ function render(){
     const d=document.createElement('div');
     d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''}`;
     d.style.left=x+'%';d.style.top=y+'%';
-    const pc=pct(c);d.innerHTML=`<div class="ava">${esc((c.symbol||c.name).slice(0,2))}</div><span class="lab">${esc(c.name)} ${c.verdict==='red'?'◇':''}${pc!==null?' '+(pc>=0?'+':'')+pc.toFixed(0)+'%':''}</span><div class="chain">${esc(c.chain)}</div>`;
+    const pc=pct(c);d.innerHTML=`<div class="ava">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="" loading="lazy">`:esc((c.symbol||c.name).slice(0,2))}</div><span class="lab">${esc(c.name)} ${c.verdict==='red'?'◇':''}${pc!==null?' '+(pc>=0?'+':'')+pc.toFixed(0)+'%':''}</span><div class="chain">${esc(c.chain)}</div>`;
     d.onclick=()=>{sel=c.contract;render()};
     radar.appendChild(d);
   });
   const c=coins.find(x=>x.contract===sel);
   document.getElementById('detail').innerHTML=c?`
-    <div class="head"><div><div class="name">${esc(c.name)}</div>
-      <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div>
+    <div class="head"><div style="display:flex;gap:12px;align-items:center"><div class="dava">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="">`:esc((c.symbol||c.name).slice(0,2))}</div><div><div class="name">${esc(c.name)}</div>
+      <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div></div>
       <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
     <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span><span class="chip">${'⭐'.repeat(c.stars)}</span>
       <span class="chip">市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span></div>
@@ -167,7 +171,7 @@ function render(){
   `:'<div class="sub">暂无信号</div>';
   document.getElementById('recent').innerHTML=coins.map(c=>`
     <div class="mini ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
-      <div class="n">${esc(c.name)} · ${esc(c.chain)}</div>
+      <div class="n"><span class="thumb">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="" loading="lazy">`:esc((c.symbol||c.name).slice(0,1))}</span>${esc(c.name)} · ${esc(c.chain)}</div>
       <div class="m">${esc(c.posted_at)}<br>${'⭐'.repeat(c.stars)} 市值 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}</div>
     </div>`).join('');
 }
