@@ -6,115 +6,172 @@
 <meta name="robots" content="noindex, nofollow">
 <title>0xCARL 雷达捕获器</title>
 <style>
-  :root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--yellow:#d29922;--red:#f85149}
+  :root{--bg:#071018;--panel:#0b1620;--panel2:#0e1c28;--border:#1d3345;--teal:#2dd4bf;--text:#e6f2f0;--muted:#7d97a5;--gold:#f0b90b;--green:#3fb950;--yellow:#d29922;--red:#f85149;--sol:#a78bfa;--bsc:#f0b90b}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:16px;max-width:860px;margin:0 auto}
-  h1{font-size:22px;margin:8px 0 4px}
-  .sub{color:var(--muted);font-size:13px;margin-bottom:14px}
-  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
-  .stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
-  .stat b{display:block;font-size:20px;color:var(--text)}
-  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-  .filters button{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:13px}
-  .filters button.active{background:var(--accent);color:#000;border-color:var(--accent);font-weight:600}
-  .filters input{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;flex:1;min-width:140px}
-  .card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:12px}
-  .card.green{border-left-color:var(--green)} .card.yellow{border-left-color:var(--yellow)} .card.red{border-left-color:var(--red)}
-  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
-  .name{font-size:17px;font-weight:700}
-  .meta{color:var(--muted);font-size:12px;margin-top:2px}
-  .badge{font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
-  .badge.green{background:rgba(63,185,80,.15);color:var(--green)}
-  .badge.yellow{background:rgba(210,153,34,.15);color:var(--yellow)}
-  .badge.red{background:rgba(248,81,73,.15);color:var(--red)}
-  .row{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:10px 0;color:var(--muted)}
-  .row b{color:var(--text)}
-  .stars{color:var(--accent);letter-spacing:2px}
-  .sec{font-size:14px;line-height:1.65;margin:8px 0}
-  .sec .lab{color:var(--muted);font-size:12px;display:block}
-  .contract{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
-  .contract code{background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:12px;word-break:break-all;flex:1;min-width:200px}
-  .contract button,.contract a{background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:12px;cursor:pointer;text-decoration:none;white-space:nowrap}
-  .empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
-  footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0 8px;line-height:1.7}
+  body{background:radial-gradient(1000px 500px at 30% -10%,#0e2a33 0,var(--bg) 60%);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:14px;max-width:1240px;margin:0 auto}
+  header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  h1{font-size:20px;letter-spacing:1px}
+  h1 .dot{color:var(--teal)}
+  .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .pill{border:1px solid var(--teal);color:var(--teal);border-radius:8px;padding:6px 12px;font-size:12px;background:rgba(45,212,191,.08)}
+  input[type=search]{background:var(--panel);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:7px 12px;font-size:13px;width:190px}
+  .layout{display:grid;grid-template-columns:1.45fr 1fr;gap:14px}
+  @media(max-width:860px){.layout{grid-template-columns:1fr}}
+  .panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--border);border-radius:14px;padding:16px}
+  .panel h2{font-size:16px;margin-bottom:4px}
+  .sub{color:var(--muted);font-size:12px}
+  .tabs{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+  .tabs button{flex:1;min-width:90px;background:#0a141e;border:1px solid var(--border);color:var(--text);border-radius:9px;padding:8px;cursor:pointer;font-size:13px}
+  .tabs button.active{border-color:var(--teal);color:var(--teal);background:rgba(45,212,191,.07)}
+  .scanrow{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:6px}
+  .radar{position:relative;height:430px;overflow:hidden}
+  .radar svg{position:absolute;inset:0;width:100%;height:100%}
+  .sweep{position:absolute;left:50%;top:50%;width:46%;height:2px;background:linear-gradient(90deg,transparent,var(--teal));transform-origin:0 50%;animation:sweep 7s linear infinite;opacity:.55}
+  @keyframes sweep{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+  .blip{position:absolute;transform:translate(-50%,-50%);cursor:pointer;text-align:center;z-index:2}
+  .blip .ava{width:42px;height:42px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;background:#132636;border:2px solid var(--muted);color:var(--text)}
+  .blip.green .ava{border-color:var(--green);box-shadow:0 0 14px rgba(63,185,80,.55)}
+  .blip.yellow .ava{border-color:var(--yellow);box-shadow:0 0 12px rgba(210,153,34,.45)}
+  .blip.red .ava{border-color:#5b3a3a;color:#c9a3a3}
+  .blip.sel .ava{border-color:var(--teal);box-shadow:0 0 18px rgba(45,212,191,.8)}
+  .blip .lab{margin-top:3px;display:inline-block;background:rgba(7,16,24,.85);border:1px solid var(--border);border-radius:6px;padding:1px 7px;font-size:11px;white-space:nowrap}
+  .blip .chain{font-size:10px;color:var(--muted)}
+  .legend{color:var(--muted);font-size:11px;margin-top:8px}
+  .detail .head{display:flex;justify-content:space-between;align-items:flex-start}
+  .detail .name{font-size:22px;font-weight:800}
+  .score{font-size:34px;font-weight:800;color:var(--gold);line-height:1}
+  .score small{font-size:13px;color:var(--muted);font-weight:400}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+  .chip{border:1px solid var(--border);border-radius:7px;padding:3px 9px;font-size:11px;color:var(--muted)}
+  .contract{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 12px}
+  .contract code{color:var(--muted);font-size:12px;word-break:break-all;flex:1;min-width:160px}
+  .contract button,.contract a{background:#0a141e;border:1px solid var(--border);color:var(--text);border-radius:8px;padding:6px 12px;font-size:12px;cursor:pointer;text-decoration:none}
+  .contract a{border-color:var(--teal);color:var(--teal)}
+  .banner{border-radius:9px;padding:10px 12px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;margin-bottom:12px}
+  .banner.green{background:rgba(63,185,80,.14);color:var(--green)}
+  .banner.yellow{background:rgba(210,153,34,.14);color:var(--yellow)}
+  .banner.red{background:rgba(248,81,73,.12);color:var(--red)}
+  .box{border:1px solid var(--border);border-radius:11px;padding:12px 14px;margin-bottom:12px;background:rgba(45,212,191,.03)}
+  .box .lab{color:var(--teal);font-size:12px;margin-bottom:6px}
+  .box p{font-size:13.5px;line-height:1.7}
+  .bigpct{font-size:34px;font-weight:800;color:var(--teal)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12.5px;color:var(--muted)}
+  .grid2 b{color:var(--text);font-size:15px;display:block}
+  .sectabs{display:flex;gap:16px;border-bottom:1px solid var(--border);margin:14px 0 10px;font-size:13px;color:var(--muted)}
+  .sectabs span{padding-bottom:7px}
+  .sectabs .on{color:var(--teal);border-bottom:2px solid var(--teal)}
+  .recent{margin-top:14px}
+  .recent h3{font-size:15px;margin-bottom:4px}
+  .cards{display:flex;gap:10px;overflow-x:auto;padding:10px 2px}
+  .mini{min-width:190px;background:var(--panel);border:1px solid var(--border);border-radius:11px;padding:11px 13px;cursor:pointer}
+  .mini.sel{border-color:var(--teal)}
+  .mini .n{font-weight:700;font-size:14px}
+  .mini .m{color:var(--muted);font-size:11.5px;margin-top:3px;line-height:1.6}
+  footer{color:var(--muted);font-size:11.5px;text-align:center;margin:18px 0 6px;line-height:1.7}
 </style>
 </head>
 <body>
-<h1>📡 0xCARL 雷达捕获器</h1>
-<div class="sub" id="updated">加载中…</div>
-<div class="stats" id="stats"></div>
-<div class="filters">
-  <button data-f="all" class="active">全部</button>
-  <button data-f="today">今天</button>
-  <button data-f="green">🟢 可买</button>
-  <button data-f="yellow">🟡 等</button>
-  <button data-f="red">🔴 不买</button>
-  <button data-f="BSC">BSC</button>
-  <button data-f="Solana">Solana</button>
-  <input id="q" type="search" placeholder="搜币名 / 合约…">
+<header>
+  <h1><span class="dot">◉</span> 0xCARL 雷达捕获器</h1>
+  <div class="tools"><span class="pill">同名已折叠</span><input id="q" type="search" placeholder="搜索币名或合约"></div>
+</header>
+<div class="layout">
+  <section class="panel">
+    <h2>选标雷达</h2>
+    <div class="sub" id="tierline">加载中…</div>
+    <div class="tabs" id="chaintabs"></div>
+    <div class="scanrow"><span id="scancount"></span><span id="updated"></span></div>
+    <div class="radar" id="radar">
+      <svg viewBox="0 0 700 430" preserveAspectRatio="none">
+        <g fill="none" stroke="#1d4453" stroke-width="1">
+          <ellipse cx="350" cy="215" rx="335" ry="200"/><ellipse cx="350" cy="215" rx="268" ry="160"/>
+          <ellipse cx="350" cy="215" rx="201" ry="120"/><ellipse cx="350" cy="215" rx="134" ry="80"/>
+          <ellipse cx="350" cy="215" rx="67" ry="40"/>
+          <line x1="15" y1="215" x2="685" y2="215"/><line x1="350" y1="15" x2="350" y2="415"/>
+        </g>
+      </svg>
+      <div class="sweep"></div>
+    </div>
+    <div class="legend">实线 精选 · 虚线 降温 · ◇ 风险观察 · 越靠近中心星级越高 · 点币查看详情</div>
+  </section>
+  <section class="panel detail" id="detail"></section>
 </div>
-<div id="list"></div>
-<footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。<br>安全门未通过 = 不可买，不因星级高而放行。</footer>
+<section class="panel recent">
+  <h3>最近信号</h3>
+  <div class="sub">最新捕获在前 · 点选查看详情</div>
+  <div class="cards" id="recent"></div>
+</section>
+<footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
-let coins=[],filter='all',query='';
-const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等',red:'🔴 不买'};
+let coins=[],chain='all',query='',sel=null;
+const tierOf=c=>c.verdict==='green'?'精选':c.verdict==='yellow'?'跟踪':'降温';
+const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 不买'};
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function todayStr(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function hash(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return h}
+function visible(){return coins.filter(c=>(chain==='all'||c.chain===chain)&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
-  const t=todayStr();
-  const today=coins.filter(c=>c.posted_at.startsWith(t));
-  document.getElementById('stats').innerHTML=
-    `<div class="stat"><b>${today.length}</b>今日新合约</div>`+
-    `<div class="stat"><b>${coins.filter(c=>c.verdict==='green').length}</b>🟢 可买</div>`+
-    `<div class="stat"><b>${coins.filter(c=>c.verdict==='yellow').length}</b>🟡 等触发</div>`+
-    `<div class="stat"><b>${coins.filter(c=>c.safety.status==='blocked').length}</b>🚨 安全拦截</div>`+
-    `<div class="stat"><b>${coins.length}</b>累计收录</div>`;
-  let rows=coins.filter(c=>{
-    if(filter==='today'&&!c.posted_at.startsWith(t))return false;
-    if(['green','yellow','red'].includes(filter)&&c.verdict!==filter)return false;
-    if(['BSC','Solana'].includes(filter)&&c.chain!==filter)return false;
-    if(query&&!(c.name+c.symbol+c.contract).toLowerCase().includes(query))return false;
-    return true;
+  const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
+  document.getElementById('tierline').textContent=`精选 ${g} · 跟踪 ${y} · 降温 ${r}`;
+  const chains=['all',...new Set(coins.map(c=>c.chain))];
+  document.getElementById('chaintabs').innerHTML=chains.map(ch=>{
+    const n=ch==='all'?coins.length:coins.filter(c=>c.chain===ch).length;
+    const dot=ch==='Solana'?'🟣':ch==='BSC'?'🟡':ch==='all'?'':'🔵';
+    return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)} ${n}</button>`;
+  }).join('');
+  document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
+  const rows=visible();
+  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 显示 ${rows.length}`;
+  if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
+  const radar=document.getElementById('radar');
+  radar.querySelectorAll('.blip').forEach(e=>e.remove());
+  rows.forEach((c,i)=>{
+    const ang=(hash(c.contract)%360)*Math.PI/180;
+    const rad=0.16+(5-c.stars)*0.16+(hash(c.contract)%10)/90;
+    const x=50+Math.cos(ang)*rad*46,y=50+Math.sin(ang)*rad*42;
+    const d=document.createElement('div');
+    d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''}`;
+    d.style.left=x+'%';d.style.top=y+'%';
+    d.innerHTML=`<div class="ava">${esc((c.symbol||c.name).slice(0,2))}</div><span class="lab">${esc(c.name)} ${c.verdict==='red'?'◇':''}</span><div class="chain">${esc(c.chain)}</div>`;
+    d.onclick=()=>{sel=c.contract;render()};
+    radar.appendChild(d);
   });
-  document.getElementById('list').innerHTML=rows.length?rows.map(c=>`
-  <div class="card ${c.verdict}">
-    <div class="top">
-      <div><div class="name">${esc(c.name)} <span style="color:var(--muted);font-size:13px">${esc(c.symbol)}</span></div>
-      <div class="meta">${esc(c.chain)} · 捕获于 ${esc(c.posted_at)}</div></div>
-      <span class="badge ${c.verdict}">${verdictLabel[c.verdict]}</span>
-    </div>
-    <div class="row">
-      <span class="stars">${'⭐'.repeat(c.stars)}</span>
-      <span>市值 <b>${esc(c.mcap_label)}</b></span>
-      <span>${esc(c.tier)}</span>
-      <span>安全 ${safetyIcon[c.safety.status]||''} <b>${esc(c.safety.label)}</b></span>
-    </div>
-    <div class="row">
-      <span>📖叙事 <b>${c.scores.narrative}</b></span><span>🔥热度 <b>${c.scores.heat}</b></span>
-      <span>⏰时机 <b>${c.scores.timing}</b></span><span>🧩筹码 <b>${c.scores.chips}</b></span>
-      <span>加权 <b>${c.scores.weighted}</b></span>
-    </div>
-    <div class="sec"><span class="lab">📖 叙事</span>${esc(c.narrative)}</div>
-    <div class="sec"><span class="lab">🔮 预期</span>${esc(c.expectation)}</div>
-    <div class="sec"><span class="lab">👉 结论</span>${esc(c.verdict_text)}</div>
-    ${c.trigger?`<div class="sec"><span class="lab">🎯 重新评估触发</span>${esc(c.trigger)}</div>`:''}
+  const c=coins.find(x=>x.contract===sel);
+  document.getElementById('detail').innerHTML=c?`
+    <div class="head"><div><div class="name">${esc(c.name)}</div>
+      <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div>
+      <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
+    <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span><span class="chip">${'⭐'.repeat(c.stars)}</span>
+      <span class="chip">市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span></div>
     <div class="contract"><code>${esc(c.contract)}</code>
       <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制'">复制合约</button>
-      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener</a>
+      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a></div>
+    <div class="banner ${c.verdict}"><span>${tierOf(c)} · ${verdictLabel[c.verdict]}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
+    <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
+    <div class="box"><div class="lab">首扫市值</div>
+      <div class="bigpct">${esc(c.mcap_label)}</div>
+      <p style="color:var(--muted);font-size:12px">${esc(c.posted_at)} 捕获评级时市值 · ${esc(c.tier)}</p></div>
+    <div class="grid2">
+      <div>📖 叙事<b>${c.scores.narrative}</b></div><div>🔥 热度<b>${c.scores.heat}</b></div>
+      <div>⏰ 时机<b>${c.scores.timing}</b></div><div>🧩 筹码<b>${c.scores.chips}</b></div>
     </div>
-  </div>`).join(''):'<div class="empty">没有符合条件的合约</div>';
+    <div class="sectabs"><span class="on">概览</span><span>预期</span><span>触发条件</span></div>
+    <div class="box"><div class="lab">🔮 预期</div><p>${esc(c.expectation)}</p></div>
+    <div class="box"><div class="lab">👉 结论</div><p>${esc(c.verdict_text)}</p>
+      ${c.trigger?`<p style="margin-top:6px;color:var(--muted)">🎯 ${esc(c.trigger)}</p>`:''}</div>
+  `:'<div class="sub">暂无信号</div>';
+  document.getElementById('recent').innerHTML=coins.map(c=>`
+    <div class="mini ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
+      <div class="n">${esc(c.name)} · ${esc(c.chain)}</div>
+      <div class="m">${esc(c.posted_at)}<br>${'⭐'.repeat(c.stars)} 市值 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}</div>
+    </div>`).join('');
 }
-document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));
-  b.classList.add('active');filter=b.dataset.f;render();
-});
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=d.coins||[];
-  document.getElementById('updated').textContent='最后更新 '+d.updated_at+' · 新捕获合约自动评级上榜';
+  document.getElementById('updated').textContent='更新 '+d.updated_at;
   render();
-}).catch(()=>{document.getElementById('updated').textContent='数据加载失败，请刷新';});
+}).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
 </body>
 </html>
