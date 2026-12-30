@@ -782,26 +782,31 @@
    "first_mcap_usd": 71239,
    "mcap_label": "$71K",
    "name": "Kadro Liquidity",
-   "narrative": "X Layer 上 Uniswap v4 单币流动性池概念：只存一种代币选池形，项目方称 25% 手续费回购销毁 KADRO，12月27日上线。刚被点火：1h +206%、24h +2096%，1h 量约 $50K 接近市值本身，持有人约 201、流动性约 $18.7K，买卖税约 2.5%/2.5%。Top10 约 43%（含黑洞 7.9% 与合约地址 13.5%）、Top50 约 84%，筹码偏集中，5 个钱包浮盈 5 倍以上。Ave 无 mint/黑名单/外部调用标记，但 GoPlus 未能复核（X Layer 查询失败）、LP 锁定 0%，安全门未过。",
+   "narrative": "X Layer 上 Uniswap v4 单币流动性池概念：只存一种代币选池形，项目方称 25% 手续费回购销毁 KADRO，12月27日上线。刚被点火：1h +206%、24h +2096%，1h 量约 $50K 接近市值本身，持有人约 201、流动性约 $18.7K，买卖税约 2.5%/2.5%。Top10 约 43%（含黑洞 7.9% 与合约地址 13.5%）、Top50 约 84%，筹码偏集中，5 个钱包浮盈 5 倍以上。Ave 无 mint/黑名单/外部调用标记，但 GoPlus 未能复核（X Layer 查询失败）、LP 锁定 0%，安全门未过。 双群共振复评（12-30 14:40）：明明14:30在钻在OK再发同一合约，与CrazyDAO形成🔥双群共振；市值约$149K站上地板，holders约328、流动性约$28K，1h +9.8%、1h量约$11.5K。热度有延续，但24h涨幅已超100倍，追高风险主导。",
    "posted_at": "2026-12-29 23:57",
    "safety": {
-    "label": "未完全验证=暂不可买",
-    "status": "blocked"
+    "status": "blocked",
+    "label": "⚠️未完全验证=暂不可买：Ave风险分55、LP锁定0%，GoPlus未能复核（X Layer查询失败）；安全门未过。"
    },
    "scores": {
-    "chips": 4,
-    "heat": 7,
     "narrative": 5,
-    "timing": 2.5,
-    "weighted": 4.9
+    "heat": 7,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.95
    },
    "stars": 2,
    "symbol": "KADRO",
-   "tier": "地板下（<$120K）",
-   "trigger": "市值站稳 $120K 上方 + 回踩企稳不破前低 + GoPlus/LP 安全复核通过，再重新评估；跌回 $30K 下放弃。",
+   "tier": "早期（$120K–$500K）",
+   "trigger": "现价不追。等回踩$90K–$110K企稳不破前低、量能不散且GoPlus/LP安全复核通过再重评；或放量站稳$220K上方且holders持续创新高再看。跌回$60K下放弃。",
    "verdict": "red",
-   "verdict_text": "不买：市值在 $120K 地板下 + 24h 已涨 20 倍多追高 + 安全未完全验证。",
-   "resonance": true
+   "verdict_text": "不买（🔥双群共振复评）：12-30 14:30 明明在钻在OK再发，与CrazyDAO形成双群共振；14:40复核市值约$149K，已站上$120K地板、较首扫$71,239约+109%，holders约328、流动性约$28K、1h +9.8%/量约$11.5K。但24h已+10,508%，位置极高，且LP锁定0%、安全门仍未完全验证，共振只证明中文群注意力，不构成追高理由。",
+   "resonance": true,
+   "sender": "明明",
+   "sources": [
+    "CrazyDAO",
+    "钻在OK"
+   ]
   },
   {
    "chain": "Solana",
@@ -1925,6 +1930,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 14:11",
+ "updated_at": "2026-12-30 14:40",
  "price_updated_at": "2026-12-30 14:40 CST"
 }
