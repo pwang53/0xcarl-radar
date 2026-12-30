@@ -243,6 +243,7 @@ const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function hash(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return h}
+function recentOnly(list){const cut=Date.now()-7*864e5;return (list||[]).filter(c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));return isNaN(t)||t>=cut;});}
 function visible(){return coins.filter(c=>(chain==='all'||c.chain===chain)&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
   const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
@@ -354,9 +355,9 @@ function render(){
 }
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
-  coins=d.coins||[];
+  coins=recentOnly(d.coins);
   document.getElementById('updated').textContent='更新 '+d.updated_at;
-  render();loadLive();setInterval(loadLive,20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();if(JSON.stringify(d.coins)!==JSON.stringify(coins)){coins=d.coins;document.getElementById('updated').textContent='更新 '+d.updated_at;render();loadLive();}}catch(e){}},60000);
+  render();loadLive();setInterval(loadLive,20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();if(JSON.stringify(recentOnly(d.coins))!==JSON.stringify(coins)){coins=recentOnly(d.coins);document.getElementById('updated').textContent='更新 '+d.updated_at;render();loadLive();}}catch(e){}},60000);
 }).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
 </body>
