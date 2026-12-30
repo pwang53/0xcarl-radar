@@ -1,0 +1,47 @@
+name: price-snapshot
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Update live mcap
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, time
+          d = json.load(open('data.json'))
+          nets = {'BSC':'bsc','Solana':'solana','Base':'base','Ethereum':'eth'}
+          by = {}
+          for c in d['coins']:
+              n = nets.get(c['chain'])
+              if n: by.setdefault(n, []).append(c)
+          for n, lst in by.items():
+              for i in range(0, len(lst), 30):
+                  chunk = lst[i:i+30]
+                  url = f"https://api.geckoterminal.com/api/v2/networks/{n}/tokens/multi/" + ','.join(c['contract'] for c in chunk)
+                  try:
+                      data = json.load(urllib.request.urlopen(url, timeout=15))
+                      for t in data.get('data') or []:
+                          a = t['attributes']; fdv = float(a.get('fdv_usd') or a.get('market_cap_usd') or 0)
+                          for c in chunk:
+                              if c['contract'].lower() == (a.get('address') or '').lower() and fdv > 0:
+                                  c['live_mcap_usd'] = round(fdv)
+                  except Exception as e:
+                      print(n, e)
+                  time.sleep(1)
+          json.dump(d, open('data.json','w'), ensure_ascii=False, indent=1)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "price-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Price snapshot"
+          git push
