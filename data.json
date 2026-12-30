@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "Gamma Liquidity",
+   "symbol": "GAMMA",
+   "chain": "X Layer",
+   "contract": "0xc93544d6a2718d01b877cdcbc335ea497161e7a2",
+   "posted_at": "2026-12-30 15:59",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/hc4b71fd76ac6681eab5f7caa8f6d33d2",
+   "mcap_label": "$53K",
+   "first_mcap_usd": 53158,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：首扫市值约$53,158，远在$120K地板下。今日14:25 CST才创建（xeno.cash发行），1h已+390%、5分钟+122%后1分钟-13.7%，距约$84K高点已回落约37%；1h量约$68.4K超过市值、5分钟量约$47.0K接近市值，垂直拉升+机器人对冲刷量特征重。安全未完全验证（貔貅状态未知、LP锁定0%、主池买卖税各约2.5%、Ave风险分80/分析风险分55），现价不碰、不追。",
+   "narrative": "X Layer（xeno.cash发行、Uniswap v4 GAMMA/WOKB池）上的Gamma Liquidity，2026-12-30 14:25 CST创建，CrazyDAO的哎于15:59发出。项目自称X Layer去中心化交易与流动性基础设施：换币、建池、提供流动性赚手续费，挂@gamma_liquidity推特与gammaliquidity.online官网；但Ave摘要指出目前只有项目方账号在发介绍、社区无持续传播的核心账号，且Gamma同名项目/工具极多、公开信息稀少，产品与代币权益均未独立核实。16:00首扫市值约$53,158、流动性约$16.5K、holders约301，1h量约$68.4K（买卖532/379笔）、5分钟量约$47.0K，量能远超市值属刷量式垂直行情；Top1约18.6%为合约地址（疑似池子/发行合约），Top10合计约41.7%筹码偏集中。",
+   "expectation": "弱预期：赌Gamma Liquidity真在X Layer做起DEX/流动性产品并带来代币需求，但无明确催化剂日期、产品未核实、同名混淆严重，偏纯小盘热度。",
+   "trigger": "无，不跟踪；若站稳$120K地板上、量能回归正常且产品/安全核实通过再重评。",
+   "safety": {
+    "label": "未完全验证=暂不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 6,
+    "timing": 2,
+    "chips": 4,
+    "weighted": 4.1
+   }
+  },
+  {
    "name": "Chess Perps",
    "symbol": "CHESS",
    "chain": "X Layer",
@@ -2005,6 +2038,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 15:40",
+ "updated_at": "2026-12-30 16:00",
  "price_updated_at": "2026-12-30 16:00 CST"
 }
