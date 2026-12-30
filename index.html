@@ -236,7 +236,7 @@
 </section>
 </div>
 <div class="actionbar" id="actionbar"></div>
-<footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
+<footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},onlyAction=false,listMode='recent',radarFilter='all',radarSig='';
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
@@ -274,7 +274,7 @@ function render(){
       const tier=mcap>=5e5&&mcap<=5e6?18:mcap>=1.2e5?14:mcap>=5e4?7:0;
       return fresh+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
     const rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,17);
-  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+结论+市值档+共振综合排）`;
+  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+市值档+共振综合排）`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   const sig=rows.map(c=>c.contract).join('|')+chain+radarFilter;
