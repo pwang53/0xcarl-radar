@@ -254,8 +254,9 @@ function render(){
     return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)} ${n}</button>`;
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
-  const rows=visible();
-  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 显示 ${rows.length}`;
+  const allRows=visible();
+  const rows=[...allRows].sort((a,b)=>(b.verdict!=='red')-(a.verdict!=='red')||b.stars-a.stars).slice(0,18);
+  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（优先可行动+高星）`;
   if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
