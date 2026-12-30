@@ -200,7 +200,6 @@
 <section class="panel recent side">
   <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
   <div class="sub" id="list-sub">最新捕获在前 · 点选查看详情</div>
-  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false,listMode='recent',radarFilter='all',radarSig='';render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
   <div class="rows" id="recent"></div>
 </section>
 <div class="col">
@@ -259,7 +258,7 @@ function render(){
     return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)} ${n}</button>`;
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
-  const rf=[['all','全部'],['action','🟢🟡 可行动'],['res','🔥 共振'],['fresh','🕐 1小时内']];
+  const rf=[['all','全部'],['res','🔥 共振'],['fresh','🕐 1小时内']];
   document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
   const allRows=visible().filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
@@ -340,8 +339,6 @@ function render(){
     <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
     <div class="dcard" ${pick(best)}><div class="t">👑 首扫涨幅王</div><div class="v" style="color:var(--mint)">${best?(pct(best)>=0?'+':'')+pct(best).toFixed(0)+'%':'—'}</div><div class="s">${best?esc(best.name)+' · 现 '+fmtMcap(live[best.contract]):'加载中'}</div></div>
     <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
-  document.getElementById('f-all').className=onlyAction?'':'active';
-  document.getElementById('f-act').className=onlyAction?'active':'';
 
   document.getElementById('actionbar').innerHTML=c?`
     <div class="who"><b>${esc(c.name)}</b><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
@@ -350,10 +347,10 @@ function render(){
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
   document.getElementById('list-sub').textContent=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 每 20 秒实时更新';
-  document.getElementById('f-all').parentElement.style.display=listMode==='recent'?'flex':'none';
+  
   const listCoins=listMode==='board'
     ? [...coins].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9))
-    : coins.filter(c=>!onlyAction||c.verdict!=='red');
+    : coins;
   document.getElementById('recent').innerHTML=listCoins.map((c,i)=>{
     const pc=pct(c);
     return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
