@@ -304,7 +304,7 @@ function render(){
     <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
     <div class="box"><div class="lab">首扫至今 · 市值</div>
       ${pct(c)!==null?`<div class="bigpct" style="color:${pct(c)>=0?'var(--mint)':'#ff8a80'}">${pct(c)>=0?'+':''}${pct(c).toFixed(2)}%</div>
-      <p style="font-size:13px">首扫 ${esc(c.mcap_label)} → 现 ${fmtMcap(live[c.contract])}</p>`
+      <p style="font-size:14px">首扫市值 <b>${esc(c.mcap_label)}</b> → 现市值 <b>${fmtMcap(live[c.contract])}</b></p>`
       :`<div class="bigpct">${esc(c.mcap_label)}</div><p style="color:var(--muted);font-size:12px">实时市值加载中或暂无交易对数据</p>`}
       <p style="color:var(--muted);font-size:12px;margin-top:4px">${esc(c.posted_at)} 捕获 · ${esc(c.tier)} · 每 20 秒自动刷新</p></div>
     <div class="grid2">
@@ -348,8 +348,8 @@ function render(){
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
       <div class="info"><div class="n">${esc(c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
-        ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · ${esc(c.mcap_label)}${live[c.contract]?' → '+fmtMcap(live[c.contract]):''}`
-        : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} 首扫 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
+        ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫市值 ${esc(c.mcap_label)}${live[c.contract]?' → 现市值 '+fmtMcap(live[c.contract]):''}`
+        : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
       <div class="chg"><b style="font-size:${listMode==='board'?'18':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
     </div>`}).join('');
 }
