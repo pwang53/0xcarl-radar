@@ -271,6 +271,7 @@
   @media(max-width:820px){.sweep,.afterglow{display:none!important}.blip{will-change:auto}}
 .copyic{background:none!important;border:none!important;box-shadow:none!important;color:var(--muted);font-size:13px;padding:0 2px!important;cursor:pointer;vertical-align:middle}
 #actionbar .xbtn{background:#000!important;color:#fff!important;border:1px solid #333!important}
+.icbtn{width:30px;height:30px;padding:0!important;display:inline-flex;align-items:center;justify-content:center;border-radius:9px;font-size:14px;font-weight:700}
 </style>
 </head>
 <body data-mtab="list">
@@ -423,8 +424,10 @@ function render(){
         <button class="mini-btn" style="flex:none;padding:5px 9px" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button>
       </span></div>
       <div><span>外链</span><span style="display:flex;gap:8px">
-        <a class="mini-btn" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
-        <a class="mini-btn" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>
+        <a class="mini-btn icbtn" title="X 搜索" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener">𝕏</a>
+        <a class="mini-btn icbtn" title="GMGN" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">G</a>
+        <a class="mini-btn icbtn" title="FOMO" href="https://fomo.family/" target="_blank" rel="noopener">F</a>
+        <a class="mini-btn icbtn" title="DexScreener" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">D</a>
       </span></div>
     </div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
