@@ -298,7 +298,7 @@
 </section>
 </div>
 <div class="actionbar" id="actionbar"></div>
-<footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值为价格快照，每 2 分钟更新一次；长时间无新币时评级时间不变属正常。</footer>
+<footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值为价格快照，每 10 分钟更新一次；长时间无新币时评级时间不变属正常。</footer>
 <script>
 function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
 function pickCoin(ct){sel=ct;render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
@@ -417,7 +417,7 @@ function render(){
       ${pct(c)!==null?`<div class="bigpct" style="color:${pct(c)>=0?'var(--mint)':'#ff8a80'}">${pct(c)>=0?'+':''}${pct(c).toFixed(2)}%</div>
       <p style="font-size:14px">首扫市值 <b>${c.first_mcap_usd?fmtMcap(c.first_mcap_usd):esc(c.mcap_label)}</b> → 现市值 <b>${fmtMcap(live[c.contract])}</b></p>`
       :`<div class="bigpct">${esc(c.mcap_label)}</div><p style="color:var(--muted);font-size:12px">实时市值加载中或暂无交易对数据</p>`}
-      <p style="color:var(--muted);font-size:12px;margin-top:4px">${esc(c.posted_at)} 捕获 · ${esc(c.tier)} · 价格快照每 2 分钟更新</p></div>
+      <p style="color:var(--muted);font-size:12px;margin-top:4px">${esc(c.posted_at)} 捕获 · ${esc(c.tier)} · 价格快照每 10 分钟更新</p></div>
     <div class="box"><div class="lab">👀 观察点</div>${c.trigger?`<p style="margin-top:6px;color:var(--muted)">🎯 ${esc(c.trigger)}</p>`:''}</div>
     <div class="grid2">
       <div>📖 叙事<b>${c.scores.narrative}</b><div class="bar"><i style="width:${c.scores.narrative*10}%"></i></div></div>
@@ -447,7 +447,7 @@ function render(){
     <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
-  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 2 分钟更新')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 2 分钟更新';
+  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新';
   
   const searched=coins.filter(c=>showDead||!isDead(c)).filter(c=>!query||(c.name+c.symbol+c.contract+(c.sender||'')).toLowerCase().includes(query));
   const listCoins=listMode==='board'
