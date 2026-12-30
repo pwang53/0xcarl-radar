@@ -1,6 +1,138 @@
 {
  "coins": [
   {
+   "name": "Market Maker",
+   "symbol": "MM",
+   "chain": "Solana",
+   "contract": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+   "posted_at": "2026-12-30 08:02",
+   "sender": "Bysub",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$166K",
+   "first_mcap_usd": 165934,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：机制叙事有记忆点且热度极高，但创建约2小时已涨约5倍、1h约+103%，现在追是急拉接力；等回踩企稳或放量站稳更高位再评估。",
+   "narrative": "Solana pump.fun盘，12-30 07:17创建，CrazyDAO的Bysub 08:02发出。叙事是“Mr. Market只买不卖”：项目方称用交易创作者费持续买入$MM并锁到2126年，官网mmarket.fun与X账号@mmarketpf反复展示买入/锁仓记录，机制本身就是传播点。首扫市值约$166K（盘中曾约$181K），流动性约$27K，持有人约1,534，1h量约$348K（约为市值2倍）、1h约+103%，创建以来约+525%，热度在同批里最高。筹码Top10约32.3%（含约8.2%疑似池子），但多名早期持有人浮盈约10–17倍，急拉后止盈抛压大；同名$MM/$MMM合约不少，认准本合约。锁仓到2126年的说法尚未独立链上核实。",
+   "expectation": "中等预期：赌“永不卖出+创作者费回购锁仓”机制被Solana社区持续传播、锁仓记录不断更新形成飞轮；无明确催化剂日期，若锁仓只是话术或热度退潮，回撤会很快。",
+   "trigger": "回踩$90K–$120K缩量企稳、且锁仓/买入记录仍在持续更新再评估；或放量突破并站稳$300K上方、流动性同步增厚再看第二波。急拉中不追，跌破$70K且量能萎缩则放弃。",
+   "safety": {
+    "status": "ok",
+    "label": "GoPlus通过：mint/freeze权限无标记，买/卖税0%，卖出正常；但“锁到2126年”未独立核实，早期持有人浮盈高是主要抛压风险"
+   },
+   "scores": {
+    "narrative": 6.5,
+    "heat": 9,
+    "timing": 3,
+    "chips": 5,
+    "weighted": 6.2
+   },
+   "image": "https://www.iconaves.com/ipfs/solana/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump_888.webp"
+  },
+  {
+   "name": "QFUN",
+   "symbol": "QFUN",
+   "chain": "X Layer",
+   "contract": "0xe2ad150705fb72e3ba0d58bb52f1fb2c0bcb1111",
+   "posted_at": "2026-12-30 06:41",
+   "sender": "Sharky。💋",
+   "sources": [
+    "钻在OK"
+   ],
+   "resonance": false,
+   "mcap_label": "$11K",
+   "first_mcap_usd": 10626,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：市值约$11K远在$120K地板下，1h约-48%、24h约-72%正在崩，叙事未验证且同名仿盘多。",
+   "narrative": "X Layer盘，12-30约06:36创建，钻在OK的Sharky。💋 06:41发出。社区说法是“X Layer上的量子交易终端/较早的量子概念”，但未见统一官方账号持续说明，传播帖还混着量子猫、抗量子与Solana版QFUN，同名仿盘至少4个。首扫市值约$10,626，流动性约$8.6K，持有人约185，1h约-48%、24h约-72%，24h量约$159K是市值约15倍，属于冲高后快速出货段。Top10约45.4%（含约28.3%池子）。中文/量子叙事不在BSC，按规则也不做。",
+   "expectation": "无明确预期：量子概念只是蹭热度说法，无官方产品、催化剂或持续传播证据，纯热度且已退潮。",
+   "trigger": "不设买入触发；除非出现可验证官方叙事并重新放量站上$120K地板，再重新评级。",
+   "safety": {
+    "status": "blocked",
+    "label": "X Layer安全未完全验证=暂不可买；Ave风险分40，LP锁定0%"
+   },
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 2,
+    "chips": 3,
+    "weighted": 2.8
+   },
+   "image": ""
+  },
+  {
+   "name": "OK宝藏",
+   "symbol": "OK宝藏",
+   "chain": "X Layer",
+   "contract": "0xa790690d6aea3bb486f75ffbb83f99f904617777",
+   "posted_at": "2026-12-30 06:34",
+   "sender": "Sharky。💋",
+   "sources": [
+    "钻在OK"
+   ],
+   "resonance": false,
+   "mcap_label": "$13K",
+   "first_mcap_usd": 13356,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：市值约$13K远在地板下且1h约-73%崩盘中，中文叙事不在BSC，解题奖池玩法撑不起币价。",
+   "narrative": "X Layer x.flap.sh盘，12-30 06:28创建，钻在OK的Sharky。💋 06:34发出。项目方自称“首个抗量子宝藏”：部署者阿超放入10枚OKB做奖池，邀请人类和AI解题、答对拿走奖池，提交答案还要付少量OKB进池，有官网okbaozang.com和X帖。玩法有话题但本质是解题奖池，币本身没有持续价值捕获。首扫市值约$13,356，流动性约$8.7K，持有人约197，1h约-73%、24h约-48%，1h量约$69K为市值约5倍，买卖笔数接近1:1，属于冲高后对倒出货。Top10约42.1%（含约14.8%池子），买/卖税各1%。",
+   "expectation": "无明确预期：赌点只有解题热度或大V挑战AI的传播，无催化剂日期；奖池被拿走或热度过后币价缺乏支撑。",
+   "trigger": "不设买入触发；除非玩法出现持续传播并放量站上$120K地板，再重新评级。",
+   "safety": {
+    "status": "blocked",
+    "label": "X Layer安全未完全验证=暂不可买；买/卖税各1%，LP锁定0%"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 4,
+    "timing": 2,
+    "chips": 3,
+    "weighted": 3.5
+   },
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreibq3g5d6owwg5tczqnqdbmasdchiof3ukx6pv6g4w425rhwhagxwa"
+  },
+  {
+   "name": "灭霸",
+   "symbol": "灭霸",
+   "chain": "BSC",
+   "contract": "0xb797e101b46961ce340b5ed03d5523fb39957777",
+   "posted_at": "2026-12-30 05:56",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$187K",
+   "first_mcap_usd": 187010,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：中文灭霸梗在BSC链上对路、市值在早期档，但1h量已萎缩到约$3.6K，现在买是接冷却中的盘；等回踩企稳或量能回来再评估。",
+   "narrative": "BSC flap.sh盘，CrazyDAO的哎 05:56发出。叙事源于中国互联网“灭霸”衍生梗/抖音AI灭霸视频占屏，项目方主打“最纯正的灭霸meme”，主要由账号@quyin535731传播，社区围绕抖音视频、漫威角色和中文梗扩散；搜索里还混有“灭建国”等不同代币。注意合约创建于11-29，是老盘被重新点火，不是新盘。首扫市值约$187K，流动性约$41K，持有人约339，24h约+58%、24h量约$228K，但1h约-4.7%且1h量只有约$3.6K（约市值2%），热度正在冷却。筹码Top10约34.5%（含约12%池子），真实大户占比不高。卖出税1%。",
+   "expectation": "弱预期：赌抖音灭霸梗热度继续扩散、中文meme板块轮动带量；无明确催化剂日期，梗热度退潮则老盘容易阴跌，纯热度C档逻辑。",
+   "trigger": "回踩$120K–$150K缩量企稳、且抖音/X传播与量能回暖（1h量回到$15K以上并站稳$180K）再评估；跌破$100K且无量则放弃。冷却中不接。",
+   "safety": {
+    "status": "blocked",
+    "label": "GoPlus谨慎：无貔貅/增发/代理/黑名单标记，卖出税约1%，但LP锁定0%未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 5.5,
+    "heat": 5,
+    "timing": 4.5,
+    "chips": 5,
+    "weighted": 5.1
+   },
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiervviqne5z2daki4l5ojt2lhkwzf7oyy4fngdieyi55jvx6vh4yi"
+  },
+  {
    "name": "Blood Client",
    "symbol": "BLOOD",
    "chain": "Solana",
@@ -157,19 +289,19 @@
   {
    "stars": 2,
    "verdict": "red",
-   "narrative": "X Layer 上的 Xeno（xeno.cash），12-30 00:46 双群再次共振。Ave市值约$599K（首扫$664K，约-10%），持有人约795（首扫777），1h +12.6%、1h量约$94K（约市值16%）、24h量约$423K，但24h涨幅已约+1263%，属大涨后高位震荡。合约固定供应10亿、无税无黑名单无暂停；但主池是带未开源 hooks 的 Uniswap V4 池，hooks可改费率甚至拦截转账，LP锁定0%，Ave风险分55。叙事来源与传播面仍未验证。",
-   "expectation": "无明确预期：只有官网链接，未见持续传播或催化剂，纯热度；双群共振只是热度信号，不构成预期。",
-   "trigger": "叙事来源验证清楚 + hooks风险复核通过 + 回踩企稳（如$350K–$450K缩量止跌）后再重新评估；高位放量冲高不追。",
-   "verdict_text": "不买：双群再次共振、量能回暖，但24h已涨约13倍、叙事仍未验证且V4 hooks风险未解，现在追是高位接力。",
+   "narrative": "X Layer上的Xeno（xeno.cash），12-30 07:53被CrazyDAO+选53+钻在OK三群共振（发送者明明），重评：Ave市值约$516K（首扫$664K，约-22%），持有人约881，1h约-20.9%、1h量约$16K，24h仍约+780%、24h量约$631K，属大涨后回落段。社区把XENO包装成外星人主题+挖矿/社区奖励+X Layer代币发射台，@XenoDotCash等账号在推，但帖子混着Solana、Robinhood Chain等不同说法，叙事来源仍混杂。主池是带未开源hooks的Uniswap V4池，hooks可改费率甚至拦截转账，LP锁定0%。Top10约28.5%（含约5.6%黑洞地址）。",
+   "expectation": "无明确预期：发射台/挖矿说法未见可验证产品进展与催化剂日期，三群共振只是热度信号，不构成预期。",
+   "trigger": "叙事来源验证清楚 + hooks风险复核通过 + 回踩$300K–$400K缩量止跌后再重新评估；共振冲高不追。",
+   "verdict_text": "不买：三群共振只是热度信号，市值约$516K仍在首扫$664K下方、1h约-21%，叙事混杂且V4 hooks风险未解，高位不接。",
    "safety": {
     "status": "blocked",
-    "label": "V4 hooks未开源，未完全验证=暂不可买"
+    "label": "V4 hooks未开源，LP锁定0%，未完全验证=暂不可买"
    },
    "scores": {
     "narrative": 4,
-    "heat": 6.5,
-    "timing": 2.5,
-    "chips": 4,
+    "heat": 5.5,
+    "timing": 3,
+    "chips": 4.5,
     "weighted": 4.3
    },
    "name": "Xeno",
@@ -181,7 +313,13 @@
    "first_mcap_usd": 664238,
    "tier": "主档（$500K–$5M）",
    "resonance": true,
-   "image": "https://www.iconaves.com/token_icon/xlayer/0x69d144e18322b8e128c881f0947c76d4001fc9e9_1798598598.webp"
+   "image": "https://www.iconaves.com/token_icon/xlayer/0x69d144e18322b8e128c881f0947c76d4001fc9e9_1798598598.webp",
+   "sources": [
+    "CrazyDAO",
+    "选53",
+    "钻在OK"
+   ],
+   "sender": "明明"
   },
   {
    "name": "Wrapped TAO",
@@ -1493,6 +1631,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 03:21 CST",
+ "updated_at": "2026-12-30 09:09 CST",
  "price_updated_at": "2026-12-30 09:00 CST"
 }
