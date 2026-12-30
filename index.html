@@ -110,7 +110,7 @@
 let coins=[],chain='all',query='',sel=null,live={},liveImg={};
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
-async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}}));render();}
+async function loadLive(){const el=document.getElementById('scancount');await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}}));render();const t=new Date();document.getElementById('scancount').textContent+=` · 价格 ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} 更新`;}
 const tierOf=c=>c.verdict==='green'?'精选':c.verdict==='yellow'?'跟踪':'降温';
 const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 不买'};
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
@@ -179,7 +179,7 @@ document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=d.coins||[];
   document.getElementById('updated').textContent='更新 '+d.updated_at;
-  render();loadLive();
+  render();loadLive();setInterval(loadLive,20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();if(JSON.stringify(d.coins)!==JSON.stringify(coins)){coins=d.coins;document.getElementById('updated').textContent='更新 '+d.updated_at;render();loadLive();}}catch(e){}},60000);
 }).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
 </body>
