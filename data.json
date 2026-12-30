@@ -1,199 +1,1348 @@
 {
-  "coins": [
-    {
-      "chain": "Base",
-      "contract": "0xbf8e8f0e8866a7052f948c16508644347c57aba3",
-      "expectation": "预期在开源自主 agent 框架（已更名 Diel Cloud）用户与手续费增长、费用回流 $AEON 回购，以及 AI agent 赛道再起时被当作 Base 上的老牌标的重新定价；没有明确催化剂日期，属产品增长型预期，兑现慢。",
-      "first_mcap_usd": 4987100,
-      "image": "https://www.iconaves.com/ipfs/base/0xbf8e8f0e8866a7052f948c16508644347c57aba3_888_20261127180200.webp",
-      "mcap_label": "$4.99M",
-      "name": "aeon",
-      "narrative": "Base 上的开源自主 AI agent 框架代币：agent 跑在用户自己的 GitHub Actions 里、按技能文件定时干活并自检自修，2026年3月10日经 Bankr 公平发射、无团队/投资人分配，12月14日框架更名为 Diel Cloud、Aeon 转为公司名。项目方 12月28日发了年度回顾（称获 NVIDIA/Tencent/Apache 安全致谢、Google/Stripe 漏洞赏金），12月29日市值从一周横盘的约 $3.9M 拉到约 $4.99M，24h +31%，但 24h 量只有约 $167K（约市值 3.4%）、1h 量约 $7K，拉升量能薄。持有人约 9,600，流动性约 $584K（DexScreener 主池）；Top10 约 38%（Top1 21.2% 与 Top2 6.7% 均为合约地址，含 UniV4 池子），无早期暴利钱包。GoPlus：开源、非貔貅、买卖税 0、无黑名单/外部调用；但合约保留 owner 按年通胀铸币（有上限、铸给 owner）与 lockPool 锁池权限，中心化权限需知晓。",
-      "posted_at": "2026-12-30 00:25",
-      "safety": {
-        "label": "安全复核通过（有 owner 通胀/锁池权限）",
-        "status": "ok"
-      },
-      "scores": {
-        "chips": 6,
-        "heat": 4,
-        "narrative": 7,
-        "timing": 3,
-        "weighted": 5.3
-      },
-      "stars": 3,
-      "symbol": "AEON",
-      "tier": "主档上沿（$500K–$5M）",
-      "trigger": "回踩 $3.8M–$4.0M 一周平台企稳不破、量能不枯再评估；或放量突破 14 日高点约 $5.7M 并站稳。现价在拉升后高位不追。",
-      "verdict": "yellow",
-      "verdict_text": "等触发：真产品叙事、安全过关，但一周横盘后单日拉 31% 到 $4.99M 且量薄，位置不好，等回踩平台或放量突破确认。"
-    },
-    {
-      "chain": "X Layer",
-      "contract": "0x49bd55f18672d97d571637df8a30da9623204b99",
-      "expectation": "预期在 Kadro 单币池产品本身被 X Layer 生态采用、手续费回购销毁形成持续买盘；目前只有项目方 @kadrocash 在讲，没有第三方持续传播，预期未验证。",
-      "first_mcap_usd": 71239,
-      "mcap_label": "$71K",
-      "name": "Kadro Liquidity",
-      "narrative": "X Layer 上 Uniswap v4 单币流动性池概念：只存一种代币选池形，项目方称 25% 手续费回购销毁 KADRO，12月27日上线。刚被点火：1h +206%、24h +2096%，1h 量约 $50K 接近市值本身，持有人约 201、流动性约 $18.7K，买卖税约 2.5%/2.5%。Top10 约 43%（含黑洞 7.9% 与合约地址 13.5%）、Top50 约 84%，筹码偏集中，5 个钱包浮盈 5 倍以上。Ave 无 mint/黑名单/外部调用标记，但 GoPlus 未能复核（X Layer 查询失败）、LP 锁定 0%，安全门未过。",
-      "posted_at": "2026-12-29 23:57",
-      "safety": {
-        "label": "未完全验证=暂不可买",
-        "status": "blocked"
-      },
-      "scores": {
-        "chips": 4,
-        "heat": 7,
-        "narrative": 5,
-        "timing": 2.5,
-        "weighted": 4.9
-      },
-      "stars": 2,
-      "symbol": "KADRO",
-      "tier": "地板下（<$120K）",
-      "trigger": "市值站稳 $120K 上方 + 回踩企稳不破前低 + GoPlus/LP 安全复核通过，再重新评估；跌回 $30K 下放弃。",
-      "verdict": "red",
-      "verdict_text": "不买：市值在 $120K 地板下 + 24h 已涨 20 倍多追高 + 安全未完全验证。"
-    },
-    {
-      "chain": "Solana",
-      "contract": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-      "expectation": "预期在「Claude 创造的第一个物种/meme」概念被 Joel Comm 本人或 AI 圈持续传播、形成物种世界观扩散；没有明确催化剂日期，属叙事扩散型预期。",
-      "first_mcap_usd": 306020,
-      "image": "https://www.iconaves.com/ipfs/solana/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump_888.webp",
-      "mcap_label": "$306K",
-      "name": "Mollop",
-      "narrative": "源于 Joel Comm 让 Claude 创造一个从未存在过的新物种 Mollop，项目方称是首个由 AI 创造的真正 meme，有官网 mollopworld.com 并挂 Joel Comm 的 X 帖，12月28日晚 pump.fun 上线。热度刚点火：1h +290%、1h 量约 $197K、持有人约 985、流动性约 $45K，但 5 分钟已回落、距高点约 -35%，是冲高后震荡位置。Top10 约 27.9%（含池子 7.3%），真实大户均约 3%，筹码不算脏；11 个钱包浮盈 5 倍以上，获利盘是主要抛压。GoPlus 复核通过，Ave 无 mint/黑名单标记，买卖笔数均衡不像貔貅。",
-      "posted_at": "2026-12-29 23:55",
-      "safety": {
-        "label": "安全复核通过",
-        "status": "ok"
-      },
-      "scores": {
-        "chips": 5.5,
-        "heat": 8,
-        "narrative": 6,
-        "timing": 3,
-        "weighted": 5.8
-      },
-      "stars": 3,
-      "symbol": "MOLLOP",
-      "tier": "早期档（$120K–$500K）",
-      "trigger": "回踩 $150K–$200K 企稳+量不枯，或放量站稳 $500K 上方，再重新评估；现价不追。",
-      "verdict": "yellow",
-      "verdict_text": "等触发：叙事有来源、安全过关，但 1h 涨近 3 倍的位置不追，等回踩或突破确认。"
-    },
-    {
-      "chain": "BSC",
-      "contract": "0x4c118f5a8dfc0c1a5735a23284b4419729dd7777",
-      "expectation": "无明确事件预期，纯中文梗名热度；没有可验证的催化剂日期。",
-      "first_mcap_usd": 10916,
-      "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiczvx64c5424vfbck65n6hwvnq6yuk657epujvm7dooosm5cjntum",
-      "mcap_label": "$10.9K",
-      "name": "诛仙台打DJ",
-      "narrative": "中文荒诞梗名，链在 BSC 没错，但没查到可验证的故事来源、KOL 推动或产品。12月23日已上线、不是新盘；现市值约 $10.9K、58 个持有人，1h 量约 $1.4K、24h +43.9%，只是极小盘被一波资金点了一下。最大持仓约 47.6% 是合约地址，真实钱包 Top 均约 2.8%，筹码不算极端集中，但盘子太小，一笔单就能大幅改价。",
-      "posted_at": "2026-12-29 23:47",
-      "safety": {
-        "label": "未完全验证=暂不可买",
-        "status": "blocked"
-      },
-      "scores": {
-        "chips": 4,
-        "heat": 4,
-        "narrative": 3.5,
-        "timing": 2,
-        "weighted": 3.4
-      },
-      "stars": 1,
-      "symbol": "诛仙台",
-      "tier": "地板下远低于 $120K",
-      "trigger": "市值站稳 $120K 上方 + 持有人/流动性明显扩容 + Ave 与 GoPlus 的 owner/LP 数据冲突查清，再重新评估；否则不跟踪。",
-      "verdict": "red",
-      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。"
-    },
-    {
-      "chain": "BSC",
-      "contract": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
-      "expectation": "无明确事件预期，纯社区热度+动物梗。",
-      "first_mcap_usd": 33000,
-      "image": "https://www.iconaves.com/prod_ipfs/m/v1/hd26b79736d1b23d9b1db832256daada2",
-      "mcap_label": "$33K",
-      "name": "Privacycat",
-      "narrative": "「隐私猫」动物+隐私概念，故事来源、谁在推都未验证。1h +80%、24h +107% 刚被点火，但市值只有 $33K，一根大单就能拉飞也能砸穿。买卖笔数均衡不像貔貅，税 1%/1%，LP 锁定 0%，安全未复核通过。",
-      "posted_at": "2026-12-29 23:18",
-      "safety": {
-        "label": "未验证=暂不可买",
-        "status": "blocked"
-      },
-      "scores": {
-        "chips": 5,
-        "heat": 5,
-        "narrative": 4,
-        "timing": 4,
-        "weighted": 4.4
-      },
-      "stars": 2,
-      "symbol": "Privacycat",
-      "tier": "地板下（<$120K）",
-      "trigger": "市值站稳 $120K 上方 + 安全复核通过 + 量不枯，再重新评估；跌回 $20K 下放弃。",
-      "verdict": "red",
-      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。"
-    },
-    {
-      "chain": "Solana",
-      "contract": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "expectation": "无明确事件预期，纯热度；叙事查实前只配快进快出看。",
-      "first_mcap_usd": 403000,
-      "image": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto",
-      "mcap_label": "$403K",
-      "name": "AI News Network",
-      "narrative": "蹭 AI 新闻网络的名字，来源和产品都未验证。1h +1365%、1h 量是市值的近 3 倍，新盘极端点火；Top10 24.1% 不算脏，但早期浮盈大户多、有人浮盈 52 倍，获利盘随时能砸。",
-      "posted_at": "2026-12-29 23:12",
-      "safety": {
-        "label": "安全复核通过",
-        "status": "ok"
-      },
-      "scores": {
-        "chips": 5.5,
-        "heat": 9,
-        "narrative": 4.5,
-        "timing": 2.5,
-        "weighted": 5.4
-      },
-      "stars": 3,
-      "symbol": "AINN",
-      "tier": "早期档（$120K–$500K）",
-      "trigger": "回踩 $150K–$200K 企稳+量不枯，或叙事来源查实，再重新评估。",
-      "verdict": "red",
-      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。"
-    },
-    {
-      "chain": "X Layer",
-      "contract": "0x3764aD7F3fc2470a2A0D45Fcbb068bCead210B8a",
-      "expectation": "无明确事件预期，纯小盘热度。",
-      "first_mcap_usd": 10000,
-      "mcap_label": "$10K",
-      "name": "慢慢蜗牛",
-      "narrative": "中文动物梗盘，但不在 BSC（中文叙事只玩 BSC 规则直接排除）。市值约 $10K、流动性 $6.7K，一笔稍大的单就能打穿价格；未开源、安全数据不完整无法核验。",
-      "posted_at": "2026-12-29 22:52",
-      "safety": {
-        "label": "未验证=不可买",
-        "status": "blocked"
-      },
-      "scores": {
-        "chips": 3,
-        "heat": 5,
-        "narrative": 3.5,
-        "timing": 3,
-        "weighted": 3.7
-      },
-      "stars": 1,
-      "symbol": "SNAIL",
-      "tier": "地板下远低于 $120K",
-      "trigger": "无，不跟踪。",
-      "verdict": "red",
-      "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。"
-    }
-  ],
-  "updated_at": "2026-12-30 00:29 CST"
+ "coins": [
+  {
+   "stars": 2,
+   "verdict": "red",
+   "narrative": "BSC 上的 SUMMER，挂币安广场帖子链接。数据冲突：Ave 市值约 $235K、持有人约 792，但 DexScreener 主池市值只有约 $33K、24h 量约 $39K，两边差 7 倍，真实市值/流动性未核实前不能按主档/早期档对待。",
+   "expectation": "无明确预期：广场帖传播型，无催化剂。",
+   "trigger": "先核实真实池子与市值（Ave/Dex 口径统一）且站稳 $120K 上方，再重新评估。",
+   "verdict_text": "不买：市值数据两源冲突 7 倍，未核实前不碰。",
+   "safety": {
+    "status": "blocked",
+    "label": "数据冲突未核实=暂不可买"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 5,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.0
+   },
+   "name": "SUMMER",
+   "symbol": "SUMMER",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000005e14e02907bd097777",
+   "posted_at": "2026-12-30 00:29",
+   "mcap_label": "$235K",
+   "first_mcap_usd": 235390,
+   "tier": "早期档（$120K–$500K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreih5yqtgzd6ekc7cphk2cfsx7xgfnt4jke2swoh74hs7lqrcqe7cgu"
+  },
+  {
+   "chain": "Base",
+   "contract": "0xbf8e8f0e8866a7052f948c16508644347c57aba3",
+   "expectation": "预期在开源自主 agent 框架（已更名 Diel Cloud）用户与手续费增长、费用回流 $AEON 回购，以及 AI agent 赛道再起时被当作 Base 上的老牌标的重新定价；没有明确催化剂日期，属产品增长型预期，兑现慢。",
+   "first_mcap_usd": 4987100,
+   "image": "https://www.iconaves.com/ipfs/base/0xbf8e8f0e8866a7052f948c16508644347c57aba3_888_20261127180200.webp",
+   "mcap_label": "$4.99M",
+   "name": "aeon",
+   "narrative": "Base 上的开源自主 AI agent 框架代币：agent 跑在用户自己的 GitHub Actions 里、按技能文件定时干活并自检自修，2026年3月10日经 Bankr 公平发射、无团队/投资人分配，12月14日框架更名为 Diel Cloud、Aeon 转为公司名。项目方 12月28日发了年度回顾（称获 NVIDIA/Tencent/Apache 安全致谢、Google/Stripe 漏洞赏金），12月29日市值从一周横盘的约 $3.9M 拉到约 $4.99M，24h +31%，但 24h 量只有约 $167K（约市值 3.4%）、1h 量约 $7K，拉升量能薄。持有人约 9,600，流动性约 $584K（DexScreener 主池）；Top10 约 38%（Top1 21.2% 与 Top2 6.7% 均为合约地址，含 UniV4 池子），无早期暴利钱包。GoPlus：开源、非貔貅、买卖税 0、无黑名单/外部调用；但合约保留 owner 按年通胀铸币（有上限、铸给 owner）与 lockPool 锁池权限，中心化权限需知晓。",
+   "posted_at": "2026-12-30 00:25",
+   "safety": {
+    "label": "安全复核通过（有 owner 通胀/锁池权限）",
+    "status": "ok"
+   },
+   "scores": {
+    "chips": 6,
+    "heat": 4,
+    "narrative": 7,
+    "timing": 3,
+    "weighted": 5.3
+   },
+   "stars": 3,
+   "symbol": "AEON",
+   "tier": "主档上沿（$500K–$5M）",
+   "trigger": "回踩 $3.8M–$4.0M 一周平台企稳不破、量能不枯再评估；或放量突破 14 日高点约 $5.7M 并站稳。现价在拉升后高位不追。",
+   "verdict": "yellow",
+   "verdict_text": "等触发：真产品叙事、安全过关，但一周横盘后单日拉 31% 到 $4.99M 且量薄，位置不好，等回踩平台或放量突破确认。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "chain": "X Layer",
+   "contract": "0x49bd55f18672d97d571637df8a30da9623204b99",
+   "expectation": "预期在 Kadro 单币池产品本身被 X Layer 生态采用、手续费回购销毁形成持续买盘；目前只有项目方 @kadrocash 在讲，没有第三方持续传播，预期未验证。",
+   "first_mcap_usd": 71239,
+   "mcap_label": "$71K",
+   "name": "Kadro Liquidity",
+   "narrative": "X Layer 上 Uniswap v4 单币流动性池概念：只存一种代币选池形，项目方称 25% 手续费回购销毁 KADRO，12月27日上线。刚被点火：1h +206%、24h +2096%，1h 量约 $50K 接近市值本身，持有人约 201、流动性约 $18.7K，买卖税约 2.5%/2.5%。Top10 约 43%（含黑洞 7.9% 与合约地址 13.5%）、Top50 约 84%，筹码偏集中，5 个钱包浮盈 5 倍以上。Ave 无 mint/黑名单/外部调用标记，但 GoPlus 未能复核（X Layer 查询失败）、LP 锁定 0%，安全门未过。",
+   "posted_at": "2026-12-29 23:57",
+   "safety": {
+    "label": "未完全验证=暂不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "chips": 4,
+    "heat": 7,
+    "narrative": 5,
+    "timing": 2.5,
+    "weighted": 4.9
+   },
+   "stars": 2,
+   "symbol": "KADRO",
+   "tier": "地板下（<$120K）",
+   "trigger": "市值站稳 $120K 上方 + 回踩企稳不破前低 + GoPlus/LP 安全复核通过，再重新评估；跌回 $30K 下放弃。",
+   "verdict": "red",
+   "verdict_text": "不买：市值在 $120K 地板下 + 24h 已涨 20 倍多追高 + 安全未完全验证。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "chain": "Solana",
+   "contract": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+   "expectation": "预期在「Claude 创造的第一个物种/meme」概念被 Joel Comm 本人或 AI 圈持续传播、形成物种世界观扩散；没有明确催化剂日期，属叙事扩散型预期。",
+   "first_mcap_usd": 306020,
+   "image": "https://www.iconaves.com/ipfs/solana/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump_888.webp",
+   "mcap_label": "$306K",
+   "name": "Mollop",
+   "narrative": "源于 Joel Comm 让 Claude 创造一个从未存在过的新物种 Mollop，项目方称是首个由 AI 创造的真正 meme，有官网 mollopworld.com 并挂 Joel Comm 的 X 帖，12月28日晚 pump.fun 上线。热度刚点火：1h +290%、1h 量约 $197K、持有人约 985、流动性约 $45K，但 5 分钟已回落、距高点约 -35%，是冲高后震荡位置。Top10 约 27.9%（含池子 7.3%），真实大户均约 3%，筹码不算脏；11 个钱包浮盈 5 倍以上，获利盘是主要抛压。GoPlus 复核通过，Ave 无 mint/黑名单标记，买卖笔数均衡不像貔貅。",
+   "posted_at": "2026-12-29 23:55",
+   "safety": {
+    "label": "安全复核通过",
+    "status": "ok"
+   },
+   "scores": {
+    "chips": 5.5,
+    "heat": 8,
+    "narrative": 6,
+    "timing": 3,
+    "weighted": 5.8
+   },
+   "stars": 3,
+   "symbol": "MOLLOP",
+   "tier": "早期档（$120K–$500K）",
+   "trigger": "回踩 $150K–$200K 企稳+量不枯，或放量站稳 $500K 上方，再重新评估；现价不追。",
+   "verdict": "yellow",
+   "verdict_text": "等触发：叙事有来源、安全过关，但 1h 涨近 3 倍的位置不追，等回踩或突破确认。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "chain": "BSC",
+   "contract": "0x4c118f5a8dfc0c1a5735a23284b4419729dd7777",
+   "expectation": "无明确事件预期，纯中文梗名热度；没有可验证的催化剂日期。",
+   "first_mcap_usd": 10916,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiczvx64c5424vfbck65n6hwvnq6yuk657epujvm7dooosm5cjntum",
+   "mcap_label": "$10.9K",
+   "name": "诛仙台打DJ",
+   "narrative": "中文荒诞梗名，链在 BSC 没错，但没查到可验证的故事来源、KOL 推动或产品。12月23日已上线、不是新盘；现市值约 $10.9K、58 个持有人，1h 量约 $1.4K、24h +43.9%，只是极小盘被一波资金点了一下。最大持仓约 47.6% 是合约地址，真实钱包 Top 均约 2.8%，筹码不算极端集中，但盘子太小，一笔单就能大幅改价。",
+   "posted_at": "2026-12-29 23:47",
+   "safety": {
+    "label": "未完全验证=暂不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "chips": 4,
+    "heat": 4,
+    "narrative": 3.5,
+    "timing": 2,
+    "weighted": 3.4
+   },
+   "stars": 1,
+   "symbol": "诛仙台",
+   "tier": "地板下远低于 $120K",
+   "trigger": "市值站稳 $120K 上方 + 持有人/流动性明显扩容 + Ave 与 GoPlus 的 owner/LP 数据冲突查清，再重新评估；否则不跟踪。",
+   "verdict": "red",
+   "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "chain": "BSC",
+   "contract": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
+   "expectation": "无明确事件预期，纯社区热度+动物梗。",
+   "first_mcap_usd": 33000,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/hd26b79736d1b23d9b1db832256daada2",
+   "mcap_label": "$33K",
+   "name": "Privacycat",
+   "narrative": "「隐私猫」动物+隐私概念，故事来源、谁在推都未验证。1h +80%、24h +107% 刚被点火，但市值只有 $33K，一根大单就能拉飞也能砸穿。买卖笔数均衡不像貔貅，税 1%/1%，LP 锁定 0%，安全未复核通过。",
+   "posted_at": "2026-12-29 23:18",
+   "safety": {
+    "label": "未验证=暂不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "chips": 5,
+    "heat": 5,
+    "narrative": 4,
+    "timing": 4,
+    "weighted": 4.4
+   },
+   "stars": 2,
+   "symbol": "Privacycat",
+   "tier": "地板下（<$120K）",
+   "trigger": "市值站稳 $120K 上方 + 安全复核通过 + 量不枯，再重新评估；跌回 $20K 下放弃。",
+   "verdict": "red",
+   "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 2,
+   "verdict": "red",
+   "narrative": "X Layer 上的 Xeno（xeno.cash），双群共振时市值约 $664K、持有人约 777。合约为固定供应、无税无黑名单，但主池是带 hooks 的 Uniswap V4 池，hooks 可改费率甚至拦截转账；叙事来源与传播面未验证，Ave 无量能数据。",
+   "expectation": "无明确预期：只有官网链接，未见持续传播或催化剂，属纯热度。",
+   "trigger": "叙事来源验证清楚 + hooks 风险复核通过 + 量能数据可查，再重新评估。",
+   "verdict_text": "不买：市值虽过主档线，但叙事未验证 + V4 hooks 风险 + X Layer 数据不全。",
+   "safety": {
+    "status": "blocked",
+    "label": "V4 hooks风险，未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 5,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.0
+   },
+   "name": "Xeno",
+   "symbol": "XENO",
+   "chain": "X Layer",
+   "contract": "0x69d144e18322b8e128c881f0947c76d4001fc9e9",
+   "posted_at": "2026-12-29 23:18",
+   "mcap_label": "$664K",
+   "first_mcap_usd": 664238,
+   "tier": "主档（$500K–$5M）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/token_icon/xlayer/0x69d144e18322b8e128c881f0947c76d4001fc9e9_1798598598.webp"
+  },
+  {
+   "chain": "Solana",
+   "contract": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+   "expectation": "无明确事件预期，纯热度；叙事查实前只配快进快出看。",
+   "first_mcap_usd": 403000,
+   "image": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto",
+   "mcap_label": "$403K",
+   "name": "AI News Network",
+   "narrative": "蹭 AI 新闻网络的名字，来源和产品都未验证。1h +1365%、1h 量是市值的近 3 倍，新盘极端点火；Top10 24.1% 不算脏，但早期浮盈大户多、有人浮盈 52 倍，获利盘随时能砸。",
+   "posted_at": "2026-12-29 23:12",
+   "safety": {
+    "label": "安全复核通过",
+    "status": "ok"
+   },
+   "scores": {
+    "chips": 5.5,
+    "heat": 9,
+    "narrative": 4.5,
+    "timing": 2.5,
+    "weighted": 5.4
+   },
+   "stars": 3,
+   "symbol": "AINN",
+   "tier": "早期档（$120K–$500K）",
+   "trigger": "回踩 $150K–$200K 企稳+量不枯，或叙事来源查实，再重新评估。",
+   "verdict": "red",
+   "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "chain": "X Layer",
+   "contract": "0x3764aD7F3fc2470a2A0D45Fcbb068bCead210B8a",
+   "expectation": "无明确事件预期，纯小盘热度。",
+   "first_mcap_usd": 10000,
+   "mcap_label": "$10K",
+   "name": "慢慢蜗牛",
+   "narrative": "中文动物梗盘，但不在 BSC（中文叙事只玩 BSC 规则直接排除）。市值约 $10K、流动性 $6.7K，一笔稍大的单就能打穿价格；未开源、安全数据不完整无法核验。",
+   "posted_at": "2026-12-29 22:52",
+   "safety": {
+    "label": "未验证=不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "chips": 3,
+    "heat": 5,
+    "narrative": 3.5,
+    "timing": 3,
+    "weighted": 3.7
+   },
+   "stars": 1,
+   "symbol": "SNAIL",
+   "tier": "地板下远低于 $120K",
+   "trigger": "无，不跟踪。",
+   "verdict": "red",
+   "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 monkey.txt（量子猴），双群共振时市值约 $11K、持有人约 320，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $11K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "monkey.txt",
+   "symbol": "量子猴",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000004218e70057a3607777",
+   "posted_at": "2026-12-29 22:35",
+   "mcap_label": "$11K",
+   "first_mcap_usd": 10978,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiamwpwzslz77imcrp5kpf6do5lp4tkk4t7ksaum3m62hfgaxn4coe"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 量子猴（量子猴），双群共振时市值约 $2K、持有人约 12，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $2K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "量子猴",
+   "symbol": "量子猴",
+   "chain": "X Layer",
+   "contract": "0x605bb7383a16241e15f61871db226e90af49f204",
+   "posted_at": "2026-12-29 22:33",
+   "mcap_label": "$2K",
+   "first_mcap_usd": 1804,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 3,
+   "verdict": "yellow",
+   "narrative": "Solana 动物 meme：教皇 Leo XIV 的狗 Max，挂 @maxpopedog 的 X 帖传播。双群共振时市值约 $2.40M、24h +1087%、1h -12.6%，24h 量约 $3.5M、持有人约 5,186，热度是这批里最高的；但一天涨 11 倍后已在高位震荡，BSC 上还有同名仿盘（约 $51K）在分流。Ave 初检无貔貅标记、买卖税 0，未做 GoPlus 深度复核。",
+   "expectation": "预期在教皇狗叙事被英文圈持续传播、动物 meme 赛道再起时冲更高市值；没有明确催化剂日期，属叙事扩散型预期，涨幅已提前兑现一大截。",
+   "trigger": "回踩 $1.2M–$1.5M 企稳不破前低、量能不枯再评估；或放量站稳 $3M 上方。现价不追。",
+   "verdict_text": "等触发：动物叙事+双群共振+真热度，但 24h 涨 11 倍的位置不追，等回踩。",
+   "safety": {
+    "status": "blocked",
+    "label": "Ave初检无貔貅标记，未完全复核=暂不可买"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 9,
+    "timing": 2,
+    "chips": 5,
+    "weighted": 5.8
+   },
+   "name": "Pope Leo XIV Dog",
+   "symbol": "Max",
+   "chain": "Solana",
+   "contract": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+   "posted_at": "2026-12-29 22:19",
+   "mcap_label": "$2.40M",
+   "first_mcap_usd": 2402579,
+   "tier": "主档（$500K–$5M）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/solana/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh_888_20261229160217.webp"
+  },
+  {
+   "stars": 2,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 Pope Leo XIV Dog（Max），双群共振时市值约 $51K、持有人约 578，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $51K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Pope Leo XIV Dog",
+   "symbol": "Max",
+   "chain": "BSC",
+   "contract": "0x5dfd63503ebef541096715b9f0fa6021f8877777",
+   "posted_at": "2026-12-29 22:18",
+   "mcap_label": "$51K",
+   "first_mcap_usd": 50847,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicbojijqu6bkfckngbaiksv4llkhk7rvytgriojqpykqarpati6oq"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 欧气（欧气），双群共振时市值约 $48K、持有人约 372，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $48K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "欧气",
+   "symbol": "欧气",
+   "chain": "X Layer",
+   "contract": "0x7459784b1beae9c5558008fcba473f06bf4cf204",
+   "posted_at": "2026-12-29 21:48",
+   "mcap_label": "$48K",
+   "first_mcap_usd": 48376,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://cdn.vect.fun/ipfs/bafkreicncxt5d443dnvexhtdcj3sfl2vphtvdmelkliapw2ckzk7fzffay"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 PlayStation 3（PS3），双群共振时市值约 $5K、持有人约 73，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $5K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "PlayStation 3",
+   "symbol": "PS3",
+   "chain": "BSC",
+   "contract": "0xca52000000000000000000b1b58df0672e217777",
+   "posted_at": "2026-12-29 21:13",
+   "mcap_label": "$5K",
+   "first_mcap_usd": 4712,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiddsxnfdzkpefqvk7liooaxuxaqppjg57hy643bmf6m3zwp3z6wqu"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "Solana 上的 PlayStation 3（PS3），双群共振时市值约 $2K、持有人约 81，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $2K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "PlayStation 3",
+   "symbol": "PS3",
+   "chain": "Solana",
+   "contract": "5YziaFdyD47JhLyGancPWo38QErPBuYsqcvhoTm85Ycs",
+   "posted_at": "2026-12-29 21:07",
+   "mcap_label": "$2K",
+   "first_mcap_usd": 2228,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/6afd26fa59cd49b59bdc2f1541222e8b99593b422428211ba1f1c7540b503e6a.png"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "Base 上的 PlayStation 3（PS3），双群共振时市值约 $7K、持有人约 36，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $7K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "PlayStation 3",
+   "symbol": "PS3",
+   "chain": "Base",
+   "contract": "0xe16cfa45ecbe1d6191009c0f026af7c8aef44401",
+   "posted_at": "2026-12-29 21:04",
+   "mcap_label": "$7K",
+   "first_mcap_usd": 6832,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 2,
+   "verdict": "yellow",
+   "narrative": "Base 上的 Quadra（quadracomputer.xyz / @quadracomputer），计算机/agent 方向叙事。双群共振时市值约 $1.29M、持有人约 2,149、流动性约 $222K，但 1h 量只有约 $3K、24h 量约 $390K，量能明显跟不上市值，属有市值没热度。同生态还有 Quadra Bot（约 $52K）。",
+   "expectation": "预期在 Quadra 产品/计算机叙事有新进展或 Base agent 赛道再起；没有明确催化剂，预期未验证。",
+   "trigger": "1h 量持续放大到 $30K+ 且市值站稳 $1.2M 上方再评估；量能不回来就放弃。",
+   "verdict_text": "等触发：市值不低但量能枯竭，先看有没有资金回来，不提前埋伏。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 5,
+    "heat": 4,
+    "timing": 4,
+    "chips": 5,
+    "weighted": 4.5
+   },
+   "name": "Quadra",
+   "symbol": "QUADRA",
+   "chain": "Base",
+   "contract": "0xb200000000000000000000bdb78b7b145fb15d7f",
+   "posted_at": "2026-12-29 21:04",
+   "mcap_label": "$1.28M",
+   "first_mcap_usd": 1284565,
+   "tier": "主档（$500K–$5M）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000bdb78b7b145fb15d7f_888.webp"
+  },
+  {
+   "stars": 2,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "Base 上的 Quadra Bot（QBOT），双群共振时市值约 $52K、持有人约 208，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $52K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Quadra Bot",
+   "symbol": "QBOT",
+   "chain": "Base",
+   "contract": "0xb200000000000000000000b7fff6908221a6111b",
+   "posted_at": "2026-12-29 21:04",
+   "mcap_label": "$52K",
+   "first_mcap_usd": 52442,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000b7fff6908221a6111b_888.webp"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "Solana 上的 PlayStation 3（PS3），双群共振时市值约 $37K、持有人约 999，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $37K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "PlayStation 3",
+   "symbol": "PS3",
+   "chain": "Solana",
+   "contract": "5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH",
+   "posted_at": "2026-12-29 21:00",
+   "mcap_label": "$37K",
+   "first_mcap_usd": 36553,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/thumbs/5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH_8eadb7cda28548c295523ff67b0ecf45_w144-fwebp-q78-a0.webp"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 10,000x life（1OKX），双群共振时市值约 $9K、持有人约 168，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $9K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "10,000x life",
+   "symbol": "1OKX",
+   "chain": "X Layer",
+   "contract": "0x51fb15657fd0995ce759d6d51ddc0da549c1f204",
+   "posted_at": "2026-12-29 20:57",
+   "mcap_label": "$9K",
+   "first_mcap_usd": 9191,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://cdn.vect.fun/ipfs/bafkreid572pxx7hrcwdpfpwkkewd73wmcd3hurx725rfdin2q4jk2ufmra"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 OJBK（OJBK），双群共振时市值约 $4K、持有人约 33，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $4K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "OJBK",
+   "symbol": "OJBK",
+   "chain": "X Layer",
+   "contract": "0x2AfAC2da55bc0365b4A762740e21bE60ed42f204",
+   "posted_at": "2026-12-29 20:53",
+   "mcap_label": "$4K",
+   "first_mcap_usd": 3767,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://cdn.vect.fun/ipfs/bafkreihr5pyriqt6pqbwc7lkthrduvncscpxf47oz3xv5l26h2fvhwpata"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 万事OK（万事OK），双群共振时市值约 $25K、持有人约 178，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $25K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "万事OK",
+   "symbol": "万事OK",
+   "chain": "X Layer",
+   "contract": "0x7d108e8812bccface2574644a8b705fbc3f0f204",
+   "posted_at": "2026-12-29 20:51",
+   "mcap_label": "$25K",
+   "first_mcap_usd": 24694,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/xlayer/0x7d108e8812bccface2574644a8b705fbc3f0f204_888.webp"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 欧皇（欧皇），双群共振时市值约 $7K、持有人约 114，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $7K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "欧皇",
+   "symbol": "欧皇",
+   "chain": "X Layer",
+   "contract": "0xd513f96f0ce63f10d8b5c626b488d6b173bbf204",
+   "posted_at": "2026-12-29 20:50",
+   "mcap_label": "$7K",
+   "first_mcap_usd": 7220,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://cdn.vect.fun/ipfs/bafkreid76tjt3kata5s6swoim55hu7dsygtbwbwfua2xh5vkz44oqd3d6y"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 Lazy Cactus（CACTI），双群共振时市值约 $15K、持有人约 96，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $15K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Lazy Cactus",
+   "symbol": "CACTI",
+   "chain": "X Layer",
+   "contract": "0xff064a27e4cf4de2ad5d787ff1271a4a513b3541",
+   "posted_at": "2026-12-29 20:42",
+   "mcap_label": "$15K",
+   "first_mcap_usd": 15052,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 安静的鹅（安静的鹅），双群共振时市值约 $23K、持有人约 149，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $23K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "安静的鹅",
+   "symbol": "安静的鹅",
+   "chain": "X Layer",
+   "contract": "0x196fa5aabd4fae32be6adeddd9e69ee3a55138d9",
+   "posted_at": "2026-12-29 20:38",
+   "mcap_label": "$23K",
+   "first_mcap_usd": 22863,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 Starman（星侠），双群共振时市值约 $20K、持有人约 150，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $20K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Starman",
+   "symbol": "星侠",
+   "chain": "X Layer",
+   "contract": "0x7653ef237631cf3d51f97769ad5e31af11e5f204",
+   "posted_at": "2026-12-29 20:37",
+   "mcap_label": "$20K",
+   "first_mcap_usd": 19513,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 Starman（星侠），双群共振时市值约 $7K、持有人约 115，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $7K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Starman",
+   "symbol": "星侠",
+   "chain": "BSC",
+   "contract": "0xca5200000000000000000020f4a9c99832257777",
+   "posted_at": "2026-12-29 20:14",
+   "mcap_label": "$7K",
+   "first_mcap_usd": 7333,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreieqwyy7qofmii233ybeimjvpizaaio4vrmwusuixp6jsynthfnsja"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 红果（红果），双群共振时市值约 $16K、持有人约 345，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $16K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "红果",
+   "symbol": "红果",
+   "chain": "BSC",
+   "contract": "0xdbf0f682ddaf718611d6eb4165836c5204197777",
+   "posted_at": "2026-12-29 19:55",
+   "mcap_label": "$16K",
+   "first_mcap_usd": 15632,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreic5mwsqvkdji7c2npuanufv2mntpzv64lridlpjf736poozfffqri"
+  },
+  {
+   "stars": 3,
+   "verdict": "yellow",
+   "narrative": "BSC 上的 PQAGENTS：后量子密码 agent 叙事，有官网 pqagents.fun、GitHub 开源仓库，参加过 BNB Privacy Hackathon，项目面比纯 meme 扎实。双群共振时市值约 $235K、持有人约 710、24h 量约 $157K、24h +52%、1h -13%，在冲高回落段。买卖税各 2%，合约可升级、税率可调，安全门需复核。",
+   "expectation": "预期在后量子/隐私赛道被 BNB 生态提及、hackathon 后续或 agent 叙事再起；没有明确日期，属赛道型预期。",
+   "trigger": "回踩 $150K–$180K 企稳+量不枯、且可升级/税率权限复核通过，再评估；现价不追。",
+   "verdict_text": "等触发：叙事有项目面支撑，但税 2%+可升级合约要先复核，位置也在回落段。",
+   "safety": {
+    "status": "blocked",
+    "label": "可升级合约+2%税，未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 5,
+    "timing": 4,
+    "chips": 5,
+    "weighted": 5.2
+   },
+   "name": "PQAGENTS",
+   "symbol": "PQA",
+   "chain": "BSC",
+   "contract": "0x0dc7c94a5e0d912613682c10bb7183aecb137777",
+   "posted_at": "2026-12-29 19:45",
+   "mcap_label": "$235K",
+   "first_mcap_usd": 234528,
+   "tier": "早期档（$120K–$500K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicrrwntsw4nvpubf6hw4he3o5zaywwiopfunjlfmz5mi2lceikpom"
+  },
+  {
+   "stars": 2,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 Patience（Patience），双群共振时市值约 $56K、持有人约 319，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $56K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Patience",
+   "symbol": "Patience",
+   "chain": "X Layer",
+   "contract": "0xab474f6d5b584f09f4d0c049e7f65acecd8ff204",
+   "posted_at": "2026-12-29 19:30",
+   "mcap_label": "$56K",
+   "first_mcap_usd": 56443,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreihupdp65bcbxtudooiqbj2o4itsdve43bczutivecpxs2pohhdqdq"
+  },
+  {
+   "stars": 2,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 巴拉拉能量（巴拉拉能量），双群共振时市值约 $68K、持有人约 244，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $68K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "巴拉拉能量",
+   "symbol": "巴拉拉能量",
+   "chain": "X Layer",
+   "contract": "0x2f44d24d1657af91da43298a5b82ced016d2f204",
+   "posted_at": "2026-12-29 19:23",
+   "mcap_label": "$68K",
+   "first_mcap_usd": 68262,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 2,
+   "verdict": "red",
+   "narrative": "X Layer 中文动物 meme「量子狗」，双群共振时市值约 $161K、持有人约 773。中文叙事按规则只做 BSC；合约为克隆代币，解锁前只有 lockedBy 能转账，机制风险需留意。",
+   "expectation": "无明确预期：量子+狗梗扩散型，无催化剂。",
+   "trigger": "不触发：中文叙事非 BSC 链，按规则不做；只记录共振。",
+   "verdict_text": "不买：中文叙事在 X Layer，违反中文币只做 BSC 的规则。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 5,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.0
+   },
+   "name": "量子狗",
+   "symbol": "量子狗",
+   "chain": "X Layer",
+   "contract": "0xa3382264c05ab4d5355f0d822c620bc1c090f204",
+   "posted_at": "2026-12-29 19:22",
+   "mcap_label": "$161K",
+   "first_mcap_usd": 161400,
+   "tier": "早期档（$120K–$500K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/token_icon/xlayer/0xa3382264c05ab4d5355f0d822c620bc1c090f204.webp"
+  },
+  {
+   "stars": 2,
+   "verdict": "red",
+   "narrative": "X Layer 中文生活类 meme「还OK的生活」，挂 B 站空间链接，双群共振时市值约 $247K、持有人约 1,002，热度在 X Layer 中文币里算靠前。但按炒币系统规则中文叙事只做 BSC，其他链中文币不考虑；且 Ave 安全检查被限流未完成。",
+   "expectation": "无明确预期：中文生活梗扩散型，无催化剂日期。",
+   "trigger": "不触发：中文叙事非 BSC 链，按规则不做；只记录共振。",
+   "verdict_text": "不买：中文叙事在 X Layer，违反中文币只做 BSC 的规则。",
+   "safety": {
+    "status": "blocked",
+    "label": "安全检查未完成=暂不可买"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 6,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.3
+   },
+   "name": "还OK的生活",
+   "symbol": "OK生活",
+   "chain": "X Layer",
+   "contract": "0xe047241d241b318e95d4db9e74a077bf2b23f204",
+   "posted_at": "2026-12-29 19:22",
+   "mcap_label": "$247K",
+   "first_mcap_usd": 247260,
+   "tier": "早期档（$120K–$500K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://cdn.vect.fun/ipfs/bafkreigimysa4yyab76rlmviag6jhstpr3i5vhuqcmvirmdwb6zjpk62j4"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 Lunarlink（月链），双群共振时市值约 $10K、持有人约 156，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $10K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Lunarlink",
+   "symbol": "月链",
+   "chain": "BSC",
+   "contract": "0xca5200000000000000000049209896c2b57e7777",
+   "posted_at": "2026-12-29 18:40",
+   "mcap_label": "$10K",
+   "first_mcap_usd": 9903,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreideevk37izxsnuyxttanjes652iliymqkndk4xevdra5mir4pwbae"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 米奇（米奇），双群共振时市值约 $17K、持有人约 180，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $17K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "米奇",
+   "symbol": "米奇",
+   "chain": "BSC",
+   "contract": "0xca52000000000000000000f72293929994ec7777",
+   "posted_at": "2026-12-29 17:33",
+   "mcap_label": "$17K",
+   "first_mcap_usd": 16592,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreid4m3i6n3mtp73mypqssbwvhlugxijp6zurvrgonbi7i7yzyxpx6e"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "Solana 上的 oracle（oracle），双群共振时市值约 $13K、持有人约 464，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $13K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "oracle",
+   "symbol": "oracle",
+   "chain": "Solana",
+   "contract": "7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump",
+   "posted_at": "2026-12-29 17:31",
+   "mcap_label": "$13K",
+   "first_mcap_usd": 13136,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/solana/7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump_888.webp"
+  },
+  {
+   "stars": 3,
+   "verdict": "yellow",
+   "narrative": "Solana 上的 Imagine Game Studio：AI 游戏工作室叙事，有官网 imaginestudio.fun、X @imaginegamelabs、TG 与 Discord，社群面比纯 meme 完整。双群共振时市值约 $1.78M、24h +106%、1h +22%，24h 量约 $713K、持有人约 3,206，正在拉升段。Ave 初检无貔貅标记，未做 GoPlus 深度复核。",
+   "expectation": "预期在 AI 游戏产品有可玩版本/用户数据、或 AI 赛道再起时被重新定价；没有明确催化剂日期，属产品增长型预期。",
+   "trigger": "回踩 $1.0M–$1.2M 企稳+量不枯再评估；或放量突破并站稳 $2.2M 上方。拉升中不追。",
+   "verdict_text": "等触发：叙事与社群面完整，但正处 24h 翻倍的拉升段，等回踩或突破确认。",
+   "safety": {
+    "status": "blocked",
+    "label": "Ave初检无貔貅标记，未完全复核=暂不可买"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 7,
+    "timing": 3.5,
+    "chips": 5,
+    "weighted": 5.6
+   },
+   "name": "Imagine Game Studio",
+   "symbol": "Imagine",
+   "chain": "Solana",
+   "contract": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+   "posted_at": "2026-12-29 17:30",
+   "mcap_label": "$1.78M",
+   "first_mcap_usd": 1783306,
+   "tier": "主档（$500K–$5M）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/ipfs/solana/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump_888.webp"
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 POPCZ（POPCZ），双群共振时市值约 $42K、持有人约 763，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $42K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "POPCZ",
+   "symbol": "POPCZ",
+   "chain": "BSC",
+   "contract": "0x1c049fbaecec99a4a22c81c41a1ca882b5167777",
+   "posted_at": "2026-12-29 17:26",
+   "mcap_label": "$42K",
+   "first_mcap_usd": 41694,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/token_icon/bsc/0x1c049fbaecec99a4a22c81c41a1ca882b5167777.webp"
+  },
+  {
+   "stars": 2,
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.2
+   },
+   "verdict": "red",
+   "narrative": "BSC 上的 Castella（CASTELLA），双群共振时市值约 $96K、持有人约 439，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $96K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "Castella",
+   "symbol": "CASTELLA",
+   "chain": "BSC",
+   "contract": "0xca5200000000000000000047cf253404b1ca5ca5",
+   "posted_at": "2026-12-29 15:36",
+   "mcap_label": "$96K",
+   "first_mcap_usd": 96065,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  },
+  {
+   "stars": 1,
+   "scores": {
+    "narrative": 3,
+    "heat": 3,
+    "timing": 3,
+    "chips": 3,
+    "weighted": 3.0
+   },
+   "verdict": "red",
+   "narrative": "X Layer 上的 VGuy（VGuy），双群共振时市值约 $5K、持有人约 29，在 $120K 地板下，未见可验证的叙事来源与持续传播，安全门未复核。",
+   "expectation": "无明确预期，纯热度/地板下小币。",
+   "trigger": "市值站稳 $120K 上方 + 量能放大 + 安全复核通过，再重新评估；否则放弃。",
+   "verdict_text": "不买：市值 $5K 在 $120K 地板下，叙事未验证。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "name": "VGuy",
+   "symbol": "VGuy",
+   "chain": "X Layer",
+   "contract": "0xc177fb44c0f993e2463edef1e4d26115f8fef204",
+   "posted_at": "2026-12-29 15:29",
+   "mcap_label": "$5K",
+   "first_mcap_usd": 4997,
+   "tier": "地板下（<$120K）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ]
+  }
+ ],
+ "updated_at": "2026-12-30 00:40 CST"
 }
