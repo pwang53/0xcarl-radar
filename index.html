@@ -376,9 +376,9 @@ function render(){
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
       <div class="info"><div class="n">${esc(c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
-        ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫市值 ${esc(c.mcap_label)}${live[c.contract]?' → 现市值 '+fmtMcap(live[c.contract]):''}`
+        ? `${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)}`
         : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
-      <div class="chg"><b style="font-size:${listMode==='board'?'18':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
+      <div class="chg"><b style="font-size:${listMode==='board'?'16':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
     </div>`}).join('');
 }
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
