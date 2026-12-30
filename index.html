@@ -99,6 +99,11 @@
   .detail .name{font-size:25px;font-weight:700;letter-spacing:-.4px}
   .score{font-size:40px;font-weight:750;color:var(--gold);line-height:1;letter-spacing:-1.5px;text-shadow:0 4px 22px rgba(255,214,10,.3)}
   .score small{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+  .meta-rows{margin:14px 0;border:1px solid #232424;border-radius:14px;overflow:hidden}
+  .meta-rows div{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#151616}
+  .meta-rows div+div{border-top:1px solid #232424}
+  .meta-rows span{color:var(--muted);font-size:13px}
+  .meta-rows b{font-size:14px;font-weight:650}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
   .chip{border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.06)}
   .contract{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
@@ -304,8 +309,14 @@ function render(){
     <div class="head"><div style="display:flex;gap:12px;align-items:center"><div class="dava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div><div><div class="name">${esc(c.name)}</div>
       <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div></div>
       <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
-    <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span>${c.sender?`<span class="chip">发送者 ${esc(c.sender)}</span>`:''}<span class="chip">${'⭐'.repeat(c.stars)}</span>
-      <span class="chip">首扫市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span>${c.resonance?'<span class="chip" style="color:var(--yellow);border-color:rgba(255,159,10,.5)">🔥 双群共振</span>':''}</div>
+    <div class="meta-rows">
+      <div><span>捕获时间</span><b>${esc(c.posted_at)}</b></div>
+      ${c.sender?`<div><span>发送者</span><b>${esc(c.sender)}</b></div>`:''}
+      <div><span>星级</span><b>${'⭐'.repeat(c.stars)}</b></div>
+      <div><span>首扫市值</span><b>${esc(c.mcap_label)}</b></div>
+      <div><span>市值档位</span><b>${esc(c.tier)}</b></div>
+      ${c.resonance?'<div><span>信号</span><b style="color:var(--yellow)">🔥 双群共振</b></div>':''}
+    </div>
     <div class="contract"><code>${esc(c.contract)}</code>
       <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
       <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
