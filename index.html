@@ -425,10 +425,10 @@ function render(){
         <button class="mini-btn" style="flex:none;padding:5px 9px" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button>
       </span></div>
       <div><span>外链</span><span style="display:flex;gap:8px">
-        <a class="mini-btn icbtn" title="X 搜索" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener"><img src="https://x.com/favicon.ico" alt="X"></a>
-        <a class="mini-btn icbtn" title="GMGN" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain=gmgn.ai&sz=64" alt="GMGN"></a>
-        <a class="mini-btn icbtn" title="FOMO" href="https://fomo.family/" target="_blank" rel="noopener"><img src="https://fomo.family/favicon.ico" alt="FOMO"></a>
-        <a class="mini-btn icbtn" title="DexScreener" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="https://dexscreener.com/favicon.ico" alt="DexScreener"></a>
+        <a class="mini-btn icbtn" title="X 搜索" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener"><img src="icons/x.ico" alt="X"></a>
+        <a class="mini-btn icbtn" title="GMGN" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="icons/gmgn.png" alt="GMGN"></a>
+        <a class="mini-btn icbtn" title="FOMO" href="https://fomo.family/" target="_blank" rel="noopener"><img src="icons/fomo.ico" alt="FOMO"></a>
+        <a class="mini-btn icbtn" title="DexScreener" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="icons/dex.ico" alt="DexScreener"></a>
       </span></div>
     </div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
@@ -463,9 +463,9 @@ function render(){
 
   document.getElementById('actionbar').innerHTML=c?`
     <div class="who"><b>$${esc(c.symbol||c.name)}</b> <button class="copyic" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
-    <a class="go xbtn" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener" title="X 搜索"><img src="https://x.com/favicon.ico" alt="X" style="width:20px;height:20px"></a>
-    <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener" title="GMGN"><img src="https://www.google.com/s2/favicons?domain=gmgn.ai&sz=64" alt="GMGN" style="width:20px;height:20px;border-radius:5px"></a>
-    <a class="go" style="background:#3b2d5c!important;border-color:#6d5bd0!important" href="https://fomo.family/" target="_blank" rel="noopener" title="FOMO"><img src="https://fomo.family/favicon.ico" alt="FOMO" style="width:20px;height:20px;border-radius:5px"></a>`:'';
+    <a class="go xbtn" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener" title="X 搜索"><img src="icons/x.ico" alt="X" style="width:20px;height:20px"></a>
+    <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener" title="GMGN"><img src="icons/gmgn.png" alt="GMGN" style="width:20px;height:20px;border-radius:5px"></a>
+    <a class="go" style="background:#3b2d5c!important;border-color:#6d5bd0!important" href="https://fomo.family/" target="_blank" rel="noopener" title="FOMO"><img src="icons/fomo.ico" alt="FOMO" style="width:20px;height:20px;border-radius:5px"></a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
   document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新';
