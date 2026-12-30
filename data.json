@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "Chess Perps",
+   "symbol": "CHESS",
+   "chain": "X Layer",
+   "contract": "0xce4eaebd7a444ee2705318fb76ac5e636fd4b7ee",
+   "posted_at": "2026-12-30 15:31",
+   "sender": "明明",
+   "sources": [
+    "钻在OK"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/h470b8f613c30b2dba2d1495554785741",
+   "mcap_label": "$14K",
+   "first_mcap_usd": 13838,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：首扫市值约$13,838，远在$120K地板下；流动性仅约$6,810、holders 79，24h已+648%、1h+39%但1h量仅约$1.4K，薄盘拉升。安全未验证（貔貅状态未知、LP锁定0%、Ave风险分55、主池买卖税各约3%），500×永续产品宣称未经独立核实、官网为.sbs域名，现价不碰。",
+   "narrative": "X Layer（xeno.cash发行、Uniswap v4 CHESS/WOKB池）上的Chess Perps，2026-12-29 05:30 CST创建，钻在OK的明明于12-30 15:31发出。项目自称X Layer首个500×永续交易平台：48个市场、USDT结算、固定止损、亏损有Gambit回馈，挂@Chessperps推特与chesscreen.sbs官网，Ave摘要称其持续发布产品更新；但产品真实性、交易量与代币权益均未独立核实，市面上另有多个同名CHESS项目易混淆。15:40首扫市值约$13,838、流动性约$6,810、holders 79，24h量约$39.8K、24h+648%、4h+195%，但1h量仅约$1.4K、买卖18/7笔，拉升主要靠薄流动性；Top1约30.6%疑似池子/发行合约，次大持仓约3.6%。",
+   "expectation": "弱预期：赌Chess Perps产品在X Layer永续赛道真做起来并带来代币需求，但无明确催化剂日期、产品未核实，偏纯小盘热度。",
+   "trigger": "无，不跟踪；若站稳$120K地板上且产品/安全核实通过再重评。",
+   "safety": {
+    "label": "未验证=不可买",
+    "status": "blocked"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 4,
+    "timing": 2,
+    "chips": 3,
+    "weighted": 3.5
+   }
+  },
+  {
    "name": "rat-sdk",
    "symbol": "RAT",
    "chain": "Solana",
@@ -994,8 +1027,14 @@
    "tier": "地板下远低于 $120K",
    "trigger": "无，不跟踪。",
    "verdict": "red",
-   "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。",
-   "resonance": true
+   "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。 12-30 15:35被CrazyDAO+钻在OK两群发出形成🔥双群共振（Cola），复核市值约$9,901、流动性约$4,861、holders 71，仍远在地板下，共振不升级、维持不买。",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "钻在OK"
+   ],
+   "sender": "Cola",
+   "image": "https://www.iconaves.com/ipfs/xlayer/0x3764ad7f3fc2470a2a0d45fcbb068bcead210b8a_888.webp"
   },
   {
    "stars": 1,
@@ -1966,6 +2005,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 15:22",
+ "updated_at": "2026-12-30 15:40",
  "price_updated_at": "2026-12-30 15:40 CST"
 }
