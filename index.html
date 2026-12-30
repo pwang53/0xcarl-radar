@@ -458,7 +458,7 @@ function render(){
     <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].symbol||coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
 
   document.getElementById('actionbar').innerHTML=c?`
-    <div class="who"><b>${esc(c.name)}</b> <button class="copyic" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
+    <div class="who"><b>$${esc(c.symbol||c.name)}</b> <button class="copyic" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
     <a class="go xbtn" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener">𝕏 搜索</a>
     <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
