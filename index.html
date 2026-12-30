@@ -8,7 +8,7 @@
 <style>
   :root{--text:#f5f5f7;--muted:rgba(235,235,245,.6);--teal:#64d2ff;--mint:#63e6be;--gold:#ffd60a;--green:#30d158;--yellow:#ff9f0a;--red:#ff453a;--stroke:rgba(255,255,255,.15)}
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-  body{min-height:100vh;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;padding:26px 18px 34px;max-width:1240px;margin:0 auto;background:#04060c;overflow-x:hidden}
+  body{min-height:100vh;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;padding:26px 18px 34px;max-width:1440px;margin:0 auto;background:#04060c;overflow-x:hidden}
   .aurora{position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:
     radial-gradient(38% 34% at 16% 10%,rgba(45,212,191,.32),transparent 70%),
     radial-gradient(36% 32% at 86% 14%,rgba(94,92,230,.34),transparent 70%),
@@ -25,8 +25,14 @@
   input[type=search]{background:rgba(255,255,255,.08);border:1px solid var(--stroke);color:var(--text);border-radius:999px;padding:9px 16px;font-size:13.5px;width:200px;outline:none;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);transition:border-color .2s,background .2s}
   input[type=search]:focus{border-color:rgba(100,210,255,.6);background:rgba(255,255,255,.12)}
   input[type=search]::placeholder{color:var(--muted)}
-  .layout{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:start}
-  @media(max-width:880px){.layout{grid-template-columns:1fr}}
+  .work{display:grid;grid-template-columns:305px minmax(0,1fr) 365px;gap:16px;align-items:start}
+  .col{display:flex;flex-direction:column;gap:16px;min-width:0}
+  .side{position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+  .side .rows{overflow-y:auto;padding-right:2px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+  .side .rows::-webkit-scrollbar{width:5px}
+  .side .rows::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:99px}
+  @media(max-width:1180px){.work{grid-template-columns:270px minmax(0,1fr)}.work .detail{grid-column:1/-1;position:static;max-height:none}}
+  @media(max-width:820px){.work{grid-template-columns:1fr}.side{position:static;max-height:none}.side .rows{overflow:visible}}
   .panel{background:linear-gradient(165deg,rgba(255,255,255,.13),rgba(255,255,255,.045));border:1px solid var(--stroke);border-radius:28px;padding:24px;backdrop-filter:blur(26px) saturate(170%);-webkit-backdrop-filter:blur(26px) saturate(170%);box-shadow:0 22px 55px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.2)}
   .panel h2{font-size:18px;font-weight:650;letter-spacing:-.2px}
   .sub{color:var(--muted);font-size:12.5px;margin-top:3px}
@@ -37,7 +43,7 @@
 
   /* ---------- 雷达盘 ---------- */
   .radar-wrap{display:flex;justify-content:center;padding:14px 0 6px}
-  .radar{position:relative;width:min(520px,88vw);aspect-ratio:1;border-radius:50%;
+  .radar{position:relative;width:min(480px,88vw);aspect-ratio:1;border-radius:50%;
     background:radial-gradient(circle at 50% 50%,rgba(99,230,190,.10) 0%,rgba(20,60,70,.20) 42%,rgba(6,18,28,.55) 78%,rgba(4,10,18,.75) 100%);
     box-shadow:0 0 0 1px rgba(100,210,255,.22),0 0 44px rgba(45,212,191,.16),inset 0 0 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
   .rings{position:absolute;inset:0;border-radius:50%;
@@ -118,8 +124,6 @@
   .mini .thumb{width:28px;height:28px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex:none}
   .mini .m{color:var(--muted);font-size:11.5px;margin-top:6px;line-height:1.65}
 
-  .lists{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:start}
-  @media(max-width:880px){.lists{grid-template-columns:1fr}}
   .board,.recent{margin-top:0}
   .board h3{font-size:16px;font-weight:650}
   .rows{margin-top:12px;display:flex;flex-direction:column;gap:8px}
@@ -146,7 +150,13 @@
   <h1><span class="live-dot"></span>0xCARL 雷达捕获器</h1>
   <div class="tools"><span class="pill">同名已折叠</span><input id="q" type="search" placeholder="搜索币名或合约"></div>
 </header>
-<div class="layout">
+<div class="work">
+<section class="panel recent side">
+  <h3>🛰️ 最近信号</h3>
+  <div class="sub">最新捕获在前 · 点选查看详情</div>
+  <div class="rows" id="recent"></div>
+</section>
+<div class="col">
   <section class="panel">
     <h2>选标雷达</h2>
     <div class="sub" id="tierline">加载中…</div>
@@ -169,12 +179,14 @@
     </div>
     <div class="legend">位置有含义：离中心越近星级越高 · 方向按链分扇区（上 BSC / 右下 Solana / 左下 X Layer）· 颜色 绿可买 橙等触发 红不买</div>
   </section>
-  <section class="panel detail" id="detail"></section>
+<section class="panel board">
+  <h3>🚀 首扫涨幅榜</h3>
+  <div class="sub">按捕获后涨幅排名 · 每 20 秒实时更新 · 点选查看详情</div>
+  <div class="rows" id="board"></div>
+</section>
 </div>
-<div class="lists">
-<section class="panel recent">
-  <h3>🛰️ 最近信号</h3>
-  <div class="sub">最新捕获在前 · 点选查看详情</div>
+  <section class="panel detail side" id="detail"></section>
+</div>
   <div class="rows" id="recent"></div>
 </section>
 <section class="panel board">
