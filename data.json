@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "Sakura",
+   "symbol": "SAKURA",
+   "chain": "Solana",
+   "contract": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+   "posted_at": "2026-12-30 16:01",
+   "sender": "Sen",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/solana/EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump_888.webp",
+   "mcap_label": "$189K",
+   "first_mcap_usd": 188820,
+   "tier": "早期（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：首扫市值约$188,820，在早期档。1h已+25.7%、24h+19.2%，但24h量仅约$32.7K（Ave口径）、主池1h卖单多于买单（DexScreener 82/52）、5分钟-3.7%且卖单占优，现价追入时机差。等回踩$120K–$150K企稳，或放量站稳$300K上方再复评。",
+   "narrative": "Solana上的Sakura（pump.fun发行、2026-02-12创建的老盘），CrazyDAO的Sen于16:01发出。官网sakuraonseeker.com定位Solana Seeker上的漫画阅读/收藏应用：用$SAKURA解锁章节并在链上生成PDA阅读记录、完成卷目铸造不可转让成就、持币解锁Sakura AI，网页版/app已挂出；但官网同时仍有Coming Soon/未上线文案，产品成熟度与用户量未独立核实，Ave摘要所称toly等影响者支持亦未核实。16:10首扫市值约$188,820、流动性约$50.3K、holders约3,594，24h量约$32.7K、1h量约$8.2K，热度偏低。Top1约13.7%为主池，Top2约10.0%经Streamflow锁定，其余大户单仓约1.6%–3.2%，筹码相对分散。",
+   "expectation": "弱到中等预期：赌Seeker漫画应用正式上线/新章节掉落带来真实解锁与持币需求；无明确催化剂日期，官网上线状态文案自相矛盾，预期兑现节奏不明。",
+   "trigger": "等回踩$120K–$150K企稳，或24h量明显放大并站稳$300K上方再复评；现价不追。",
+   "safety": {
+    "label": "GoPlus通过 mint/freeze/metadata无权限 无转账税/hook",
+    "status": "pass"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 4,
+    "timing": 4,
+    "chips": 6.5,
+    "weighted": 5.18
+   }
+  },
+  {
    "name": "Gamma Liquidity",
    "symbol": "GAMMA",
    "chain": "X Layer",
@@ -2038,6 +2071,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 16:00",
+ "updated_at": "2026-12-30 16:10",
  "price_updated_at": "2026-12-30 16:10 CST"
 }
