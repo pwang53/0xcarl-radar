@@ -58,21 +58,22 @@
     box-shadow:0 0 18px rgba(99,230,190,.9),0 0 42px rgba(99,230,190,.45)}
   .core::after{content:"";position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(99,230,190,.5);animation:corePulse 2.6s ease-out infinite}
   @keyframes corePulse{0%{transform:scale(.45);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+  .sector-label{position:absolute;color:rgba(190,235,255,.75);font-size:11px;font-weight:650;letter-spacing:.18em;pointer-events:none;text-shadow:0 2px 8px rgba(0,0,0,.6)}
   .ring-label{position:absolute;left:50%;transform:translateX(-50%);color:rgba(170,225,245,.5);font-size:10px;letter-spacing:.14em;pointer-events:none}
 
   .blip{position:absolute;transform:translate(-50%,-50%);cursor:pointer;text-align:center;z-index:3;animation:pop .55s cubic-bezier(.34,1.56,.64,1) backwards}
   @keyframes pop{from{transform:translate(-50%,-50%) scale(0);opacity:0}to{transform:translate(-50%,-50%) scale(1);opacity:1}}
-  .blip .ava-wrap{position:relative;width:48px;height:48px;margin:0 auto;animation:floaty 4.5s ease-in-out infinite}
+  .blip .ava-wrap{position:relative;width:38px;height:38px;margin:0 auto;animation:floaty 4.5s ease-in-out infinite}
   @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
   .blip .pulse{position:absolute;inset:0;border-radius:50%;border:1.5px solid currentColor;animation:blipPulse 2.8s ease-out infinite;pointer-events:none}
   @keyframes blipPulse{0%{transform:scale(1);opacity:.75}100%{transform:scale(1.85);opacity:0}}
   .blip.green{color:var(--green)} .blip.yellow{color:var(--yellow)} .blip.red{color:rgba(255,120,110,.85)}
-  .blip .ava{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:var(--text);
+  .blip .ava{width:38px;height:38px;font-size:13px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--text);
     background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.06));border:2px solid currentColor;
     box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 18px currentColor;transition:transform .25s}
   .blip:hover .ava{transform:scale(1.14)}
   .blip.sel .ava{border-color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 28px rgba(100,210,255,.95)}
-  .blip .lab{margin-top:6px;display:inline-block;background:rgba(8,13,22,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2.5px 10px;font-size:11.5px;font-weight:600;color:var(--text);white-space:nowrap;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 16px rgba(0,0,0,.35)}
+  .blip .lab{margin-top:5px;display:inline-block;background:rgba(8,13,22,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;color:var(--text);white-space:nowrap;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 16px rgba(0,0,0,.35)}
   .blip .lab .up{color:var(--mint)} .blip .lab .down{color:#ff8a80}
   .ava img,.dava img,.mini img{width:100%;height:100%;object-fit:cover}
   .legend{color:var(--muted);font-size:11.5px;text-align:center;margin-top:12px}
@@ -138,13 +139,16 @@
         <div class="spokes"></div>
         <div class="ticks"></div>
         <div class="sweep"></div>
-        <span class="ring-label" style="top:6%">观察</span>
-        <span class="ring-label" style="top:26%">跟踪</span>
-        <span class="ring-label" style="top:41%">精选</span>
+        <span class="ring-label" style="top:5.5%">1–2★ 观察圈</span>
+        <span class="ring-label" style="top:22%">3★ 跟踪圈</span>
+        <span class="ring-label" style="top:38.5%">4–5★ 精选圈</span>
+        <span class="sector-label" style="top:9%;left:50%;transform:translateX(-50%)">BSC</span>
+        <span class="sector-label" style="bottom:8%;right:10%">SOLANA</span>
+        <span class="sector-label" style="bottom:8%;left:10%">X LAYER</span>
         <div class="core"></div>
       </div>
     </div>
-    <div class="legend">越靠近中心星级越高 · 绿 可买 / 橙 等触发 / 红 不买 · 点币查看详情</div>
+    <div class="legend">位置有含义：离中心越近星级越高 · 方向按链分扇区（上 BSC / 右下 Solana / 左下 X Layer）· 颜色 绿可买 橙等触发 红不买</div>
   </section>
   <section class="panel detail" id="detail"></section>
 </div>
@@ -184,13 +188,15 @@ function render(){
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
   rows.forEach((c,i)=>{
-    const ang=(hash(c.contract)%360)*Math.PI/180;
-    const rad=0.17+(5-c.stars)*0.155+(hash(c.contract)%10)/160;
+    const sector={'BSC':-90,'Solana':30,'X Layer':150}[c.chain]??-90;
+    const jitter=((hash(c.contract)%77)-38);
+    const ang=(sector+jitter)*Math.PI/180;
+    const rad=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
     const x=50+Math.cos(ang)*rad*50,y=50+Math.sin(ang)*rad*50;
     const d=document.createElement('div');
     d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''}`;
-    d.style.left=Math.min(88,Math.max(12,x))+'%';
-    d.style.top=Math.min(88,Math.max(12,y))+'%';
+    d.style.left=Math.min(90,Math.max(10,x))+'%';
+    d.style.top=Math.min(90,Math.max(10,y))+'%';
     d.style.animationDelay=(i*0.09)+'s';
     const pc=pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
