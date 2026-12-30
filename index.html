@@ -259,7 +259,7 @@
   @media(max-width:820px){.blip{animation:none!important}.ava-wrap{animation:none!important}}
 </style>
 </head>
-<body>
+<body data-mtab="list">
 <div class="aurora"></div>
 <header>
   <h1><span class="live-dot"></span>0xCARL 雷达捕获器</h1>
@@ -293,7 +293,7 @@
     <div class="legend">位置有含义：离中心越近综合排名越高（新鲜度+星级+结论+市值+共振）· 颜色按星级深浅</div>
   </section>
 </div>
-  <div class="mtabs"><button id="mt-detail" class="active" onclick="mTab('detail')">📖 叙事详情</button><button id="mt-list" onclick="mTab('list')">🏆 排行榜</button></div>
+  <div class="mtabs"><button id="mt-list" class="active" onclick="mTab('list')">🏆 排行榜</button><button id="mt-detail" onclick="mTab('detail')">📖 叙事详情</button></div>
   <section class="panel detail side" id="detail"></section>
 </div>
   <div class="rows" id="recent"></div>
@@ -303,7 +303,7 @@
 <footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值为价格快照，每 10 分钟更新一次；长时间无新币时评级时间不变属正常。</footer>
 <script>
 function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
-function pickCoin(ct){sel=ct;render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
+function pickCoin(ct){sel=ct;if(window.innerWidth<=820)mTab('detail');render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);
