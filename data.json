@@ -1,10 +1,66 @@
 {
   "coins": [
     {
+      "chain": "X Layer",
+      "contract": "0x49bd55f18672d97d571637df8a30da9623204b99",
+      "expectation": "预期在 Kadro 单币池产品本身被 X Layer 生态采用、手续费回购销毁形成持续买盘；目前只有项目方 @kadrocash 在讲，没有第三方持续传播，预期未验证。",
+      "first_mcap_usd": 71239,
+      "mcap_label": "$71K",
+      "name": "Kadro Liquidity",
+      "narrative": "X Layer 上 Uniswap v4 单币流动性池概念：只存一种代币选池形，项目方称 25% 手续费回购销毁 KADRO，12月27日上线。刚被点火：1h +206%、24h +2096%，1h 量约 $50K 接近市值本身，持有人约 201、流动性约 $18.7K，买卖税约 2.5%/2.5%。Top10 约 43%（含黑洞 7.9% 与合约地址 13.5%）、Top50 约 84%，筹码偏集中，5 个钱包浮盈 5 倍以上。Ave 无 mint/黑名单/外部调用标记，但 GoPlus 未能复核（X Layer 查询失败）、LP 锁定 0%，安全门未过。",
+      "posted_at": "2026-12-29 23:57",
+      "safety": {
+        "label": "未完全验证=暂不可买",
+        "status": "blocked"
+      },
+      "scores": {
+        "chips": 4,
+        "heat": 7,
+        "narrative": 5,
+        "timing": 2.5,
+        "weighted": 4.9
+      },
+      "stars": 2,
+      "symbol": "KADRO",
+      "tier": "地板下（<$120K）",
+      "trigger": "市值站稳 $120K 上方 + 回踩企稳不破前低 + GoPlus/LP 安全复核通过，再重新评估；跌回 $30K 下放弃。",
+      "verdict": "red",
+      "verdict_text": "不买：市值在 $120K 地板下 + 24h 已涨 20 倍多追高 + 安全未完全验证。"
+    },
+    {
+      "chain": "Solana",
+      "contract": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
+      "expectation": "预期在「Claude 创造的第一个物种/meme」概念被 Joel Comm 本人或 AI 圈持续传播、形成物种世界观扩散；没有明确催化剂日期，属叙事扩散型预期。",
+      "first_mcap_usd": 306020,
+      "image": "https://www.iconaves.com/ipfs/solana/6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump_888.webp",
+      "mcap_label": "$306K",
+      "name": "Mollop",
+      "narrative": "源于 Joel Comm 让 Claude 创造一个从未存在过的新物种 Mollop，项目方称是首个由 AI 创造的真正 meme，有官网 mollopworld.com 并挂 Joel Comm 的 X 帖，12月28日晚 pump.fun 上线。热度刚点火：1h +290%、1h 量约 $197K、持有人约 985、流动性约 $45K，但 5 分钟已回落、距高点约 -35%，是冲高后震荡位置。Top10 约 27.9%（含池子 7.3%），真实大户均约 3%，筹码不算脏；11 个钱包浮盈 5 倍以上，获利盘是主要抛压。GoPlus 复核通过，Ave 无 mint/黑名单标记，买卖笔数均衡不像貔貅。",
+      "posted_at": "2026-12-29 23:55",
+      "safety": {
+        "label": "安全复核通过",
+        "status": "ok"
+      },
+      "scores": {
+        "chips": 5.5,
+        "heat": 8,
+        "narrative": 6,
+        "timing": 3,
+        "weighted": 5.8
+      },
+      "stars": 3,
+      "symbol": "MOLLOP",
+      "tier": "早期档（$120K–$500K）",
+      "trigger": "回踩 $150K–$200K 企稳+量不枯，或放量站稳 $500K 上方，再重新评估；现价不追。",
+      "verdict": "yellow",
+      "verdict_text": "等触发：叙事有来源、安全过关，但 1h 涨近 3 倍的位置不追，等回踩或突破确认。"
+    },
+    {
       "chain": "BSC",
       "contract": "0x4c118f5a8dfc0c1a5735a23284b4419729dd7777",
       "expectation": "无明确事件预期，纯中文梗名热度；没有可验证的催化剂日期。",
       "first_mcap_usd": 10916,
+      "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiczvx64c5424vfbck65n6hwvnq6yuk657epujvm7dooosm5cjntum",
       "mcap_label": "$10.9K",
       "name": "诛仙台打DJ",
       "narrative": "中文荒诞梗名，链在 BSC 没错，但没查到可验证的故事来源、KOL 推动或产品。12月23日已上线、不是新盘；现市值约 $10.9K、58 个持有人，1h 量约 $1.4K、24h +43.9%，只是极小盘被一波资金点了一下。最大持仓约 47.6% 是合约地址，真实钱包 Top 均约 2.8%，筹码不算极端集中，但盘子太小，一笔单就能大幅改价。",
@@ -25,14 +81,14 @@
       "tier": "地板下远低于 $120K",
       "trigger": "市值站稳 $120K 上方 + 持有人/流动性明显扩容 + Ave 与 GoPlus 的 owner/LP 数据冲突查清，再重新评估；否则不跟踪。",
       "verdict": "red",
-      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。",
-      "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiczvx64c5424vfbck65n6hwvnq6yuk657epujvm7dooosm5cjntum"
+      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。"
     },
     {
       "chain": "BSC",
       "contract": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
       "expectation": "无明确事件预期，纯社区热度+动物梗。",
       "first_mcap_usd": 33000,
+      "image": "https://www.iconaves.com/prod_ipfs/m/v1/hd26b79736d1b23d9b1db832256daada2",
       "mcap_label": "$33K",
       "name": "Privacycat",
       "narrative": "「隐私猫」动物+隐私概念，故事来源、谁在推都未验证。1h +80%、24h +107% 刚被点火，但市值只有 $33K，一根大单就能拉飞也能砸穿。买卖笔数均衡不像貔貅，税 1%/1%，LP 锁定 0%，安全未复核通过。",
@@ -53,14 +109,14 @@
       "tier": "地板下（<$120K）",
       "trigger": "市值站稳 $120K 上方 + 安全复核通过 + 量不枯，再重新评估；跌回 $20K 下放弃。",
       "verdict": "red",
-      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
-      "image": "https://www.iconaves.com/prod_ipfs/m/v1/hd26b79736d1b23d9b1db832256daada2"
+      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。"
     },
     {
       "chain": "Solana",
       "contract": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "expectation": "无明确事件预期，纯热度；叙事查实前只配快进快出看。",
       "first_mcap_usd": 403000,
+      "image": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto",
       "mcap_label": "$403K",
       "name": "AI News Network",
       "narrative": "蹭 AI 新闻网络的名字，来源和产品都未验证。1h +1365%、1h 量是市值的近 3 倍，新盘极端点火；Top10 24.1% 不算脏，但早期浮盈大户多、有人浮盈 52 倍，获利盘随时能砸。",
@@ -81,8 +137,7 @@
       "tier": "早期档（$120K–$500K）",
       "trigger": "回踩 $150K–$200K 企稳+量不枯，或叙事来源查实，再重新评估。",
       "verdict": "red",
-      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
-      "image": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto"
+      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。"
     },
     {
       "chain": "X Layer",
