@@ -25,7 +25,8 @@
       "tier": "地板下远低于 $120K",
       "trigger": "市值站稳 $120K 上方 + 持有人/流动性明显扩容 + Ave 与 GoPlus 的 owner/LP 数据冲突查清，再重新评估；否则不跟踪。",
       "verdict": "red",
-      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。"
+      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。",
+      "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiczvx64c5424vfbck65n6hwvnq6yuk657epujvm7dooosm5cjntum"
     },
     {
       "chain": "BSC",
