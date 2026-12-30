@@ -193,7 +193,7 @@ function render(){
     d.style.top=Math.min(88,Math.max(12,y))+'%';
     d.style.animationDelay=(i*0.09)+'s';
     const pc=pct(c);
-    d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="" loading="lazy">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
+    d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
       <span class="lab">${esc(c.name)}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
     d.onclick=()=>{sel=c.contract;render()};
     radar.appendChild(d);
@@ -201,7 +201,7 @@ function render(){
   const c=coins.find(x=>x.contract===sel);
   const detail=document.getElementById('detail');
   detail.innerHTML=c?`
-    <div class="head"><div style="display:flex;gap:12px;align-items:center"><div class="dava">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="">`:esc((c.symbol||c.name).slice(0,2))}</div><div><div class="name">${esc(c.name)}</div>
+    <div class="head"><div style="display:flex;gap:12px;align-items:center"><div class="dava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div><div><div class="name">${esc(c.name)}</div>
       <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div></div>
       <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
     <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span><span class="chip">${'⭐'.repeat(c.stars)}</span>
@@ -230,7 +230,7 @@ function render(){
   if(sel!==lastSel){detail.classList.remove('fade-in');void detail.offsetWidth;detail.classList.add('fade-in');lastSel=sel;}
   document.getElementById('recent').innerHTML=coins.map(c=>`
     <div class="mini ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
-      <div class="n"><span class="thumb">${liveImg[c.contract]?`<img src="${esc(liveImg[c.contract])}" alt="" loading="lazy">`:esc((c.symbol||c.name).slice(0,1))}</span>${esc(c.name)} · ${esc(c.chain)}</div>
+      <div class="n"><span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>${esc(c.name)} · ${esc(c.chain)}</div>
       <div class="m">${esc(c.posted_at)}<br>${'⭐'.repeat(c.stars)} 首扫 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}</div>
     </div>`).join('');
 }
