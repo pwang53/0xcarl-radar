@@ -238,6 +238,23 @@
     .meta{font-size:12px}
     .narrative,.expect{font-size:13px;line-height:1.65}
   }
+
+  .mtabs{display:none}
+  @media(max-width:820px){
+    .work{display:flex;flex-direction:column;gap:10px}
+    .col{display:contents}
+    .radarpanel{order:1;width:100%}
+    .mtabs{display:flex;order:2;gap:4px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.07);border-radius:999px;padding:4px;width:100%;box-sizing:border-box}
+    .mtabs button{flex:1;background:transparent;border:none;color:var(--muted);border-radius:999px;padding:10px 4px;font-size:14px;font-weight:600}
+    .mtabs button.active{background:#bcfa34;color:#111}
+    .detail{order:3;width:100%}
+    .recent{order:4;width:100%}
+    body[data-mtab="list"] .detail{display:none}
+    body:not([data-mtab="list"]) .recent{display:none}
+    .recent .rows{max-height:none;overflow:visible}
+    header{position:static}
+    .blip .ava-wrap,.blip .ava{width:30px!important;height:30px!important}
+  }
 </style>
 </head>
 <body>
@@ -274,6 +291,7 @@
     <div class="legend">位置有含义：离中心越近综合排名越高（新鲜度+星级+结论+市值+共振）· 颜色按星级深浅</div>
   </section>
 </div>
+  <div class="mtabs"><button id="mt-detail" class="active" onclick="mTab('detail')">📖 叙事详情</button><button id="mt-list" onclick="mTab('list')">🏆 排行榜</button></div>
   <section class="panel detail side" id="detail"></section>
 </div>
   <div class="rows" id="recent"></div>
@@ -282,6 +300,7 @@
 <div class="actionbar" id="actionbar"></div>
 <footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值为价格快照，每 2 分钟更新一次；长时间无新币时评级时间不变属正常。</footer>
 <script>
+function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
 function pickCoin(ct){sel=ct;render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
