@@ -413,7 +413,7 @@ fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=recentOnly(d.coins);
   sel=coins[0]?.contract;
   document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;
-  render();loadLive().then(()=>{gtOverride().then(render)});setInterval(()=>{loadLive().then(()=>{gtOverride().then(render)})},20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();const fresh=recentOnly(d.coins);const oldSet=new Set(coins.map(c=>c.contract));const added=fresh.filter(c=>!oldSet.has(c.contract));if(JSON.stringify(fresh)!==JSON.stringify(coins)){coins=fresh;document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;if(added.length){sel=added[0].contract;toast('🛰️ 新币捕获：'+(added[0].symbol||added[0].name)+' ⭐'.repeat(added[0].stars));document.title='🛰️ 新币 '+(added[0].symbol||'')+' · 0xCARL 雷达';}render();loadLive();}}catch(e){}},30000);
+  render();gtOverride().then(render);loadLive().then(()=>{gtOverride().then(render)});setInterval(()=>{gtOverride().then(render);loadLive().then(()=>{gtOverride().then(render)})},20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();const fresh=recentOnly(d.coins);const oldSet=new Set(coins.map(c=>c.contract));const added=fresh.filter(c=>!oldSet.has(c.contract));if(JSON.stringify(fresh)!==JSON.stringify(coins)){coins=fresh;document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;if(added.length){sel=added[0].contract;toast('🛰️ 新币捕获：'+(added[0].symbol||added[0].name)+' ⭐'.repeat(added[0].stars));document.title='🛰️ 新币 '+(added[0].symbol||'')+' · 0xCARL 雷达';}render();loadLive();}}catch(e){}},30000);
 }).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
 </body>
