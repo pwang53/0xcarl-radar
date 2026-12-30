@@ -250,6 +250,7 @@
 <div class="actionbar" id="actionbar"></div>
 <footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
 <script>
+function pickCoin(ct){sel=ct;render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);
@@ -382,7 +383,7 @@ function render(){
   const greens=coins.filter(c=>c.verdict==='green'),yellows=coins.filter(c=>c.verdict==='yellow');
   const best=[...coins].filter(c=>pct(c)!==null).sort((a,b)=>pct(b)-pct(a))[0];
   const topAct=[...greens,...yellows].sort((a,b)=>b.scores.weighted-a.scores.weighted)[0];
-  const pick=c=>c?`onclick="sel='${esc(c.contract)}';render()"`:'';
+  const pick=c=>c?`onclick="pickCoin('${esc(c.contract)}')"`:'';
   document.getElementById('decision').innerHTML=`
     <div class="dcard" onclick="radarFilter='res';render()"><div class="t">🔥 双群共振</div><div class="v" style="color:var(--yellow)">${coins.filter(c=>c.resonance).length} 个</div><div class="s">点此只看共振币</div></div>
     <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].symbol||[...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
@@ -403,7 +404,7 @@ function render(){
     : searched;
   document.getElementById('recent').innerHTML=listCoins.map((c,i)=>{
     const pc=pct(c);
-    return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
+    return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="pickCoin('${esc(c.contract)}')">
       ${listMode==='board'?`<div class="rank">${i===0&&pc!==null?'👑':i+1}</div>`:''}
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
       <div class="info"><div class="n">${esc(c.symbol||c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
