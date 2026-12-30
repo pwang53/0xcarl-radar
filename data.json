@@ -1,6 +1,72 @@
 {
  "coins": [
   {
+   "name": "PATRICK STAR",
+   "symbol": "STAR",
+   "chain": "X Layer",
+   "contract": "0x4fe0a60f68d0e59cf74cdee18834a669dad3f204",
+   "posted_at": "2026-12-30 17:29",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://cdn.vect.fun/ipfs/bafkreid32q623nj4xabfws4tmt6rpyvdpyqvfyvjplrklswa2nr75mmrju",
+   "mcap_label": "$63,657",
+   "first_mcap_usd": 63657,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：派大星+OKX Star Xu双关梗，官方说法仅“OKX's favorite star”，燃烧与互动传闻未获官方确认且社区流传合约与本合约对不上；首扫约$63,657在地板下，5分钟急拉约+56%，安全未完全验证。现价不追。",
+   "narrative": "X Layer上的PATRICK STAR（STAR），vect.fun发行，2026-12-30 02:15创建，CrazyDAO的哎于17:29发出。介绍只有一句“OKX's favorite star”，挂X账号@Star_on_okx，叙事是派大星形象叠加OKX创始人Star Xu的双关梗。Ave摘要指出社区流传Star Xu互动、燃烧61%/70%供应量等说法，但官方推文未确认，且社区分享的合约地址与本X Layer合约不一致，Gate等平台的交易挑战/空投活动也未必指向本盘。17:32首扫市值约$63,657，流动性约$17.1K，holders约187；24h量约$128K、24h约+151%，1h约+99%、5分钟约+56%，是地板下薄盘急拉。Top10合计约43.5%，最大仓约13.5%为主池，其余大户约2.5%–5.0%，筹码偏集中。",
+   "expectation": "弱预期：赌Star Xu本人或OKX官方账号与本合约发生可验证互动，或燃烧说法被官方证实；无明确催化剂日期，若只是社区借名传谣，急拉后回撤风险高。",
+   "trigger": "不买。复评条件：官方渠道明确确认本合约，或放量站稳$120K地板上方且holders明显增长、安全门补齐；跌破$40K或量能枯竭则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买 Ave风险分55 无mint/黑名单/外部调用标记 但貔貅未知 LP锁定约1%",
+    "status": "unverified"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 5,
+    "timing": 2.5,
+    "chips": 3.5,
+    "weighted": 3.88
+   }
+  },
+  {
+   "name": "LayerOS App",
+   "symbol": "LOS",
+   "chain": "X Layer",
+   "contract": "0xecc778c7269b25ec677c00da4f7fa48145646be3",
+   "posted_at": "2026-12-30 17:26",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/h2cbfa102b3f5a795c2e3233b766a099d",
+   "mcap_label": "$53,545",
+   "first_mcap_usd": 53545,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：X Layer链上桌面产品叙事有官网和X承接，但代币与产品权益的联动未验证，首扫市值约$53,545在$120K地板下，创建不到1小时已大幅拉升且1h量超过市值，安全检查未完成。现价不追，只观察能否站上地板。",
+   "narrative": "X Layer上的LayerOS App（LOS），xeno.cash发行，2026-12-30 16:40创建，CrazyDAO的哎于17:26发出。项目自称是为X Layer打造的链上桌面：可在浏览器里发现新币、交易、管理组合、发项目并与AI交互，官网uselayeros.xyz与X账号@UseLayerOS均已挂出，Ave摘要称官方在推广桌面界面并加入合约复制/核验按钮。17:32首扫市值约$53,545，流动性约$16.7K，holders约260；创建后1h成交量约$80K、超过市值本身，买卖笔数约659/569，短时换手极高、刷量与机器人嫌疑不能排除。Top10持仓合计约37.2%，最大单仓约13.7%，其余大户约2.2%–3.6%。Ave同时提醒社区里有多个同名LOS项目（Analos、Lord of Sol等）造成身份混淆，本合约与LayerOS产品的真实绑定、代币用途都还没有可验证证据。",
+   "expectation": "弱预期：赌LayerOS桌面产品在X Layer生态里获得官方转发或真实用户增长，并把代币用途说清楚；无明确催化剂日期，若只是借产品名义发币蹭热度，地板下薄盘退潮会很快。",
+   "trigger": "不买。复评条件：放量站稳$120K地板上方、holders持续增长且安全检查补齐（貔貅/税/LP锁定），同时官网或官方X明确写出本合约与代币用途；跌回$30K下方或量能枯竭则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买 Ave风险分55 貔貅/税/LP锁定未核实（Ave风险接口暂无该币数据）",
+    "status": "unverified"
+   },
+   "scores": {
+    "narrative": 5,
+    "heat": 7,
+    "timing": 2,
+    "chips": 4,
+    "weighted": 4.75
+   }
+  },
+  {
    "name": "Pino",
    "symbol": "PINO",
    "chain": "Solana",
@@ -2110,6 +2176,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 16:10",
+ "updated_at": "2026-12-30 17:32",
  "price_updated_at": "2026-12-30 17:30 CST"
 }
