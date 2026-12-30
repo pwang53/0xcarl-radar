@@ -2,8 +2,36 @@
   "coins": [
     {
       "chain": "BSC",
+      "contract": "0x4c118f5a8dfc0c1a5735a23284b4419729dd7777",
+      "expectation": "无明确事件预期，纯中文梗名热度；没有可验证的催化剂日期。",
+      "first_mcap_usd": 10916,
+      "mcap_label": "$10.9K",
+      "name": "诛仙台打DJ",
+      "narrative": "中文荒诞梗名，链在 BSC 没错，但没查到可验证的故事来源、KOL 推动或产品。12月23日已上线、不是新盘；现市值约 $10.9K、58 个持有人，1h 量约 $1.4K、24h +43.9%，只是极小盘被一波资金点了一下。最大持仓约 47.6% 是合约地址，真实钱包 Top 均约 2.8%，筹码不算极端集中，但盘子太小，一笔单就能大幅改价。",
+      "posted_at": "2026-12-29 23:47",
+      "safety": {
+        "label": "未完全验证=暂不可买",
+        "status": "blocked"
+      },
+      "scores": {
+        "chips": 4,
+        "heat": 4,
+        "narrative": 3.5,
+        "timing": 2,
+        "weighted": 3.4
+      },
+      "stars": 1,
+      "symbol": "诛仙台",
+      "tier": "地板下远低于 $120K",
+      "trigger": "市值站稳 $120K 上方 + 持有人/流动性明显扩容 + Ave 与 GoPlus 的 owner/LP 数据冲突查清，再重新评估；否则不跟踪。",
+      "verdict": "red",
+      "verdict_text": "不买：市值远在 $120K 地板下 + 叙事无来源/无预期 + 安全数据有冲突。"
+    },
+    {
+      "chain": "BSC",
       "contract": "0x596dbc8b6d1905ac1a6c511c9dfa4538af80ffff",
       "expectation": "无明确事件预期，纯社区热度+动物梗。",
+      "first_mcap_usd": 33000,
       "mcap_label": "$33K",
       "name": "Privacycat",
       "narrative": "「隐私猫」动物+隐私概念，故事来源、谁在推都未验证。1h +80%、24h +107% 刚被点火，但市值只有 $33K，一根大单就能拉飞也能砸穿。买卖笔数均衡不像貔貅，税 1%/1%，LP 锁定 0%，安全未复核通过。",
@@ -24,13 +52,13 @@
       "tier": "地板下（<$120K）",
       "trigger": "市值站稳 $120K 上方 + 安全复核通过 + 量不枯，再重新评估；跌回 $20K 下放弃。",
       "verdict": "red",
-      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
-      "first_mcap_usd": 33000
+      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。"
     },
     {
       "chain": "Solana",
       "contract": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "expectation": "无明确事件预期，纯热度；叙事查实前只配快进快出看。",
+      "first_mcap_usd": 403000,
       "mcap_label": "$403K",
       "name": "AI News Network",
       "narrative": "蹭 AI 新闻网络的名字，来源和产品都未验证。1h +1365%、1h 量是市值的近 3 倍，新盘极端点火；Top10 24.1% 不算脏，但早期浮盈大户多、有人浮盈 52 倍，获利盘随时能砸。",
@@ -51,13 +79,13 @@
       "tier": "早期档（$120K–$500K）",
       "trigger": "回踩 $150K–$200K 企稳+量不枯，或叙事来源查实，再重新评估。",
       "verdict": "red",
-      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
-      "first_mcap_usd": 403000
+      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。"
     },
     {
       "chain": "X Layer",
       "contract": "0x3764aD7F3fc2470a2A0D45Fcbb068bCead210B8a",
       "expectation": "无明确事件预期，纯小盘热度。",
+      "first_mcap_usd": 10000,
       "mcap_label": "$10K",
       "name": "慢慢蜗牛",
       "narrative": "中文动物梗盘，但不在 BSC（中文叙事只玩 BSC 规则直接排除）。市值约 $10K、流动性 $6.7K，一笔稍大的单就能打穿价格；未开源、安全数据不完整无法核验。",
@@ -78,9 +106,8 @@
       "tier": "地板下远低于 $120K",
       "trigger": "无，不跟踪。",
       "verdict": "red",
-      "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。",
-      "first_mcap_usd": 10000
+      "verdict_text": "不买：中文盘不在 BSC + 市值远在地板下 + 安全未验证，不用盯。"
     }
   ],
-  "updated_at": "2026-12-29 23:37 CST"
+  "updated_at": "2026-12-29 23:51 CST"
 }
