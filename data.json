@@ -1,6 +1,42 @@
 {
  "coins": [
   {
+   "name": "rat-sdk",
+   "symbol": "RAT",
+   "chain": "Solana",
+   "contract": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
+   "posted_at": "2026-12-30 13:30",
+   "sender": "Sen",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$17K",
+   "first_mcap_usd": 17000,
+   "tier": "早期（$120K–$500K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买（异动复评）：13:30首扫约$17K在地板下未上雷达，15:10异动冲到约$151K站上$120K地板，复评时约$167K–$176K、盘中高点约$236K。站上地板不等于能买——5分钟涨幅约+1,130%、5分钟量约$227K超过市值本身、5分钟买卖约1,690/1,563笔，垂直拉升+机器人对冲刷量特征极重，时机分仅1.5。叙事是Rattle语言Solana开发库、仅挂一条X帖、无官网无TG，Ave还标rug风险100、貔貅状态未知。现价追进去就是给刷量盘接盘，不买。",
+   "narrative": "Solana pump.fun盘，2026-12-22 07:44 CST创建、12-30 13:27毕业到PumpSwap，CrazyDAO的Sen于13:30发出，首扫市值约$17K。Ave叙事摘要称rat-sdk源于项目方用Rattle编程语言打造的Solana开发库，主打快速运行、称账户查找代码经过数学证明；代币元数据只挂r4hu1k一条X帖、简介仅写Deployed using j7tracker.io，无官网、无Telegram，公开信息稀少，同名ExfilRat/RATSBNB/RatGPT等与本合约无关不能算它的社区。15:10异动提醒市值翻倍至约$151K，复评时约$167K（Ave）–$176K（DexScreener主池）、流动性约$26.9K、holders约595，盘中高价对应约$236K已回落约25%。量能极端异常：5分钟量约$227K、超过市值，5分钟买卖约1,690/1,563笔、1h量约$231K–$293K，笔数密度和量/市值比都是机器人对冲刷量盘的典型形态，真实买盘占比无法确认。筹码偏集中：主池约8.2%，最大钱包约3.9%，前九大钱包（不含池）合计约24.9%。",
+   "expectation": "无明确预期，纯热度/刷量：唯一可赌的是Rattle语言或r4hu1k源头帖继续发酵带来开发者圈关注，无项目方承接、无催化剂日期。刷量机器人一旦撤走，约$26.9K流动性的薄盘回撤会非常陡。",
+   "trigger": "不买。仅当量能恢复正常（5分钟量远低于市值）后仍能站稳$120K上方、holders持续增长且安全复核通过（貔貅状态/rug标记口径确认）时才重新评级；或回踩$60K–$80K企稳、刷量退潮后再看。垂直段绝不追。",
+   "scores": {
+    "narrative": 4.5,
+    "heat": 7.5,
+    "timing": 1.5,
+    "chips": 4,
+    "weighted": 4.58
+   },
+   "safety": {
+    "status": "warn",
+    "label": "⚠️未完全验证=暂不可买：GoPlus显示mint/freeze/metadata/balance-mutable/closable权限均无、无转账税/hook，权限面干净；但Ave貔貅状态未知（is_honeypot=-1）、rug风险标记100、风险分55、phishing约2.7%、cluster约0.2%。权限干净≠能追垂直刷量盘。"
+   },
+   "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/c962bb5facf04b28175c49a76b6e703555d4c535910de3e2046ebe5f20da3c19.webp",
+   "live_mcap_usd": 175987,
+   "live_liq_usd": 26866,
+   "live_vol_usd": 293497
+  },
+  {
    "name": "Quiet Goose",
    "symbol": "GOOSE",
    "chain": "X Layer",
@@ -1930,6 +1966,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 14:40",
+ "updated_at": "2026-12-30 15:12",
  "price_updated_at": "2026-12-30 15:10 CST"
 }
