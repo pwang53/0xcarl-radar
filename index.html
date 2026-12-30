@@ -25,8 +25,8 @@
   input[type=search]{background:rgba(255,255,255,.08);border:1px solid var(--stroke);color:var(--text);border-radius:999px;padding:9px 16px;font-size:13.5px;width:200px;outline:none;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);transition:border-color .2s,background .2s}
   input[type=search]:focus{border-color:rgba(100,210,255,.6);background:rgba(255,255,255,.12)}
   input[type=search]::placeholder{color:var(--muted)}
-  .decision{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
-  @media(max-width:820px){.decision{grid-template-columns:repeat(2,1fr)}}
+  .decision{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+  @media(max-width:820px){.decision{grid-template-columns:repeat(2,minmax(0,1fr))}}
   .dcard{border:1px solid var(--stroke);border-radius:20px;padding:15px 17px;cursor:pointer;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.045));backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);box-shadow:0 14px 36px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .2s}
   .dcard:hover{transform:translateY(-2px)}
   .dcard .t{font-size:12px;color:var(--muted);font-weight:600}
@@ -141,11 +141,12 @@
   .row:hover{background:rgba(255,255,255,.1);transform:translateX(3px)}
   .row.sel{border-color:rgba(100,210,255,.8)}
   .row.top{border-color:rgba(255,214,10,.55);background:linear-gradient(90deg,rgba(255,214,10,.13),rgba(255,255,255,.05))}
-  .rank{font-size:17px;font-weight:750;width:30px;text-align:center;color:var(--muted)}
+  .rank{font-size:16px;font-weight:750;width:26px;flex:none;text-align:center;color:var(--muted)}
   .row.top .rank{color:var(--gold)}
   .row .thumb{width:34px;height:34px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex:none;border:1.5px solid rgba(255,255,255,.3)}
   .row .info{flex:1;min-width:0}
   .row .n{font-weight:650;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row .chg b{white-space:nowrap}
   .row .m{color:var(--muted);font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .row .chg{text-align:right;flex:none}
   .row .chg b{font-size:19px;letter-spacing:-.5px}
@@ -348,9 +349,9 @@ function render(){
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
       <div class="info"><div class="n">${esc(c.name)} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
-        ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫 ${esc(c.mcap_label)}${live[c.contract]?' → 现 '+fmtMcap(live[c.contract]):''}`
+        ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · ${esc(c.mcap_label)}${live[c.contract]?' → '+fmtMcap(live[c.contract]):''}`
         : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} 首扫 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
-      <div class="chg"><b style="font-size:${listMode==='board'?'18':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b>${listMode==='board'?'<span>首扫至今</span>':''}</div>
+      <div class="chg"><b style="font-size:${listMode==='board'?'18':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
     </div>`}).join('');
 }
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
