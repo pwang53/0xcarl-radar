@@ -1,6 +1,72 @@
 {
  "coins": [
   {
+   "name": "The Collective",
+   "symbol": "Collective",
+   "chain": "Base",
+   "contract": "0x5c21f56c43caf54a99594518783eeef4c924972d",
+   "posted_at": "2026-12-30 10:30",
+   "sender": "小骆也很行",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$220K",
+   "first_mcap_usd": 219860,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：南洋理工教授AI代理叙事目前只有社区说法、无项目官方账号承接，且社区讨论的ticker是$COLLECT与本币Collective对不上，归属未核实；创建约1.5小时已涨约20倍、1h约+123%，首扫约$220K持有人仅约294，Top2合约地址合计约43.8%用途不明。现在追是给未核实故事接力，不碰。",
+   "narrative": "Base链Uniswap v4新盘，2026-12-30约10:10创建，CrazyDAO的小骆也很行于10:30发出。社区称The Collective源于南洋理工大学教授打造的AI代理叙事实验：一组AI代理用机器学习研究故事创作与分析，@0xNoxxx等账号持续看好并称其为面向未来的AI叙事；但材料里没有项目方官方推文，社区喊的ticker是$COLLECT，与本合约的Collective不一致，还混入Optimism/Base同名项目讨论，真实归属未独立核实。首扫市值约$219,860，主池流动性约$77K–$90K（相对市值较厚），但持有人仅约294，1h量约$182K、1h约+123%、创建以来约+2,030%。筹码Top1约28.8%、Top2约15.0%均为合约地址（合计约43.8%，疑似池子/金库/锁仓但用途未核实），其余大户各约1.6%–2.0%。",
+   "expectation": "弱预期：赌的是“教授+AI代理讲故事”被证实并被AI叙事资金持续追捧；但来历未核实、无官方承接、ticker对不上，一旦被证伪或热度转移，294个持有人的薄盘回撤会非常陡。无明确催化剂日期。",
+   "trigger": "不设买入触发。仅当教授/AI代理来历被官方渠道证实、Top2合约地址用途（锁仓/金库）查清、且价格回踩$100K–$130K企稳并有持续真实买盘时，才值得重新评级；在此之前一律不碰。",
+   "safety": {
+    "status": "ok",
+    "label": "GoPlus通过：非蜜罐，买卖税0%，不可增发，非代理，开源，无黑名单/暂停/隐藏owner；但Top2合约地址合计约43.8%用途未核实、持有人仅约294，筹码风险高"
+   },
+   "scores": {
+    "narrative": 5,
+    "heat": 7,
+    "timing": 2.5,
+    "chips": 3.5,
+    "weighted": 4.8
+   },
+   "image": ""
+  },
+  {
+   "name": "TwoHands",
+   "symbol": "HANDS",
+   "chain": "Solana",
+   "contract": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
+   "posted_at": "2026-12-30 10:21",
+   "sender": "Bysub",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$221K",
+   "first_mcap_usd": 221470,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：大仓切片场外撮合的机制叙事有真实产品承接（官网twohands.fun+官方X），但创建约1.5小时已涨约8倍、1h约+100%，首扫约$221K正是急拉中段；1h量约$703K约为市值3倍、1h交易约2.6万笔，机器人/高频对倒成分明显，cluster钱包率约30%。现在追性价比差，等回踩企稳或放量站稳更高位再评估。",
+   "narrative": "Solana pump.fun盘，2026-12-30约10:03创建，CrazyDAO的Bysub于10:21发出。TwoHands把大额持仓切成最多100份，用链接撮合买卖双方签名、代币与SOL一笔交易原子交换，卖大仓不砸盘、买家可折价接，平台不托管、零手续费，$HANDS是其配套币，口号“Shake on it”。首扫市值约$221,470，已毕业PumpSwap主池，流动性约$32K–$54K，持有人约2,162。热度极端：1h量约$703K（市值3倍以上）、1h买卖约14,027/12,282笔，量笔结构明显有机器人/高频成分，真实热度要打折。筹码主池约7.4%，其余大户单钱包约3%上下，但cluster钱包率约30.4%，早期钱包关联度不低。",
+   "expectation": "中等预期：赌“卖大仓不砸盘”的工具叙事被Solana大户/项目方真实采用、撮合链接在社区传播形成使用飞轮；但目前无可核实的使用量数据，也没有明确催化剂日期，若只是发币蹭工具故事，热度退潮后回撤会很快。同名HANDS项目多个，认准本合约。",
+   "trigger": "二选一再评估：①回踩$120K–$150K缩量企稳、1h量回落到与市值相称的水平且不再量超市值；②放量突破并站稳$350K上方、流动性同步增厚。急拉中不追，跌破$90K且量能萎缩则放弃。",
+   "safety": {
+    "status": "ok",
+    "label": "GoPlus通过：mint/freeze/closable权限均无，metadata不可改，无transfer fee/hook，买卖税0%，卖出正常；但cluster钱包率约30%、量能机器人嫌疑是主要风险"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 8,
+    "timing": 3,
+    "chips": 4.5,
+    "weighted": 5.7
+   },
+   "image": "https://www.iconaves.com/ipfs/solana/13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump_888.webp"
+  },
+  {
    "name": "Felon Musk",
    "symbol": "FELON",
    "chain": "Solana",
@@ -86,25 +152,25 @@
    "mcap_label": "$166K",
    "first_mcap_usd": 165934,
    "tier": "早期档（$120K–$500K）",
-   "stars": 3,
+   "stars": 4,
    "verdict": "yellow",
-   "verdict_text": "等触发：机制叙事有记忆点且热度极高，但创建约2小时已涨约5倍、1h约+103%，现在追是急拉接力；等回踩企稳或放量站稳更高位再评估。",
-   "narrative": "Solana pump.fun盘，12-30 07:17创建，CrazyDAO的Bysub 08:02发出。叙事是“Mr. Market只买不卖”：项目方称用交易创作者费持续买入$MM并锁到2126年，官网mmarket.fun与X账号@mmarketpf反复展示买入/锁仓记录，机制本身就是传播点。首扫市值约$166K（盘中曾约$181K），流动性约$27K，持有人约1,534，1h量约$348K（约为市值2倍）、1h约+103%，创建以来约+525%，热度在同批里最高。筹码Top10约32.3%（含约8.2%疑似池子），但多名早期持有人浮盈约10–17倍，急拉后止盈抛压大；同名$MM/$MMM合约不少，认准本合约。锁仓到2126年的说法尚未独立链上核实。",
+   "verdict_text": "等触发（异动复评）：此前设定的“放量站稳$300K上方看第二波”已触发——市值一度冲到约$512K、复评时约$446K，持有人增至约2,907，机制叙事得到第二波验证，升至4星；但1h仍约+40%、盘中自高点回落约-13%，现在追仍是急拉接力（时机分≤5只给🟡）。等回踩企稳或突破新高再评估。",
+   "narrative": "Solana pump.fun盘，12-30 07:17创建，CrazyDAO的Bysub 08:02发出。叙事是“Mr. Market只买不卖”：项目方称用交易创作者费持续买入$MM并锁到2126年，官网mmarket.fun与X账号@mmarketpf反复展示买入/锁仓记录，机制本身就是传播点。首扫市值约$166K（盘中曾约$181K），流动性约$27K，持有人约1,534，1h量约$348K（约为市值2倍）、1h约+103%，创建以来约+525%，热度在同批里最高。筹码Top10约32.3%（含约8.2%疑似池子），但多名早期持有人浮盈约10–17倍，急拉后止盈抛压大；同名$MM/$MMM合约不少，认准本合约。锁仓到2126年的说法尚未独立链上核实。 【12-30 11:40异动复评】脚本报市值$132K→$512K翻倍异动；复评时市值约$446K（首扫$165,934，约2.7倍），1h约+40%、1h量约$714K，流动性约$47K–$60K，持有人约2,907，第二波已确认；5分钟约-17%显示高点附近抛压在释放。锁仓到2126年的说法仍未独立链上核实。",
    "expectation": "中等预期：赌“永不卖出+创作者费回购锁仓”机制被Solana社区持续传播、锁仓记录不断更新形成飞轮；无明确催化剂日期，若锁仓只是话术或热度退潮，回撤会很快。",
-   "trigger": "回踩$90K–$120K缩量企稳、且锁仓/买入记录仍在持续更新再评估；或放量突破并站稳$300K上方、流动性同步增厚再看第二波。急拉中不追，跌破$70K且量能萎缩则放弃。",
+   "trigger": "二选一再评估：①回踩$280K–$330K缩量企稳、锁仓/买入记录仍在持续更新；②放量突破并站稳$550K上方、流动性同步增厚。急拉中不追，跌破$200K且量能萎缩则降级放弃。",
    "safety": {
     "status": "ok",
     "label": "GoPlus通过：mint/freeze权限无标记，买/卖税0%，卖出正常；但“锁到2126年”未独立核实，早期持有人浮盈高是主要抛压风险"
    },
    "scores": {
     "narrative": 6.5,
-    "heat": 9,
-    "timing": 3,
+    "heat": 9.5,
+    "timing": 4,
     "chips": 5,
-    "weighted": 6.2
+    "weighted": 6.5
    },
    "image": "https://www.iconaves.com/ipfs/solana/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump_888.webp",
-   "live_mcap_usd": 512172,
+   "live_mcap_usd": 445804,
    "live_vol_usd": 1203769,
    "live_liq_usd": 50752
   },
@@ -1709,6 +1775,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 09:40",
+ "updated_at": "2026-12-30 11:45",
  "price_updated_at": "2026-12-30 11:40 CST"
 }
