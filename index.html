@@ -240,7 +240,7 @@
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
-function isDead(c){if(liveVol[c.contract]>=10000&&liveTx1[c.contract]>0)return false;const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);if(ageH>1&&liveTx1[c.contract]===0&&liveVol[c.contract]!==undefined)return true;
+function isDead(c){if(liveVol[c.contract]>=10000&&liveTx1[c.contract]>=10)return false;const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);if(ageH>1&&liveTx1[c.contract]!==undefined&&liveTx1[c.contract]<5)return true;
   if(liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<10000)return true;
   if(ageH>1&&liveVol[c.contract]!==undefined&&liveVol[c.contract]<10000)return true;
   if(ageH>2&&live[c.contract]&&live[c.contract]<30000)return true;
