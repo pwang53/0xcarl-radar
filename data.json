@@ -1,6 +1,72 @@
 {
  "coins": [
   {
+   "name": "量子猫",
+   "symbol": "量子猫",
+   "chain": "X Layer",
+   "contract": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
+   "posted_at": "2026-12-30 01:43",
+   "sender": "me",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$4.09M",
+   "first_mcap_usd": 4094100,
+   "tier": "主档（$500K–$5M）",
+   "stars": 3,
+   "verdict": "red",
+   "verdict_text": "不买：X Layer真盘已在$4M量级且24h-24%下跌中，中文叙事不在BSC（按规则中文叙事只看BSC），现在进场是接下跌刀。",
+   "narrative": "X Layer（vect.fun）上的量子猫真盘，12-23创建，叙事是量子计算+抗量子密码+薛定谔猫梗的混搭，动物meme属性对路，附X账号@thequancat；此前Chad/52Hz多次喊单但无合约、扫描未定位真盘，12-27已冲到约$4.37M。Ave现市值约$4.09M、流动性约$270K、持有人约2029，24h量约$715K，但1h-7.4%、24h-24.1%，1h买卖额约$15.3K/$17.6K卖压略占上风，属大涨后回落阶段。Ave摘要指出官方推特材料缺失、社区喊单账号与项目官方关联未确认，同类仿盘合约众多需认准真盘。GoPlus显示合约已开源、非貔貅、无增发/黑名单/代理/外部调用，安全项基本过关，但LP锁定0%。",
+   "expectation": "弱预期：赌抗量子/量子计算话题再起或社区持续传播带来第二波；目前无明确催化剂日期，按热度衰减中的老盘处理。",
+   "trigger": "按中文叙事只看BSC的规则不参与；若后续考虑破例，也要等回踩$2.5M–$3M区缩量企稳、量能重新放大后再评估，下跌中不接。",
+   "safety": {
+    "status": "ok",
+    "label": "GoPlus已开源、非貔貅、无增发/黑名单/外部调用；LP锁定0%需注意"
+   },
+   "scores": {
+    "narrative": 6,
+    "heat": 6,
+    "timing": 4,
+    "chips": 5,
+    "weighted": 5.5
+   },
+   "image": "https://www.iconaves.com/token_icon/xlayer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb.webp"
+  },
+  {
+   "name": "币安小队",
+   "symbol": "安小队",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000007c846be936a8527777",
+   "posted_at": "2026-12-30 01:34",
+   "sender": "🍉",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$254K",
+   "first_mcap_usd": 33000,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：异动复评——市值从约$33K冲到$237K、现约$254K站上$120K地板，叙事对路但已涨约7倍且5分钟-27%剧烈回撤，安全未完全验证，现在追是高位接力。",
+   "narrative": "BSC flap.sh新盘，12-30 00:27创建，源于币安华语账号转发的“@AncoBinance 队伍逐渐庞大起来了”，做成“币安小队/安小队”社区梗，中文叙事在BSC方向对路，附币安华语推文链接；但Ave摘要指出官方未说明代币用途、团队背景或玩法，也未发现持续传播该币的明确账号，币安背书不存在、只是蹭推文梗。Ave市值约$254K（异动时$237K，首扫约$33K），流动性约$55K，持有人约933，1h量约$493K接近市值2倍、买卖笔数3466/3384基本对半，无貔貅式买卖失衡；但1h涨幅逾10倍、高点约$327K后5分钟-27%，属冲高后剧烈博弈。GoPlus显示合约未开源、貔貅状态未知，LP锁定0%，安全门未完全验证。",
+   "expectation": "弱预期：赌币安华语/CZ/何一后续再提Anco队伍梗带来二次传播；目前无任何官方互动证据，预期未兑现前按纯热度处理。",
+   "trigger": "回踩$120K–$150K区间缩量企稳、持有人不崩、安全复核通过（开源/貔貅状态确认）后再重新评估；冲高不追，跌破$120K地板放弃。",
+   "safety": {
+    "status": "blocked",
+    "label": "合约未开源、貔貅状态未知、LP锁定0%，未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 6.5,
+    "heat": 8.5,
+    "timing": 2.5,
+    "chips": 4,
+    "weighted": 5.8
+   },
+   "image": "https://www.iconaves.com/prod_ipfs/c/v1/bafybeieeuxjxs4f7rog253sa3pbebhfmhvj5eabwginoexhtzgpkvmdsna"
+  },
+  {
    "name": "瓦猫",
    "symbol": "瓦猫",
    "chain": "BSC",
@@ -1296,5 +1362,5 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 00:40 CST"
+ "updated_at": "2026-12-30 01:51 CST"
 }
