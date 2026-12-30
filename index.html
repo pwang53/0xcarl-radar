@@ -200,7 +200,7 @@
 <section class="panel recent side">
   <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
   <div class="sub" id="list-sub">最新捕获在前 · 点选查看详情</div>
-  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false,listMode='recent';render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
+  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false,listMode='recent',radarFilter='all';render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
   <div class="rows" id="recent"></div>
 </section>
 <div class="col">
@@ -217,13 +217,10 @@
         <span class="ring-label" style="top:5.5%">1–2★ 观察圈</span>
         <span class="ring-label" style="top:22%">3★ 跟踪圈</span>
         <span class="ring-label" style="top:38.5%">4–5★ 精选圈</span>
-        <span class="sector-label" style="top:9%;left:50%;transform:translateX(-50%)">BSC</span>
-        <span class="sector-label" style="bottom:8%;right:10%">SOLANA</span>
-        <span class="sector-label" style="bottom:8%;left:10%">X LAYER</span>
         <div class="core"></div>
       </div>
     </div>
-    <div class="legend">位置有含义：离中心越近星级越高 · 方向按链分扇区（上 BSC / 右下 Solana / 左下 X Layer）· 颜色 绿可买 橙等触发 红不买</div>
+    <div class="legend">位置有含义：离中心越近综合排名越高（新鲜度+星级+结论+市值+共振）· 颜色 绿可买 橙等触发 红不买</div>
   </section>
 </div>
   <section class="panel detail side" id="detail"></section>
@@ -234,7 +231,7 @@
 <div class="actionbar" id="actionbar"></div>
 <footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
-let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false,listMode='recent';
+let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false,listMode='recent',radarFilter='all';
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
 async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}
@@ -261,7 +258,9 @@ function render(){
     return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)} ${n}</button>`;
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
-  const allRows=visible();
+  const rf=[['all','全部'],['action','🟢🟡 可行动'],['res','🔥 共振'],['fresh','🕐 1小时内']];
+  document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
+  const allRows=visible().filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
       const fresh=Math.max(0,30-ageH*1.2);
       const mcap=c.first_mcap_usd||0;
@@ -272,40 +271,16 @@ function render(){
   if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
-  const placed=[];
-  const targets=rows.map(c=>{
-    const sector={'BSC':-90,'Solana':30,'X Layer':150}[c.chain]??-90;
-    const jitter=((hash(c.contract)%77)-38);
-    const ang=(sector+jitter)*Math.PI/180;
-    const rr=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
-    return {c,x:50+Math.cos(ang)*rr*50,y:50+Math.sin(ang)*rr*50};
-  });
-  // 斥力松弛：任意两币中心距至少 15% 盘径，迭代推开并拉回盘内
-  for(let iter=0;iter<200;iter++){
-    for(let i=0;i<targets.length;i++)for(let j=i+1;j<targets.length;j++){
-      const a=targets[i],b=targets[j];
-      let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
-      if(d<19){if(d<0.01){dx=(hash(a.c.contract)%10)-5;dy=(hash(b.c.contract)%10)-5;d=Math.hypot(dx,dy)||1;}
-        const push=(19-d)/2/d; a.x-=dx*push; a.y-=dy*push; b.x+=dx*push; b.y+=dy*push;}
-    }
-    targets.forEach(t=>{const dx=t.x-50,dy=t.y-50,d=Math.hypot(dx,dy);
-      if(d>44){t.x=50+dx/d*44;t.y=50+dy/d*44;}
-      if(d<9){t.x=50+(dx/(d||1))*9;t.y=50+(dy/(d||1))*9;}});
-  }
-  const posMap={}; targets.forEach(t=>posMap[t.c.contract]=t);
+  // 黄金角螺旋：按综合排名从中心向外均匀铺开，天然不重叠
+  const posMap={};
   rows.forEach((c,i)=>{
-    const sector={'BSC':-90,'Solana':30,'X Layer':150}[c.chain]??-90;
-    let jitter=((hash(c.contract)%77)-38);
-    for(let k=0;k<8;k++){
-      const a=(sector+jitter)*Math.PI/180, rr=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
-      const px=50+Math.cos(a)*rr*50, py=50+Math.sin(a)*rr*50;
-      if(!placed.some(q=>Math.hypot(q[0]-px,q[1]-py)<17)){placed.push([px,py]);break;}
-      jitter+=19; if(jitter>42)jitter-=84;
-      if(k===7)placed.push([px,py]);
-    }
-    const ang=(sector+jitter)*Math.PI/180;
-    const rad=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
-    const x=50+Math.cos(ang)*rad*50,y=50+Math.sin(ang)*rad*50;
+    const r=Math.sqrt((i+0.6)/Math.max(rows.length,1))*40;
+    const ang=(i*137.508-90)*Math.PI/180;
+    posMap[c.contract]={x:50+Math.cos(ang)*r,y:50+Math.sin(ang)*r};
+  });
+  rows.forEach((c,i)=>{
+    const tp=posMap[c.contract]||{x:50,y:50};
+    const x=tp.x,y=tp.y;
     const d=document.createElement('div');
     d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''} ${c.verdict==='red'&&c.contract!==sel?'mini-blip':''}`;
     d.style.left=Math.min(90,Math.max(10,x))+'%';
