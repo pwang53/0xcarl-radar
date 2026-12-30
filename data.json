@@ -1,6 +1,102 @@
 {
  "coins": [
   {
+   "name": "Wrapped TAO",
+   "symbol": "wTAO",
+   "chain": "Ethereum",
+   "contract": "0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
+   "posted_at": "2026-12-30 00:38",
+   "mcap_label": "$11.0M",
+   "first_mcap_usd": 10990952,
+   "tier": "$5M–$20M档（事件型脱锚，非meme主档）",
+   "stars": 3,
+   "verdict": "red",
+   "verdict_text": "不买：疑似黑客持续砸盘、wTAO严重脱锚，事件未澄清前是接飞刀，折价再大也不碰。",
+   "narrative": "以太坊上的Bittensor跨链封装代币wTAO，今天凌晨遭疑似黑客砸盘严重脱锚：原生TAO约$164（24h仅跌约7%），wTAO跌到约$49、24h -72%、1h -44%，折价约70%，盘中一度低至$17–24。Lookonchain称疑似黑客地址0xBace已卖出逾10万枚wTAO套现约$862万，且北京时间14:15又收到约49,750枚新铸wTAO继续出货；Upbit已暂停TAO充提。Ave市值约$11.0M、24h量约$12.8M、持有人约16,771，流动性约$2.3M。GoPlus：开源、非貔貅、买卖税0，但可铸造（跨链桥铸造机制），Top1钱包约12.2%。",
+   "expectation": "预期在事件澄清后桥资产足额确认、赎回/套利通道恢复、折价收敛回锚；前提未确认前无预期可言，纯事件博弈。",
+   "trigger": "黑客地址停止出货+官方确认桥资产与赎回恢复（或Upbit恢复充提）、折价企稳收敛后再重新评估；砸盘未停不接。",
+   "safety": {
+    "status": "blocked",
+    "label": "脱锚+疑似黑客出货未止，赎回未确认=不可买"
+   },
+   "scores": {
+    "narrative": 5,
+    "heat": 9,
+    "timing": 2,
+    "chips": 3,
+    "weighted": 5.1
+   },
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/token_icon/eth/0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44.png"
+  },
+  {
+   "name": "The Croc",
+   "symbol": "Croc",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000008749ffb11e7ca97777",
+   "posted_at": "2026-12-30 00:35",
+   "mcap_label": "$59K",
+   "first_mcap_usd": 58923,
+   "tier": "地板下（$50K–$120K预地板观察区）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：动物meme热度真实、筹码分散，但市值还在$120K地板下且安全未完全验证，等放量站上地板再评估，不提前买。",
+   "narrative": "BSC flap.sh新发的鳄鱼动物meme，约00:10创建，附X帖子链接。Ave市值约$59K（盘中曾冲到约$73K），1h +73%，1h量约$338K（约为市值5.7倍）、交易约6,124笔、持有人约601，买卖量基本对半，热度是真的。筹码较分散：Top1约11.7%疑似池子/内盘合约，最大真实钱包约2.7%。买卖税0、不可增发；但GoPlus暂无数据、合约未开源、LP锁定0%（内盘阶段），安全门未完全验证。",
+   "expectation": "无明确催化剂，动物meme纯热度；若触发进场按C档快进快出，不恋战。",
+   "trigger": "放量突破$120K并站稳、回踩不破且1h量能维持再评估小仓；冲上$200K且量扩张是强确认。地板下不买。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 4.5,
+    "heat": 8,
+    "timing": 3.5,
+    "chips": 6,
+    "weighted": 5.4
+   },
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreief7ygrjshmqf6sc45jehj5b36syrlmec5x4ltxpnxfvbqid5xuza"
+  },
+  {
+   "name": "Lunarlink",
+   "symbol": "月球链",
+   "chain": "BSC",
+   "contract": "0xca52000000000000000000a128b15d9b05e97777",
+   "posted_at": "2026-12-30 00:33",
+   "mcap_label": "$25K",
+   "first_mcap_usd": 24604,
+   "tier": "地板下（<$120K排除档）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：市值远在地板下，开盘冲高后已腰斩且卖压大于买盘，纯名字热度，无叙事无预期。",
+   "narrative": "BSC flap.sh新发中文名meme「月球链」，约00:32创建，附抖音视频链接，属中文短视频传播型。Ave市值仅约$25K，1h -52%（开盘冲高后一路回落），1h量约$135K、交易约2,811笔、持有人约411，卖出笔数多于买入，热度在退潮。Top1约77%疑似内盘未售出份额，真实钱包最大约5%。买卖税0、不可增发；GoPlus显示未开源、LP锁定0%，安全未完全验证。",
+   "expectation": "无明确预期：抖音传播型纯热度，无催化剂。",
+   "trigger": "放量站上$120K并企稳、买卖比转正再重新评估；地板下不接飞刀。",
+   "safety": {
+    "status": "blocked",
+    "label": "未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 3,
+    "heat": 6,
+    "timing": 2,
+    "chips": 4,
+    "weighted": 3.7
+   },
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/hebd860d6cf9c8549208dac4063b6750c"
+  },
+  {
    "stars": 2,
    "verdict": "red",
    "narrative": "BSC 上的 SUMMER，挂币安广场帖子链接。数据冲突：Ave 市值约 $235K、持有人约 792，但 DexScreener 主池市值只有约 $33K、24h 量约 $39K，两边差 7 倍，真实市值/流动性未核实前不能按主档/早期档对待。",
