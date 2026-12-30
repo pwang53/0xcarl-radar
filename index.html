@@ -319,7 +319,7 @@ function render(){
     <div class="head"><div style="display:flex;gap:12px;align-items:center"><div class="dava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div><div><div class="name">${esc(c.name)}</div>
       <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div></div>
       <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
-    <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span><span class="chip">${'⭐'.repeat(c.stars)}</span>
+    <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span>${c.sender?`<span class="chip">发送者 ${esc(c.sender)}</span>`:''}<span class="chip">${'⭐'.repeat(c.stars)}</span>
       <span class="chip">首扫市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span>${c.resonance?'<span class="chip" style="color:var(--yellow);border-color:rgba(255,159,10,.5)">🔥 双群共振</span>':''}</div>
     <div class="contract"><code>${esc(c.contract)}</code>
       <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
