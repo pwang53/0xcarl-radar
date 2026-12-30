@@ -6,10 +6,6 @@
    "chain": "X Layer",
    "contract": "0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb",
    "posted_at": "2026-12-30 01:43",
-   "sender": "me",
-   "sources": [
-    "CrazyDAO"
-   ],
    "resonance": false,
    "mcap_label": "$4.09M",
    "first_mcap_usd": 4094100,
@@ -39,10 +35,6 @@
    "chain": "BSC",
    "contract": "0xca520000000000000000007c846be936a8527777",
    "posted_at": "2026-12-30 01:34",
-   "sender": "🍉",
-   "sources": [
-    "CrazyDAO"
-   ],
    "resonance": false,
    "mcap_label": "$254K",
    "first_mcap_usd": 33000,
