@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>CrazyDAO 合约雷达</title>
+<title>0xCARL 雷达捕获器</title>
 <style>
   :root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--yellow:#d29922;--red:#f85149}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -40,7 +40,7 @@
 </style>
 </head>
 <body>
-<h1>📡 CrazyDAO 合约雷达</h1>
+<h1>📡 0xCARL 雷达捕获器</h1>
 <div class="sub" id="updated">加载中…</div>
 <div class="stats" id="stats"></div>
 <div class="filters">
@@ -112,7 +112,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=d.coins||[];
-  document.getElementById('updated').textContent='最后更新 '+d.updated_at+' · 新合约提取后自动评级上榜';
+  document.getElementById('updated').textContent='最后更新 '+d.updated_at+' · 新捕获合约自动评级上榜';
   render();
 }).catch(()=>{document.getElementById('updated').textContent='数据加载失败，请刷新';});
 </script>
