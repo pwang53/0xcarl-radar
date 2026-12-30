@@ -292,7 +292,7 @@ function render(){
     d.style.animationDelay=(i*0.09)+'s';
     const pc=pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
-      <span class="lab">${esc(c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
+      <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
     d.dataset.contract=c.contract;
     d.onclick=()=>{sel=c.contract;render()};
     radar.appendChild(d);
