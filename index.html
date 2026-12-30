@@ -269,6 +269,7 @@
   }
 
   @media(max-width:820px){.sweep,.afterglow{display:none!important}.blip{will-change:auto}}
+.copyic{background:none;border:none;color:var(--muted);font-size:15px;padding:2px 4px;cursor:pointer}
 </style>
 </head>
 <body data-mtab="list">
@@ -456,8 +457,8 @@ function render(){
     <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].symbol||coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
 
   document.getElementById('actionbar').innerHTML=c?`
-    <div class="who"><b>${esc(c.name)}</b><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
-    <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
+    <div class="who"><b>${esc(c.name)}</b> <button class="copyic" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
+    <a class="go" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener">𝕏 搜索</a>
     <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
