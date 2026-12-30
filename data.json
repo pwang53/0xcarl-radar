@@ -27,7 +27,10 @@
     "chips": 6,
     "weighted": 5.6
    },
-   "image": "https://www.iconaves.com/token_icon/bsc/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777.webp"
+   "image": "https://www.iconaves.com/token_icon/bsc/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777.webp",
+   "live_mcap_usd": 485747,
+   "live_vol_usd": 339648,
+   "live_liq_usd": 32540
   },
   {
    "name": "量子猫",
@@ -86,7 +89,9 @@
     "weighted": 5.8
    },
    "image": "https://www.iconaves.com/prod_ipfs/c/v1/bafybeieeuxjxs4f7rog253sa3pbebhfmhvj5eabwginoexhtzgpkvmdsna",
-   "live_mcap_usd": 313825
+   "live_mcap_usd": 272959,
+   "live_vol_usd": 1628477,
+   "live_liq_usd": 23357
   },
   {
    "name": "瓦猫",
@@ -174,7 +179,9 @@
    },
    "resonance": false,
    "image": "https://www.iconaves.com/token_icon/eth/0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44.png",
-   "live_mcap_usd": 25289733
+   "live_mcap_usd": 12971289,
+   "live_vol_usd": 19119174,
+   "live_liq_usd": 1691452
   },
   {
    "name": "The Croc",
@@ -204,7 +211,9 @@
    },
    "resonance": false,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreief7ygrjshmqf6sc45jehj5b36syrlmec5x4ltxpnxfvbqid5xuza",
-   "live_mcap_usd": 9202
+   "live_mcap_usd": 7512,
+   "live_vol_usd": 506621,
+   "live_liq_usd": 4036
   },
   {
    "name": "Lunarlink",
@@ -234,7 +243,9 @@
    },
    "resonance": false,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/hebd860d6cf9c8549208dac4063b6750c",
-   "live_mcap_usd": 11220
+   "live_mcap_usd": 9309,
+   "live_vol_usd": 277508,
+   "live_liq_usd": 5463
   },
   {
    "stars": 2,
@@ -264,7 +275,9 @@
    "tier": "早期档（$120K–$500K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreih5yqtgzd6ekc7cphk2cfsx7xgfnt4jke2swoh74hs7lqrcqe7cgu",
-   "live_mcap_usd": 150115
+   "live_mcap_usd": 178637,
+   "live_vol_usd": 1737690,
+   "live_liq_usd": 18103
   },
   {
    "chain": "Base",
@@ -294,7 +307,9 @@
    "verdict": "yellow",
    "verdict_text": "等触发：真产品叙事、安全过关，但一周横盘后单日拉 31% 到 $4.99M 且量薄，位置不好，等回踩平台或放量突破确认。",
    "resonance": true,
-   "live_mcap_usd": 4873548
+   "live_mcap_usd": 4807743,
+   "live_vol_usd": 185841,
+   "live_liq_usd": 572428
   },
   {
    "chain": "X Layer",
@@ -352,7 +367,9 @@
    "verdict": "yellow",
    "verdict_text": "等触发：叙事有来源、安全过关，但 1h 涨近 3 倍的位置不追，等回踩或突破确认。",
    "resonance": true,
-   "live_mcap_usd": 342090
+   "live_mcap_usd": 373316,
+   "live_vol_usd": 1114988,
+   "live_liq_usd": 47432
   },
   {
    "chain": "BSC",
@@ -411,7 +428,9 @@
    "verdict": "red",
    "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
    "resonance": true,
-   "live_mcap_usd": 28041
+   "live_mcap_usd": 22630,
+   "live_vol_usd": 18762,
+   "live_liq_usd": 8248
   },
   {
    "chain": "Solana",
@@ -441,7 +460,9 @@
    "verdict": "red",
    "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
    "resonance": true,
-   "live_mcap_usd": 412538
+   "live_mcap_usd": 429491,
+   "live_vol_usd": 1707156,
+   "live_liq_usd": 47883
   },
   {
    "chain": "X Layer",
@@ -499,7 +520,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiamwpwzslz77imcrp5kpf6do5lp4tkk4t7ksaum3m62hfgaxn4coe",
-   "live_mcap_usd": 6127
+   "live_mcap_usd": 4489,
+   "live_vol_usd": 756619,
+   "live_liq_usd": 3296
   },
   {
    "stars": 1,
@@ -557,7 +580,9 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/solana/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh_888_20261229160217.webp",
-   "live_mcap_usd": 2412540
+   "live_mcap_usd": 2206886,
+   "live_vol_usd": 3734064,
+   "live_liq_usd": 127820
   },
   {
    "stars": 2,
@@ -587,7 +612,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicbojijqu6bkfckngbaiksv4llkhk7rvytgriojqpykqarpati6oq",
-   "live_mcap_usd": 44292
+   "live_mcap_usd": 41703,
+   "live_vol_usd": 210841,
+   "live_liq_usd": 9685
   },
   {
    "stars": 1,
@@ -675,7 +702,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/6afd26fa59cd49b59bdc2f1541222e8b99593b422428211ba1f1c7540b503e6a.png",
-   "live_mcap_usd": 31352
+   "live_mcap_usd": 2056,
+   "live_vol_usd": 193515,
+   "live_liq_usd": 3176
   },
   {
    "stars": 1,
@@ -704,7 +733,9 @@
    "first_mcap_usd": 6832,
    "tier": "地板下（<$120K）",
    "resonance": true,
-   "live_mcap_usd": 5503
+   "live_mcap_usd": 5520,
+   "live_vol_usd": 87583,
+   "live_liq_usd": 5405
   },
   {
    "stars": 2,
@@ -734,7 +765,9 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000bdb78b7b145fb15d7f_888.webp",
-   "live_mcap_usd": 1093608
+   "live_mcap_usd": 1096066,
+   "live_vol_usd": 394722,
+   "live_liq_usd": 205089
   },
   {
    "stars": 2,
@@ -764,7 +797,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000b7fff6908221a6111b_888.webp",
-   "live_mcap_usd": 45146
+   "live_mcap_usd": 42312,
+   "live_vol_usd": 166709,
+   "live_liq_usd": 28704
   },
   {
    "stars": 1,
@@ -794,7 +829,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/thumbs/5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH_8eadb7cda28548c295523ff67b0ecf45_w144-fwebp-q78-a0.webp",
-   "live_mcap_usd": 30239
+   "live_mcap_usd": 30515,
+   "live_vol_usd": 1765858,
+   "live_liq_usd": 15105
   },
   {
    "stars": 1,
@@ -1024,7 +1061,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreieqwyy7qofmii233ybeimjvpizaaio4vrmwusuixp6jsynthfnsja",
-   "live_mcap_usd": 6914
+   "live_mcap_usd": 6921,
+   "live_vol_usd": 105083,
+   "live_liq_usd": 4915
   },
   {
    "stars": 1,
@@ -1054,7 +1093,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreic5mwsqvkdji7c2npuanufv2mntpzv64lridlpjf736poozfffqri",
-   "live_mcap_usd": 16829
+   "live_mcap_usd": 16829,
+   "live_vol_usd": 16990,
+   "live_liq_usd": 6350
   },
   {
    "stars": 3,
@@ -1084,7 +1125,9 @@
    "tier": "早期档（$120K–$500K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicrrwntsw4nvpubf6hw4he3o5zaywwiopfunjlfmz5mi2lceikpom",
-   "live_mcap_usd": 247486
+   "live_mcap_usd": 229541,
+   "live_vol_usd": 152653,
+   "live_liq_usd": 20327
   },
   {
    "stars": 2,
@@ -1258,7 +1301,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreid4m3i6n3mtp73mypqssbwvhlugxijp6zurvrgonbi7i7yzyxpx6e",
-   "live_mcap_usd": 8644
+   "live_mcap_usd": 7848,
+   "live_vol_usd": 163061,
+   "live_liq_usd": 4867
   },
   {
    "stars": 1,
@@ -1288,7 +1333,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/solana/7bRtEPhED4Xn5MpDxeJyYgoxKoE7kpJLzhXknhwopump_888.webp",
-   "live_mcap_usd": 11718
+   "live_mcap_usd": 11897,
+   "live_vol_usd": 666653,
+   "live_liq_usd": 6699
   },
   {
    "stars": 3,
@@ -1318,7 +1365,9 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/solana/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump_888.webp",
-   "live_mcap_usd": 1678096
+   "live_mcap_usd": 1697306,
+   "live_vol_usd": 693417,
+   "live_liq_usd": 125894
   },
   {
    "stars": 1,
@@ -1348,7 +1397,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/token_icon/bsc/0x1c049fbaecec99a4a22c81c41a1ca882b5167777.webp",
-   "live_mcap_usd": 29568
+   "live_mcap_usd": 29093,
+   "live_vol_usd": 115956,
+   "live_liq_usd": 8098
   },
   {
    "stars": 2,
@@ -1377,7 +1428,9 @@
    "first_mcap_usd": 96065,
    "tier": "地板下（<$120K）",
    "resonance": true,
-   "live_mcap_usd": 82894
+   "live_mcap_usd": 48130,
+   "live_vol_usd": 201461,
+   "live_liq_usd": 16468
   },
   {
    "stars": 1,
@@ -1408,5 +1461,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 03:01 CST"
+ "updated_at": "2026-12-30 03:01 CST",
+ "price_updated_at": "2026-12-30 03:04 CST"
 }
