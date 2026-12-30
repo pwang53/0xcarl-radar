@@ -11,30 +11,30 @@
     "CrazyDAO"
    ],
    "resonance": false,
-   "mcap_label": "$17K",
+   "mcap_label": "$113K",
    "first_mcap_usd": 17000,
-   "tier": "早期（$120K–$500K）",
+   "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
-   "verdict_text": "不买（异动复评）：13:30首扫约$17K在地板下未上雷达，15:10异动冲到约$151K站上$120K地板，复评时约$167K–$176K、盘中高点约$236K。站上地板不等于能买——5分钟涨幅约+1,130%、5分钟量约$227K超过市值本身、5分钟买卖约1,690/1,563笔，垂直拉升+机器人对冲刷量特征极重，时机分仅1.5。叙事是Rattle语言Solana开发库、仅挂一条X帖、无官网无TG，Ave还标rug风险100、貔貅状态未知。现价追进去就是给刷量盘接盘，不买。",
-   "narrative": "Solana pump.fun盘，2026-12-22 07:44 CST创建、12-30 13:27毕业到PumpSwap，CrazyDAO的Sen于13:30发出，首扫市值约$17K。Ave叙事摘要称rat-sdk源于项目方用Rattle编程语言打造的Solana开发库，主打快速运行、称账户查找代码经过数学证明；代币元数据只挂r4hu1k一条X帖、简介仅写Deployed using j7tracker.io，无官网、无Telegram，公开信息稀少，同名ExfilRat/RATSBNB/RatGPT等与本合约无关不能算它的社区。15:10异动提醒市值翻倍至约$151K，复评时约$167K（Ave）–$176K（DexScreener主池）、流动性约$26.9K、holders约595，盘中高价对应约$236K已回落约25%。量能极端异常：5分钟量约$227K、超过市值，5分钟买卖约1,690/1,563笔、1h量约$231K–$293K，笔数密度和量/市值比都是机器人对冲刷量盘的典型形态，真实买盘占比无法确认。筹码偏集中：主池约8.2%，最大钱包约3.9%，前九大钱包（不含池）合计约24.9%。",
-   "expectation": "无明确预期，纯热度/刷量：唯一可赌的是Rattle语言或r4hu1k源头帖继续发酵带来开发者圈关注，无项目方承接、无催化剂日期。刷量机器人一旦撤走，约$26.9K流动性的薄盘回撤会非常陡。",
-   "trigger": "不买。仅当量能恢复正常（5分钟量远低于市值）后仍能站稳$120K上方、holders持续增长且安全复核通过（貔貅状态/rug标记口径确认）时才重新评级；或回踩$60K–$80K企稳、刷量退潮后再看。垂直段绝不追。",
+   "verdict_text": "不买（15:20异动二次复评）：15:10首评时约$167K–$176K判垂直刷量不追，随后冲高约$351K（脚本异动峰值）又迅速砸回，复评时约$113K（Ave）–$117K（DexScreener主池），已跌回$120K地板下、距峰值约-67%。主池5分钟卖927笔 vs 买450笔、5分钟-8.8%~-13.9%，1h量约$354K–$379K约为市值的3倍多，刷量退潮+砸盘进行中。叙事仍是Rattle语言Solana开发库、仅挂一条X帖、无官网无TG，Ave rug标记100、貔貅未知。上一评的判断已被走势验证，现价更不能接。",
+   "narrative": "Solana pump.fun盘rat-sdk（RAT），2026-12-22创建、12-30 13:27毕业到PumpSwap，CrazyDAO的Sen于13:30发出，首扫市值约$17,000。Ave叙事摘要称其源于用Rattle编程语言打造的Solana开发库、主打数学证明，代币元数据只挂r4hu1k一条X帖、简介仅写Deployed using j7tracker.io，无官网、无Telegram，同名ExfilRat/RATSBNB等与本合约无关。15:10异动冲约$151K站上地板，首评约$167K–$176K判机器人对冲刷量（5分钟量$227K超市值、买卖约1,690/1,563笔）不追；15:20脚本再报1h量放大5倍、市值冲约$351K，复评时已砸回约$113K–$117K跌回地板下，流动性约$21.9K–$23.2K，holders约674。量能仍极端：1h量约$354K–$379K（约3倍市值）、1h买卖约3,166/4,374笔卖方占优，主池5分钟卖927 vs 买450，退潮砸盘未止。筹码偏集中：主池约8.2%，最大钱包约3.9%，前九大钱包（不含池）合计约24.9%。",
+   "expectation": "无明确预期，纯热度/刷量：唯一可赌的是Rattle语言或r4hu1k源头帖继续发酵，无项目方承接、无催化剂日期。刷量已在退潮，约$22K流动性的薄盘下方无支撑。",
+   "trigger": "不买。仅当刷量完全退潮后仍能站稳$120K上方、holders持续增长且安全复核通过（貔貅状态/rug标记口径确认）时才重新评级；或回踩$40K–$60K企稳、量能恢复正常后再看。砸盘段绝不接。",
    "scores": {
     "narrative": 4.5,
-    "heat": 7.5,
-    "timing": 1.5,
+    "heat": 7,
+    "timing": 1,
     "chips": 4,
-    "weighted": 4.58
+    "weighted": 4.35
    },
    "safety": {
     "status": "warn",
-    "label": "⚠️未完全验证=暂不可买：GoPlus显示mint/freeze/metadata/balance-mutable/closable权限均无、无转账税/hook，权限面干净；但Ave貔貅状态未知（is_honeypot=-1）、rug风险标记100、风险分55、phishing约2.7%、cluster约0.2%。权限干净≠能追垂直刷量盘。"
+    "label": "⚠️未完全验证=暂不可买：GoPlus显示mint/freeze/metadata/balance-mutable/closable权限均无、无转账税/hook，权限面干净；但Ave貔貅状态未知（is_honeypot=-1）、rug风险标记100、风险分55、phishing约2.8%。权限干净≠能接刷量退潮的砸盘。"
    },
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/c962bb5facf04b28175c49a76b6e703555d4c535910de3e2046ebe5f20da3c19.webp",
-   "live_mcap_usd": 116525,
-   "live_liq_usd": 21889,
-   "live_vol_usd": 417916
+   "live_mcap_usd": 112568,
+   "live_liq_usd": 23224,
+   "live_vol_usd": 379291
   },
   {
    "name": "Quiet Goose",
@@ -1966,6 +1966,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 15:12",
+ "updated_at": "2026-12-30 15:22",
  "price_updated_at": "2026-12-30 15:20 CST"
 }
