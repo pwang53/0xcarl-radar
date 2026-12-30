@@ -32,6 +32,7 @@
   .work{display:grid;grid-template-columns:320px minmax(0,1fr) 365px;gap:16px;align-items:start}
   .col{display:flex;flex-direction:column;gap:16px;min-width:0}
   .side{position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+  .detail.side>*{flex:none}
   .detail.side{overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
   .detail.side::-webkit-scrollbar{width:5px}
   .detail.side::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:99px}
