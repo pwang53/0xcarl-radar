@@ -15,7 +15,7 @@ jobs:
       - name: Update live mcap
         run: |
           python3 - <<'PY'
-          import json, urllib.request, time
+          import json, urllib.request, time, datetime
           d = json.load(open('data.json'))
           nets = {'BSC':'bsc','Solana':'solana','Base':'base','Ethereum':'eth'}
           by = {}
@@ -36,6 +36,7 @@ jobs:
                   except Exception as e:
                       print(n, e)
                   time.sleep(1)
+          d['price_updated_at']=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).strftime('%Y-%m-%d %H:%M CST')
           json.dump(d, open('data.json','w'), ensure_ascii=False, indent=1)
           PY
       - name: Commit
