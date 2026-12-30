@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "Pino",
+   "symbol": "PINO",
+   "chain": "Solana",
+   "contract": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+   "posted_at": "2026-12-30 16:20",
+   "sender": "Sen",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/solana/6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump_888.webp",
+   "mcap_label": "$1.76M",
+   "first_mcap_usd": 1759244,
+   "tier": "主档（$500K–$5M）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：自主AI鸟Pino叙事完整、动物+AI双属性、筹码分散且安全门通过，但首扫已约$1.76M、1h约+18%、24h约+45%，是拉升中段追入，时机一般。等回踩企稳或放量站稳更高位再复评，现价不追。",
+   "narrative": "Solana pump.fun盘Pino（PINO），2026-09-30创建、已毕业PumpSwap，CrazyDAO的Sen于12-30 16:20发出。叙事是一只没有预设性格、24/7住在3D虚拟小镇里的自主AI奇异鸟Pino：项目方称它从英国树莓派启动，持续公开记录自己上网、画猫、弹琴、形成偏好的过程，代币被设计成连接它的情绪、环境与社区投票；官网pinos.world、X账号@pino_the_bird、Telegram均已挂出，项目方称约6.5万关注（未独立核实）。16:30首扫市值约$1,759,244（Ave主池口径，DexScreener主池约$1.78M），主池流动性约$114K、另有Meteora池约$53K，holders约3,290；24h量约$146K–$171K、24h约+45%–48%、1h约+18%–20%，1h买卖笔数基本均衡（主池133/128），量能结构不像纯刷量。筹码分散：最大持仓约5.41%为Streamflow锁定仓，主池约3.5%，其余大户单仓约1.8%–2.3%，Top10合计约26.6%。Ave摘要提醒社区里有大量Moonshot投票任务式扩散、且存在其他PINO合约与形象混淆，代币是否真能影响Pino行为仍待实际功能演示。",
+   "expectation": "中等预期：赌自主AI鸟Pino的持续直播/演示发酵、Moonshot投票或社区投票功能真正上线，让代币与Pino行为/情绪的联动从说法变成可验证功能；无明确催化剂日期，若只是任务式投票热度，拉升后回撤会较快。",
+   "trigger": "二选一再复评：①回踩$1.1M–$1.3M缩量企稳、holders不流失；②放量突破并站稳$2.2M上方、24h量同步放大到$250K以上。现价（约$1.76M、1h+18%）不追；跌破$900K且量能萎缩则放弃。",
+   "safety": {
+    "label": "GoPlus通过 mint/freeze/metadata无权限 无转账税/hook LP黑洞锁定；Ave风险等级低（风险分55、rug标记30、phishing约9.2%）",
+    "status": "pass"
+   },
+   "scores": {
+    "narrative": 7,
+    "heat": 6,
+    "timing": 4,
+    "chips": 7,
+    "weighted": 6.15
+   }
+  },
+  {
    "name": "Sakura",
    "symbol": "SAKURA",
    "chain": "Solana",
