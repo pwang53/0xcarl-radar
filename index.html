@@ -81,7 +81,7 @@ function render(){
   <div class="card ${c.verdict}">
     <div class="top">
       <div><div class="name">${esc(c.name)} <span style="color:var(--muted);font-size:13px">${esc(c.symbol)}</span></div>
-      <div class="meta">${esc(c.chain)} · 群里 ${esc(c.posted_at)} 发出</div></div>
+      <div class="meta">${esc(c.chain)} · 捕获于 ${esc(c.posted_at)}</div></div>
       <span class="badge ${c.verdict}">${verdictLabel[c.verdict]}</span>
     </div>
     <div class="row">
