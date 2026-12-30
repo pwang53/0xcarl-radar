@@ -246,6 +246,9 @@ const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function hash(s){let h=0;for(const ch of s)h=(h*31+ch.charCodeAt(0))>>>0;return h}
+function relTime(ts){const t=Date.parse(String(ts||'').replace(' ','T'));if(isNaN(t))return '';
+  const m=Math.max(0,Math.round((Date.now()-t)/6e4));
+  return m<1?'刚刚':m<60?m+'分钟前':m<1440?Math.floor(m/60)+'小时前':Math.floor(m/1440)+'天前';}
 function recentOnly(list){const cut=Date.now()-7*864e5;return (list||[]).filter(c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));return isNaN(t)||t>=cut;});}
 function visible(){return coins.filter(c=>(chain==='all'||c.chain===chain)&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
@@ -377,7 +380,7 @@ function render(){
       <div class="info"><div class="n">${esc(c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
         ? `${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)}`
-        : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
+        : `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫市值 ${esc(c.mcap_label)}`}</div></div>
       <div class="chg"><b style="font-size:${listMode==='board'?'16':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
     </div>`}).join('');
 }
