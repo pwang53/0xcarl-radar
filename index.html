@@ -86,6 +86,8 @@
     box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 18px currentColor;transition:transform .25s}
   .blip:hover .ava{transform:scale(1.14)}
   .blip.sel .ava{border-color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.45),0 0 28px rgba(100,210,255,.95)}
+  .blip.mini-blip .ava-wrap,.blip.mini-blip .ava{width:26px;height:26px}
+  .blip.mini-blip .lab{display:none}
   .blip .lab{margin-top:5px;display:inline-block;background:rgba(8,13,22,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:2px 8px;font-size:11px;font-weight:600;color:var(--text);white-space:nowrap;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 16px rgba(0,0,0,.35)}
   .blip .lab .up{color:var(--mint)} .blip .lab .down{color:#ff8a80}
   .ava img,.dava img,.mini img{width:100%;height:100%;object-fit:cover}
@@ -256,7 +258,7 @@ function render(){
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
   const allRows=visible();
-  const rows=[...allRows].sort((a,b)=>(b.verdict!=='red')-(a.verdict!=='red')||b.stars-a.stars).slice(0,18);
+  const rows=[...allRows].sort((a,b)=>(b.verdict!=='red')-(a.verdict!=='red')||b.stars-a.stars).slice(0,14);
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（优先可行动+高星）`;
   if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
@@ -276,7 +278,7 @@ function render(){
     const rad=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
     const x=50+Math.cos(ang)*rad*50,y=50+Math.sin(ang)*rad*50;
     const d=document.createElement('div');
-    d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''}`;
+    d.className=`blip ${c.verdict} ${c.contract===sel?'sel':''} ${c.verdict==='red'&&c.contract!==sel?'mini-blip':''}`;
     d.style.left=Math.min(90,Math.max(10,x))+'%';
     d.style.top=Math.min(90,Math.max(10,y))+'%';
     d.style.animationDelay=(i*0.09)+'s';
