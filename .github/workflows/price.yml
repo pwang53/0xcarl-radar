@@ -36,6 +36,23 @@ jobs:
                   except Exception as e:
                       print(n, e)
                   time.sleep(1)
+          
+          # 非BSC链用DexScreener最优池(流动性+量),GT会选薄池子虚高
+          for c in d['coins']:
+              if c['chain']=='BSC': continue
+              try:
+                  req=urllib.request.Request('https://api.dexscreener.com/latest/dex/tokens/'+c['contract'],headers={'User-Agent':'Mozilla/5.0'})
+                  dd=json.load(urllib.request.urlopen(req,timeout=15))
+                  pairs=[p for p in (dd.get('pairs') or []) if p.get('marketCap') or p.get('fdv')]
+                  pairs.sort(key=lambda p: ((p.get('liquidity') or {}).get('usd') or 0)+((p.get('volume') or {}).get('h24') or 0), reverse=True)
+                  if pairs:
+                      p=pairs[0]
+                      c['live_mcap_usd']=round(p.get('marketCap') or p.get('fdv'))
+                      c['live_vol_usd']=round((p.get('volume') or {}).get('h24') or 0)
+                      c['live_liq_usd']=round((p.get('liquidity') or {}).get('usd') or 0)
+              except Exception as e:
+                  print('dex',c['symbol'],e)
+              time.sleep(0.3)
           d['price_updated_at']=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).strftime('%Y-%m-%d %H:%M CST')
           json.dump(d, open('data.json','w'), ensure_ascii=False, indent=1)
           PY
