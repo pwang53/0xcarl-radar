@@ -110,7 +110,10 @@
 let coins=[],chain='all',query='',sel=null,live={},liveImg={};
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
-async function loadLive(){const el=document.getElementById('scancount');await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}}));render();const t=new Date();document.getElementById('scancount').textContent+=` · 价格 ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} 更新`;}
+async function loadLive(){const el=document.getElementById('scancount');await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}
+    if(!live[c.contract]){const nets={'BSC':['bsc'],'Solana':['solana'],'X Layer':['xlayer','x-layer']}[c.chain]||[];
+      for(const n of nets){try{const r=await fetch(`https://api.geckoterminal.com/api/v2/simple/networks/${n}/token_price/${encodeURIComponent(c.contract)}?include_market_cap=true&mcap_fdv_fallback=true`);const d=await r.json();const a=d.data&&d.data.attributes;const mc=a&&a.market_cap_usd&&Object.values(a.market_cap_usd)[0];if(mc){live[c.contract]=parseFloat(mc);break;}}catch(e){}}}
+  }));render();const t=new Date();document.getElementById('scancount').textContent+=` · 价格 ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} 更新`;}
 const tierOf=c=>c.verdict==='green'?'精选':c.verdict==='yellow'?'跟踪':'降温';
 const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 不买'};
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
@@ -152,7 +155,8 @@ function render(){
       <span class="chip">市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span></div>
     <div class="contract"><code>${esc(c.contract)}</code>
       <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制'">复制合约</button>
-      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a></div>
+      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
+      <a href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a></div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)} · ${verdictLabel[c.verdict]}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
     <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
     <div class="box"><div class="lab">首扫至今 · 市值</div>
