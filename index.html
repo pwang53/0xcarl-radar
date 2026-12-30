@@ -381,7 +381,7 @@ function render(){
       <div class="m">${listMode==='board'
         ? `${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)}`
         : `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫市值 ${esc(c.mcap_label)}`}</div></div>
-      <div class="chg"><b style="font-size:${listMode==='board'?'16':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b></div>
+      <div class="chg"><b style="font-size:${listMode==='board'?'16':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b>${listMode==='recent'?`<span>${relTime(c.posted_at)}</span>`:''}</div>
     </div>`}).join('');
 }
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
