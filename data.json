@@ -1,6 +1,42 @@
 {
  "coins": [
   {
+   "name": "Quiet Goose",
+   "symbol": "GOOSE",
+   "chain": "X Layer",
+   "contract": "0xd150b74072020a0ce526ad1ea945ea5c46e0ff72",
+   "posted_at": "2026-12-30 14:08",
+   "sender": "oxfang",
+   "sources": [
+    "钻在OK"
+   ],
+   "resonance": false,
+   "mcap_label": "$22K",
+   "first_mcap_usd": 21928,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：首扫市值约$21,928，在$120K地板下；Ave简介写明是XENO团队用作示例的币，无独立叙事与预期。24h虽+1,202%，但已从约$65K高点回落约66%、1h -25.2%，且安全未完全验证（未开源、貔貅状态未知、LP锁定0%）。",
+   "narrative": "X Layer（xeno.cash发行、Uniswap v4 GOOSE/wNVDAx池）上的Quiet Goose，2026-12-29 20:07 CST创建。Ave简介原文称它被XENO团队用作示例（used by the XENO team as examples）并挂XenoDotCash推文链接，本质是演示/示例币，没有独立的鹅叙事、社区推动或催化剂；Ave摘要里Gooseman/CS的故事是其他同名GOOSE的混淆，不归到这个合约。14:11首扫市值约$21,928、流动性约$9,372、holders约191，24h量约$150K、1h量约$12.3K，热度真实存在但已在退潮：24h +1,202%后1h -25.2%，距约$65K高点已回落约66%。",
+   "expectation": "无预期，纯热度/示例币：唯一可赌的是XENO团队继续拿它做演示带来流量，无项目方承接、无催化剂日期，演示结束热度即可能归零。",
+   "trigger": "不买。仅当放量突破并站稳$120K、holders持续增长且安全复核通过（开源/貔貅状态/LP锁定口径确认）时才重新评级；在此之前不追。",
+   "scores": {
+    "narrative": 3,
+    "heat": 6.5,
+    "timing": 2.5,
+    "chips": 3.5,
+    "weighted": 3.85
+   },
+   "safety": {
+    "status": "warn",
+    "label": "⚠️未完全验证=暂不可买：GoPlus显示合约未开源、is_in_dex=0（未识别v4 hook池），Ave貔貅状态未知（is_honeypot=-1）、风险分55、LP锁定0%、买/卖税各约3%（hook池口径）；无增发/黑名单/外部调用标记，creator余额0。Top10约41.9%（Top1约19.3%为合约地址，疑似池子）。"
+   },
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/hf2d29fd46f5779ff96dd6e1717b4f70f",
+   "live_mcap_usd": 21928,
+   "live_liq_usd": 9372,
+   "live_vol_usd": 150403
+  },
+  {
    "name": "SockCoin",
    "symbol": "SOCK",
    "chain": "BSC",
@@ -1889,6 +1925,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 13:00",
+ "updated_at": "2026-12-30 14:11",
  "price_updated_at": "2026-12-30 14:10 CST"
 }
