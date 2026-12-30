@@ -32,9 +32,12 @@
   .dcard .t{font-size:12px;color:var(--muted);font-weight:600}
   .dcard .v{font-size:21px;font-weight:730;letter-spacing:-.4px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .dcard .s{font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .work{display:grid;grid-template-columns:305px minmax(0,1fr) 365px;gap:16px;align-items:start}
+  .work{display:grid;grid-template-columns:335px minmax(0,1fr) 375px;gap:16px;align-items:start}
   .col{display:flex;flex-direction:column;gap:16px;min-width:0}
   .side{position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+  .detail.side{overflow-y:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
+  .detail.side::-webkit-scrollbar{width:5px}
+  .detail.side::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:99px}
   .side .rows{overflow-y:auto;padding-right:2px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.25) transparent}
   .side .rows::-webkit-scrollbar{width:5px}
   .side .rows::-webkit-scrollbar-thumb{background:rgba(255,255,255,.22);border-radius:99px}
@@ -49,8 +52,8 @@
   .scanrow{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;padding:8px 2px 2px}
 
   /* ---------- 雷达盘 ---------- */
-  .radar-wrap{display:flex;justify-content:center;padding:14px 0 6px}
-  .radar{position:relative;width:min(480px,88vw);aspect-ratio:1;border-radius:50%;
+  .radar-wrap{display:flex;justify-content:center;padding:10px 0 2px}
+  .radar{position:relative;width:min(430px,88vw);aspect-ratio:1;border-radius:50%;
     background:radial-gradient(circle at 50% 50%,rgba(99,230,190,.10) 0%,rgba(20,60,70,.20) 42%,rgba(6,18,28,.55) 78%,rgba(4,10,18,.75) 100%);
     box-shadow:0 0 0 1px rgba(100,210,255,.22),0 0 44px rgba(45,212,191,.16),inset 0 0 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
   .rings{position:absolute;inset:0;border-radius:50%;
@@ -58,9 +61,9 @@
   .spokes{position:absolute;inset:0;border-radius:50%;opacity:.5;
     background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(100,210,255,.16) 0deg,rgba(100,210,255,.16) .6deg,transparent .6deg,transparent 30deg);
     -webkit-mask:radial-gradient(circle,transparent 0 12%,#000 13%);mask:radial-gradient(circle,transparent 0 12%,#000 13%)}
-  .ticks{position:absolute;inset:-7px;border-radius:50%;opacity:.55;
+  .ticks{position:absolute;inset:-5px;border-radius:50%;opacity:.32;
     background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(180,235,255,.7) 0deg,rgba(180,235,255,.7) .8deg,transparent .8deg,transparent 10deg);
-    -webkit-mask:radial-gradient(circle,transparent 0 calc(50% - 9px),#000 calc(50% - 8px));mask:radial-gradient(circle,transparent 0 calc(50% - 9px),#000 calc(50% - 8px))}
+    -webkit-mask:radial-gradient(circle,transparent 0 calc(50% - 6px),#000 calc(50% - 5px));mask:radial-gradient(circle,transparent 0 calc(50% - 6px),#000 calc(50% - 5px))}
   .sweep{position:absolute;inset:0;border-radius:50%;animation:sweep 6s linear infinite;
     background:conic-gradient(from 0deg at 50% 50%,rgba(99,230,190,.34) 0deg,rgba(99,230,190,.10) 42deg,transparent 78deg)}
   .sweep::after{content:"";position:absolute;left:50%;top:0;width:2px;height:50%;margin-left:-1px;border-radius:2px;
@@ -134,7 +137,7 @@
   .board,.recent{margin-top:0}
   .board h3{font-size:16px;font-weight:650}
   .rows{margin-top:12px;display:flex;flex-direction:column;gap:8px}
-  .row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:10px 14px;cursor:pointer;transition:all .25s}
+  .row{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:10px 14px;cursor:pointer;transition:all .25s}
   .row:hover{background:rgba(255,255,255,.1);transform:translateX(3px)}
   .row.sel{border-color:rgba(100,210,255,.8)}
   .row.top{border-color:rgba(255,214,10,.55);background:linear-gradient(90deg,rgba(255,214,10,.13),rgba(255,255,255,.05))}
@@ -143,7 +146,7 @@
   .row .thumb{width:34px;height:34px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex:none;border:1.5px solid rgba(255,255,255,.3)}
   .row .info{flex:1;min-width:0}
   .row .n{font-weight:650;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .row .m{color:var(--muted);font-size:11.5px;margin-top:2px}
+  .row .m{color:var(--muted);font-size:11px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .row .chg{text-align:right;flex:none}
   .row .chg b{font-size:19px;letter-spacing:-.5px}
   .row .chg span{display:block;color:var(--muted);font-size:11px;margin-top:1px}
@@ -258,9 +261,17 @@ function render(){
   if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
+  const placed=[];
   rows.forEach((c,i)=>{
     const sector={'BSC':-90,'Solana':30,'X Layer':150}[c.chain]??-90;
-    const jitter=((hash(c.contract)%77)-38);
+    let jitter=((hash(c.contract)%77)-38);
+    for(let k=0;k<8;k++){
+      const a=(sector+jitter)*Math.PI/180, rr=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
+      const px=50+Math.cos(a)*rr*50, py=50+Math.sin(a)*rr*50;
+      if(!placed.some(q=>Math.hypot(q[0]-px,q[1]-py)<17)){placed.push([px,py]);break;}
+      jitter+=19; if(jitter>42)jitter-=84;
+      if(k===7)placed.push([px,py]);
+    }
     const ang=(sector+jitter)*Math.PI/180;
     const rad=[0,0.84,0.68,0.50,0.32,0.17][c.stars]||0.84;
     const x=50+Math.cos(ang)*rad*50,y=50+Math.sin(ang)*rad*50;
