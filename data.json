@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "stars": 2,
+   "verdict": "red",
+   "narrative": "X Layer 上的 Xeno（xeno.cash），12-30 00:46 双群再次共振。Ave市值约$599K（首扫$664K，约-10%），持有人约795（首扫777），1h +12.6%、1h量约$94K（约市值16%）、24h量约$423K，但24h涨幅已约+1263%，属大涨后高位震荡。合约固定供应10亿、无税无黑名单无暂停；但主池是带未开源 hooks 的 Uniswap V4 池，hooks可改费率甚至拦截转账，LP锁定0%，Ave风险分55。叙事来源与传播面仍未验证。",
+   "expectation": "无明确预期：只有官网链接，未见持续传播或催化剂，纯热度；双群共振只是热度信号，不构成预期。",
+   "trigger": "叙事来源验证清楚 + hooks风险复核通过 + 回踩企稳（如$350K–$450K缩量止跌）后再重新评估；高位放量冲高不追。",
+   "verdict_text": "不买：双群再次共振、量能回暖，但24h已涨约13倍、叙事仍未验证且V4 hooks风险未解，现在追是高位接力。",
+   "safety": {
+    "status": "blocked",
+    "label": "V4 hooks未开源，未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 4,
+    "heat": 6.5,
+    "timing": 2.5,
+    "chips": 4,
+    "weighted": 4.3
+   },
+   "name": "Xeno",
+   "symbol": "XENO",
+   "chain": "X Layer",
+   "contract": "0x69d144e18322b8e128c881f0947c76d4001fc9e9",
+   "posted_at": "2026-12-30 00:46",
+   "mcap_label": "$599K",
+   "first_mcap_usd": 664238,
+   "tier": "主档（$500K–$5M）",
+   "resonance": true,
+   "sources": [
+    "CrazyDAO",
+    "选53"
+   ],
+   "image": "https://www.iconaves.com/token_icon/xlayer/0x69d144e18322b8e128c881f0947c76d4001fc9e9_1798598598.webp"
+  },
+  {
    "name": "Wrapped TAO",
    "symbol": "wTAO",
    "chain": "Ethereum",
@@ -292,39 +325,6 @@
     "CrazyDAO",
     "选53"
    ]
-  },
-  {
-   "stars": 2,
-   "verdict": "red",
-   "narrative": "X Layer 上的 Xeno（xeno.cash），双群共振时市值约 $664K、持有人约 777。合约为固定供应、无税无黑名单，但主池是带 hooks 的 Uniswap V4 池，hooks 可改费率甚至拦截转账；叙事来源与传播面未验证，Ave 无量能数据。",
-   "expectation": "无明确预期：只有官网链接，未见持续传播或催化剂，属纯热度。",
-   "trigger": "叙事来源验证清楚 + hooks 风险复核通过 + 量能数据可查，再重新评估。",
-   "verdict_text": "不买：市值虽过主档线，但叙事未验证 + V4 hooks 风险 + X Layer 数据不全。",
-   "safety": {
-    "status": "blocked",
-    "label": "V4 hooks风险，未完全验证=暂不可买"
-   },
-   "scores": {
-    "narrative": 4,
-    "heat": 5,
-    "timing": 3,
-    "chips": 4,
-    "weighted": 4.0
-   },
-   "name": "Xeno",
-   "symbol": "XENO",
-   "chain": "X Layer",
-   "contract": "0x69d144e18322b8e128c881f0947c76d4001fc9e9",
-   "posted_at": "2026-12-29 23:18",
-   "mcap_label": "$664K",
-   "first_mcap_usd": 664238,
-   "tier": "主档（$500K–$5M）",
-   "resonance": true,
-   "sources": [
-    "CrazyDAO",
-    "选53"
-   ],
-   "image": "https://www.iconaves.com/token_icon/xlayer/0x69d144e18322b8e128c881f0947c76d4001fc9e9_1798598598.webp"
   },
   {
    "chain": "Solana",
