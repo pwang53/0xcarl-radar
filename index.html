@@ -236,7 +236,7 @@
 </section>
 </div>
 <div class="actionbar" id="actionbar"></div>
-<footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
+<footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="pricetime"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
@@ -251,7 +251,7 @@ function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;re
 async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();let pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv);if(flapPool[c.contract]){const fp=pairs.filter(x=>(x.pairAddress||'').toLowerCase()===flapPool[c.contract]);if(fp.length)pairs=fp;}pairs.sort((a,b)=>(((b.liquidity?.usd||0)+(b.volume?.h24||0))-((a.liquidity?.usd||0)+(a.volume?.h24||0))));if(pairs[0]){dexMcap[c.contract]=pairs[0].marketCap||pairs[0].fdv;if(!live[c.contract])live[c.contract]=dexMcap[c.contract];liveLiq[c.contract]=pairs[0].liquidity?.usd;liveVol[c.contract]=pairs[0].volume?.h24||0;liveTx1[c.contract]=((pairs[0].txns?.h1?.buys||0)+(pairs[0].txns?.h1?.sells||0));livePair[c.contract]={addr:pairs[0].pairAddress,chain:pairs[0].chainId,price:parseFloat(pairs[0].priceUsd||0)};const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}
     if(!live[c.contract]){const nets={'BSC':['bsc'],'Solana':['solana'],'X Layer':['xlayer','x-layer']}[c.chain]||[];
       for(const n of nets){try{const r=await fetch(`https://api.geckoterminal.com/api/v2/simple/networks/${n}/token_price/${encodeURIComponent(c.contract)}?include_market_cap=true&mcap_fdv_fallback=true`);const d=await r.json();const a=d.data&&d.data.attributes;const mc=a&&a.market_cap_usd&&Object.values(a.market_cap_usd)[0];if(mc){live[c.contract]=parseFloat(mc);break;}}catch(e){}}}
-  }));render();const t=new Date();document.getElementById('scancount').textContent+=` · 价格 ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} 更新`;}
+  }));render();const t=new Date();document.getElementById('pricetime').textContent=`价格 ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}:${String(t.getSeconds()).padStart(2,'0')} 更新`;}
 const tierOf=c=>c.verdict==='green'?'精选':c.verdict==='yellow'?'跟踪':'降温';
 const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等触发',red:'🔴 不买'};
 const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
