@@ -105,6 +105,8 @@
   .meta-rows div+div{border-top:1px solid #232424}
   .meta-rows span{color:var(--muted);font-size:13px}
   .meta-rows b{font-size:14px;font-weight:650}
+  .mini-btn{background:rgba(255,255,255,.08);border:1px solid #333;color:var(--text);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;text-decoration:none}
+  .mini-btn:hover{border-color:rgba(188,250,52,.6)}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
   .chip{border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:4px 11px;font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.06)}
   .contract{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
@@ -317,11 +319,13 @@ function render(){
       <div><span>首扫市值</span><b>${esc(c.mcap_label)}</b></div>
       <div><span>市值档位</span><b>${esc(c.tier)}</b></div>
       ${c.resonance?'<div><span>信号</span><b style="color:var(--yellow)">🔥 双群共振</b></div>':''}
+      <div><span>合约</span><b style="font-family:ui-monospace,monospace;font-size:11px;word-break:break-all;text-align:right;max-width:62%">${esc(c.contract)}</b></div>
+      <div><span>操作</span><span style="display:flex;gap:8px">
+        <button class="mini-btn" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
+        <a class="mini-btn" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
+        <a class="mini-btn" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>
+      </span></div>
     </div>
-    <div class="contract"><code>${esc(c.contract)}</code>
-      <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
-      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
-      <a href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a></div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
     <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
     <div class="box"><div class="lab">首扫至今 · 市值</div>
