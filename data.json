@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "sparky",
+   "symbol": "SPARKY",
+   "chain": "X Layer",
+   "contract": "0x9a8b04dc5eb60ddae2ee07bc4ca556e82bc2de08",
+   "posted_at": "2026-12-30 17:34",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/h3d0efda19a6cec42fb700d9e4a6f1774",
+   "mcap_label": "$19,262",
+   "first_mcap_usd": 19262,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：X Layer上xeno.cash发行的sparky，无项目介绍、仅挂一条OKX旧推文链接，叙事未核实；首扫市值约$19,262远在$120K地板下，流动性约$9.3K，24h已涨约+990%，安全未完全验证。现价不追。",
+   "narrative": "X Layer上的sparky（SPARKY），xeno.cash发行，2026-12-29 21:29（CST）创建，CrazyDAO的哎于12-30 17:34发出。Ave无项目介绍，唯一外链是一条OKX旧推文，未见官方背书或明确叙事来源，属借名/纯热度盘。17:40首扫市值约$19,262，流动性约$9.3K，holders约143；24h量约$101K、24h约+990%、4h约+95%，但1h仅+1.8%、1h量约$4.2K，拉升后量能已明显降温，薄盘高换手。最大仓约25.1%为合约地址（疑似池子/发行合约），其余大户约2.3%–3.5%，Top10合计约49.1%。",
+   "expectation": "无明确预期：未见官方互动、活动或催化剂日期，纯热度盘；若只是借OKX旧推文造势，热度退潮后回撤风险高。",
+   "trigger": "不买。复评条件：放量站稳$120K地板上方、流动性与holders明显增长且安全门补齐；跌破$10K或量能枯竭则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买 Ave风险分55 无mint/黑名单/外部调用/代理标记 但貔貅未知 LP锁定0%",
+    "status": "unverified"
+   },
+   "scores": {
+    "narrative": 3,
+    "heat": 4,
+    "timing": 2,
+    "chips": 3.5,
+    "weighted": 3.13
+   }
+  },
+  {
    "name": "PATRICK STAR",
    "symbol": "STAR",
    "chain": "X Layer",
@@ -2176,6 +2209,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 17:32",
+ "updated_at": "2026-12-30 17:40",
  "price_updated_at": "2026-12-30 17:40 CST"
 }
