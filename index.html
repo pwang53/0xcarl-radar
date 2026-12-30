@@ -269,7 +269,7 @@ function render(){
       return fresh+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
     const rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,17);
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+结论+市值档+共振综合排）`;
-  if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
+  if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
   // 黄金角螺旋：按综合排名从中心向外均匀铺开，天然不重叠
