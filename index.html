@@ -258,8 +258,8 @@ function render(){
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
   const allRows=visible();
-  const rows=[...allRows].sort((a,b)=>(b.verdict!=='red')-(a.verdict!=='red')||b.stars-a.stars).slice(0,14);
-  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（优先可行动+高星）`;
+  const rows=[...allRows].sort((a,b)=>String(b.posted_at).localeCompare(String(a.posted_at))).slice(0,17);
+  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示最新 ${rows.length}/${allRows.length}`;
   if(!rows.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
