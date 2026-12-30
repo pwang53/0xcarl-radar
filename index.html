@@ -236,7 +236,7 @@
 </section>
 </div>
 <div class="actionbar" id="actionbar"></div>
-<footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
+<footer><div style="margin-bottom:4px"><span id="scancount"></span> · <span id="updated"></span></div>星级与叙事为评级时整理，不是收益保证。首扫市值为捕获瞬间值，现市值每 20 秒实时更新；长时间无新币时评级时间不变属正常。</footer>
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},onlyAction=false,listMode='recent',radarFilter='all',radarSig='';
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
@@ -384,8 +384,8 @@ function render(){
 document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();const hit=coins.find(c=>!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query));if(hit&&query)sel=hit.contract;render()};
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=recentOnly(d.coins);
-  document.getElementById('updated').textContent='更新 '+d.updated_at;
-  render();loadLive();setInterval(loadLive,20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();if(JSON.stringify(recentOnly(d.coins))!==JSON.stringify(coins)){coins=recentOnly(d.coins);document.getElementById('updated').textContent='更新 '+d.updated_at;render();loadLive();}}catch(e){}},60000);
+  document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;
+  render();loadLive();setInterval(loadLive,20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();if(JSON.stringify(recentOnly(d.coins))!==JSON.stringify(coins)){coins=recentOnly(d.coins);document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;render();loadLive();}}catch(e){}},60000);
 }).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
 </body>
