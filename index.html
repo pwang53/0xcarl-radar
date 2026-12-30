@@ -335,9 +335,9 @@ function render(){
   const pick=c=>c?`onclick="sel='${esc(c.contract)}';render()"`:'';
   document.getElementById('decision').innerHTML=`
     <div class="dcard" onclick="radarFilter='res';render()"><div class="t">🔥 双群共振</div><div class="v" style="color:var(--yellow)">${coins.filter(c=>c.resonance).length} 个</div><div class="s">点此只看共振币</div></div>
-    <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
+    <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].symbol||[...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
     <div class="dcard" ${pick(best)}><div class="t">👑 首扫涨幅王</div><div class="v" style="color:var(--mint)">${best?(pct(best)>=0?'+':'')+pct(best).toFixed(0)+'%':'—'}</div><div class="s">${best?esc(best.name)+' · 现 '+fmtMcap(live[best.contract]):'加载中'}</div></div>
-    <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
+    <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].symbol||coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
 
   document.getElementById('actionbar').innerHTML=c?`
     <div class="who"><b>${esc(c.name)}</b><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
@@ -355,7 +355,7 @@ function render(){
     return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
       ${listMode==='board'?`<div class="rank">${i===0&&pc!==null?'👑':i+1}</div>`:''}
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
-      <div class="info"><div class="n">${esc(c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
+      <div class="info"><div class="n">${esc(c.symbol||c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
         ? `${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)}`
         : `${'⭐'.repeat(c.stars)} · 首扫市值 ${esc(c.mcap_label)}`}</div></div>
