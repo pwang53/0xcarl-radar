@@ -25,6 +25,13 @@
   input[type=search]{background:rgba(255,255,255,.08);border:1px solid var(--stroke);color:var(--text);border-radius:999px;padding:9px 16px;font-size:13.5px;width:200px;outline:none;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);transition:border-color .2s,background .2s}
   input[type=search]:focus{border-color:rgba(100,210,255,.6);background:rgba(255,255,255,.12)}
   input[type=search]::placeholder{color:var(--muted)}
+  .decision{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+  @media(max-width:820px){.decision{grid-template-columns:repeat(2,1fr)}}
+  .dcard{border:1px solid var(--stroke);border-radius:20px;padding:15px 17px;cursor:pointer;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.045));backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);box-shadow:0 14px 36px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .2s}
+  .dcard:hover{transform:translateY(-2px)}
+  .dcard .t{font-size:12px;color:var(--muted);font-weight:600}
+  .dcard .v{font-size:21px;font-weight:730;letter-spacing:-.4px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dcard .s{font-size:11.5px;color:var(--muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .work{display:grid;grid-template-columns:305px minmax(0,1fr) 365px;gap:16px;align-items:start}
   .col{display:flex;flex-direction:column;gap:16px;min-width:0}
   .side{position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column}
@@ -150,10 +157,12 @@
   <h1><span class="live-dot"></span>0xCARL 雷达捕获器</h1>
   <div class="tools"><span class="pill">同名已折叠</span><input id="q" type="search" placeholder="搜索币名或合约"></div>
 </header>
+<div class="decision" id="decision"></div>
 <div class="work">
 <section class="panel recent side">
   <h3>🛰️ 最近信号</h3>
   <div class="sub">最新捕获在前 · 点选查看详情</div>
+  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false;render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
   <div class="rows" id="recent"></div>
 </section>
 <div class="col">
@@ -197,7 +206,7 @@
 </div>
 <footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
-let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={};
+let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
 async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}
@@ -255,6 +264,8 @@ function render(){
       <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
       <a href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a></div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)} · ${verdictLabel[c.verdict]}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
+    <div class="box"><div class="lab">👉 结论</div><p>${esc(c.verdict_text)}</p>
+      ${c.trigger?`<p style="margin-top:6px;color:var(--muted)">🎯 ${esc(c.trigger)}</p>`:''}</div>
     <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
     <div class="box"><div class="lab">首扫至今 · 市值</div>
       ${pct(c)!==null?`<div class="bigpct" style="color:${pct(c)>=0?'var(--mint)':'#ff8a80'}">${pct(c)>=0?'+':''}${pct(c).toFixed(2)}%</div>
@@ -268,11 +279,21 @@ function render(){
       <div>🧩 筹码<b>${c.scores.chips}</b><div class="bar"><i style="width:${c.scores.chips*10}%"></i></div></div>
     </div>
     <div class="box"><div class="lab">🔮 预期</div><p>${esc(c.expectation)}</p></div>
-    <div class="box"><div class="lab">👉 结论</div><p>${esc(c.verdict_text)}</p>
-      ${c.trigger?`<p style="margin-top:6px;color:var(--muted)">🎯 ${esc(c.trigger)}</p>`:''}</div>
   `:'<div class="sub">暂无信号</div>';
   if(sel!==lastSel){detail.classList.remove('fade-in');void detail.offsetWidth;detail.classList.add('fade-in');lastSel=sel;}
 
+
+  const greens=coins.filter(c=>c.verdict==='green'),yellows=coins.filter(c=>c.verdict==='yellow');
+  const best=[...coins].filter(c=>pct(c)!==null).sort((a,b)=>pct(b)-pct(a))[0];
+  const topAct=[...greens,...yellows].sort((a,b)=>b.scores.weighted-a.scores.weighted)[0];
+  const pick=c=>c?`onclick="sel='${esc(c.contract)}';render()"`:'';
+  document.getElementById('decision').innerHTML=`
+    <div class="dcard" ${pick(greens[0])}><div class="t">🟢 现在可买</div><div class="v" style="color:var(--green)">${greens.length} 个</div><div class="s">${greens[0]?esc(greens[0].name)+' · '+esc(greens[0].mcap_label):'暂无，别硬买'}</div></div>
+    <div class="dcard" ${pick(topAct)}><div class="t">🟡 等触发盯盘</div><div class="v" style="color:var(--yellow)">${yellows.length} 个</div><div class="s">${yellows[0]?esc(yellows[0].name)+'：'+esc(yellows[0].trigger||'等信号'):'暂无'}</div></div>
+    <div class="dcard" ${pick(best)}><div class="t">👑 首扫涨幅王</div><div class="v" style="color:var(--mint)">${best?(pct(best)>=0?'+':'')+pct(best).toFixed(0)+'%':'—'}</div><div class="s">${best?esc(best.name)+' · 现 '+fmtMcap(live[best.contract]):'加载中'}</div></div>
+    <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars)+' '+verdictLabel[coins[0].verdict]:''}</div></div>`;
+  document.getElementById('f-all').className=onlyAction?'':'active';
+  document.getElementById('f-act').className=onlyAction?'active':'';
   const ranked=[...coins].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9));
   document.getElementById('board').innerHTML=ranked.map((c,i)=>{
     const pc=pct(c);
@@ -283,7 +304,7 @@ function render(){
       <div class="m">${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫 ${esc(c.mcap_label)}${live[c.contract]?' → 现 '+fmtMcap(live[c.contract]):''} · ${esc(c.posted_at)} 捕获</div></div>
       <div class="chg"><b style="color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(1)+'%'}</b><span>首扫至今</span></div>
     </div>`}).join('');
-  document.getElementById('recent').innerHTML=coins.map(c=>{
+  document.getElementById('recent').innerHTML=coins.filter(c=>!onlyAction||c.verdict!=='red').map(c=>{
     const pc=pct(c);
     return `<div class="row ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render();window.scrollTo({top:0,behavior:'smooth'})">
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
