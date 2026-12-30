@@ -148,6 +148,40 @@
   .row .chg b{font-size:19px;letter-spacing:-.5px}
   .row .chg span{display:block;color:var(--muted);font-size:11px;margin-top:1px}
   footer{color:var(--muted);font-size:11.5px;text-align:center;margin:22px 0 6px;line-height:1.7}
+
+  .actionbar{display:none}
+  @media(max-width:820px){
+    body{padding:16px 12px 96px}
+    header{margin-bottom:12px}
+    h1{font-size:21px}
+    .tools{width:100%}
+    input[type=search]{flex:1;width:auto;min-height:42px}
+    .decision{gap:9px;margin-bottom:12px}
+    .dcard{padding:12px 13px;border-radius:17px}
+    .dcard .v{font-size:17px}
+    .work{display:flex;flex-direction:column;gap:12px}
+    .col{display:contents}
+    .recent{order:1}.radarpanel{order:2}.detail{order:3}.board{order:4}
+    .panel{padding:17px;border-radius:22px}
+    .side{position:static;max-height:none}
+    .recent .rows{max-height:340px;overflow-y:auto}
+    .row{padding:11px 12px;min-height:56px}
+    .row:hover{transform:none}
+    .tabs button{min-height:40px}
+    .radar{width:min(340px,86vw)}
+    .blip .ava-wrap,.blip .ava{width:34px;height:34px}
+    .detail .name{font-size:21px}
+    .score{font-size:32px}
+    .contract button,.contract a{padding:10px 15px;font-size:13px}
+    .actionbar{display:flex;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:50;align-items:center;gap:9px;
+      background:rgba(16,22,34,.72);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:10px 12px;
+      backdrop-filter:blur(24px) saturate(170%);-webkit-backdrop-filter:blur(24px) saturate(170%);box-shadow:0 18px 44px rgba(0,0,0,.5)}
+    .actionbar .who{flex:1;min-width:0}
+    .actionbar .who b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .actionbar .who span{font-size:11px;color:var(--muted)}
+    .actionbar button,.actionbar a{border:1px solid var(--stroke);background:rgba(255,255,255,.12);color:var(--text);border-radius:999px;padding:10px 14px;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+    .actionbar a.go{background:rgba(99,230,190,.22);border-color:rgba(99,230,190,.5)}
+  }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -166,7 +200,7 @@
   <div class="rows" id="recent"></div>
 </section>
 <div class="col">
-  <section class="panel">
+  <section class="panel radarpanel">
     <h2>选标雷达</h2>
     <div class="sub" id="tierline">加载中…</div>
     <div class="tabs" id="chaintabs"></div>
@@ -204,6 +238,7 @@
   <div class="rows" id="board"></div>
 </section>
 </div>
+<div class="actionbar" id="actionbar"></div>
 <footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false;
@@ -294,6 +329,11 @@ function render(){
     <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars)+' '+verdictLabel[coins[0].verdict]:''}</div></div>`;
   document.getElementById('f-all').className=onlyAction?'':'active';
   document.getElementById('f-act').className=onlyAction?'active':'';
+
+  document.getElementById('actionbar').innerHTML=c?`
+    <div class="who"><b>${esc(c.name)}</b><span>${verdictLabel[c.verdict]} · ${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
+    <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
+    <a class="go" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">GMGN ↗</a>`:'';
   const ranked=[...coins].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9));
   document.getElementById('board').innerHTML=ranked.map((c,i)=>{
     const pc=pct(c);
