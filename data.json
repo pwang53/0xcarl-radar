@@ -52,7 +52,8 @@
       "tier": "地板下（<$120K）",
       "trigger": "市值站稳 $120K 上方 + 安全复核通过 + 量不枯，再重新评估；跌回 $20K 下放弃。",
       "verdict": "red",
-      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。"
+      "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
+      "image": "https://www.iconaves.com/prod_ipfs/m/v1/hd26b79736d1b23d9b1db832256daada2"
     },
     {
       "chain": "Solana",
@@ -79,7 +80,8 @@
       "tier": "早期档（$120K–$500K）",
       "trigger": "回踩 $150K–$200K 企稳+量不枯，或叙事来源查实，再重新评估。",
       "verdict": "red",
-      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。"
+      "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
+      "image": "https://cdn.dexscreener.com/cms/images/XWKkhe1vA--Lh2cg?width=800&height=800&quality=95&format=auto"
     },
     {
       "chain": "X Layer",
