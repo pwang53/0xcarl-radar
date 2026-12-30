@@ -255,6 +255,8 @@
     header{position:static}
     .blip .ava-wrap,.blip .ava{width:30px!important;height:30px!important}
   }
+
+  @media(max-width:820px){.blip{animation:none!important}.ava-wrap{animation:none!important}}
 </style>
 </head>
 <body>
@@ -359,7 +361,7 @@ function render(){
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+市值档+共振综合排）`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
-  const sig=rows.map(c=>c.contract).join('|')+chain+radarFilter;
+  const sig=rows.map(c=>c.contract).sort().join('|')+chain+radarFilter;
   if(sig===radarSig){
     radar.querySelectorAll('.blip').forEach(e=>e.classList.toggle('sel',e.dataset.contract===sel));
   }else{
