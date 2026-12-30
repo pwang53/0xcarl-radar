@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CrazyDAO 合约雷达</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#f0b90b;--green:#3fb950;--yellow:#d29922;--red:#f85149}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:16px;max-width:860px;margin:0 auto}
+  h1{font-size:22px;margin:8px 0 4px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:14px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+  .stat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--muted)}
+  .stat b{display:block;font-size:20px;color:var(--text)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .filters button{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:13px}
+  .filters button.active{background:var(--accent);color:#000;border-color:var(--accent);font-weight:600}
+  .filters input{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:13px;flex:1;min-width:140px}
+  .card{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+  .card.green{border-left-color:var(--green)} .card.yellow{border-left-color:var(--yellow)} .card.red{border-left-color:var(--red)}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+  .name{font-size:17px;font-weight:700}
+  .meta{color:var(--muted);font-size:12px;margin-top:2px}
+  .badge{font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}
+  .badge.green{background:rgba(63,185,80,.15);color:var(--green)}
+  .badge.yellow{background:rgba(210,153,34,.15);color:var(--yellow)}
+  .badge.red{background:rgba(248,81,73,.15);color:var(--red)}
+  .row{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:10px 0;color:var(--muted)}
+  .row b{color:var(--text)}
+  .stars{color:var(--accent);letter-spacing:2px}
+  .sec{font-size:14px;line-height:1.65;margin:8px 0}
+  .sec .lab{color:var(--muted);font-size:12px;display:block}
+  .contract{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+  .contract code{background:#0d1117;border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:12px;word-break:break-all;flex:1;min-width:200px}
+  .contract button,.contract a{background:var(--card);color:var(--accent);border:1px solid var(--border);border-radius:8px;padding:6px 12px;font-size:12px;cursor:pointer;text-decoration:none;white-space:nowrap}
+  .empty{color:var(--muted);text-align:center;padding:40px 0;font-size:14px}
+  footer{color:var(--muted);font-size:12px;text-align:center;margin:24px 0 8px;line-height:1.7}
+</style>
+</head>
+<body>
+<h1>📡 CrazyDAO 合约雷达</h1>
+<div class="sub" id="updated">加载中…</div>
+<div class="stats" id="stats"></div>
+<div class="filters">
+  <button data-f="all" class="active">全部</button>
+  <button data-f="today">今天</button>
+  <button data-f="green">🟢 可买</button>
+  <button data-f="yellow">🟡 等</button>
+  <button data-f="red">🔴 不买</button>
+  <button data-f="BSC">BSC</button>
+  <button data-f="Solana">Solana</button>
+  <input id="q" type="search" placeholder="搜币名 / 合约…">
+</div>
+<div id="list"></div>
+<footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。<br>安全门未通过 = 不可买，不因星级高而放行。</footer>
+<script>
+let coins=[],filter='all',query='';
+const verdictLabel={green:'🟢 现在可买',yellow:'🟡 等',red:'🔴 不买'};
+const safetyIcon={ok:'✅',warn:'⚠️',blocked:'🚨'};
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function todayStr(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function render(){
+  const t=todayStr();
+  const today=coins.filter(c=>c.posted_at.startsWith(t));
+  document.getElementById('stats').innerHTML=
+    `<div class="stat"><b>${today.length}</b>今日新合约</div>`+
+    `<div class="stat"><b>${coins.filter(c=>c.verdict==='green').length}</b>🟢 可买</div>`+
+    `<div class="stat"><b>${coins.filter(c=>c.verdict==='yellow').length}</b>🟡 等触发</div>`+
+    `<div class="stat"><b>${coins.filter(c=>c.safety.status==='blocked').length}</b>🚨 安全拦截</div>`+
+    `<div class="stat"><b>${coins.length}</b>累计收录</div>`;
+  let rows=coins.filter(c=>{
+    if(filter==='today'&&!c.posted_at.startsWith(t))return false;
+    if(['green','yellow','red'].includes(filter)&&c.verdict!==filter)return false;
+    if(['BSC','Solana'].includes(filter)&&c.chain!==filter)return false;
+    if(query&&!(c.name+c.symbol+c.contract).toLowerCase().includes(query))return false;
+    return true;
+  });
+  document.getElementById('list').innerHTML=rows.length?rows.map(c=>`
+  <div class="card ${c.verdict}">
+    <div class="top">
+      <div><div class="name">${esc(c.name)} <span style="color:var(--muted);font-size:13px">${esc(c.symbol)}</span></div>
+      <div class="meta">${esc(c.chain)} · 群里 ${esc(c.posted_at)} 发出</div></div>
+      <span class="badge ${c.verdict}">${verdictLabel[c.verdict]}</span>
+    </div>
+    <div class="row">
+      <span class="stars">${'⭐'.repeat(c.stars)}</span>
+      <span>市值 <b>${esc(c.mcap_label)}</b></span>
+      <span>${esc(c.tier)}</span>
+      <span>安全 ${safetyIcon[c.safety.status]||''} <b>${esc(c.safety.label)}</b></span>
+    </div>
+    <div class="row">
+      <span>📖叙事 <b>${c.scores.narrative}</b></span><span>🔥热度 <b>${c.scores.heat}</b></span>
+      <span>⏰时机 <b>${c.scores.timing}</b></span><span>🧩筹码 <b>${c.scores.chips}</b></span>
+      <span>加权 <b>${c.scores.weighted}</b></span>
+    </div>
+    <div class="sec"><span class="lab">📖 叙事</span>${esc(c.narrative)}</div>
+    <div class="sec"><span class="lab">🔮 预期</span>${esc(c.expectation)}</div>
+    <div class="sec"><span class="lab">👉 结论</span>${esc(c.verdict_text)}</div>
+    ${c.trigger?`<div class="sec"><span class="lab">🎯 重新评估触发</span>${esc(c.trigger)}</div>`:''}
+    <div class="contract"><code>${esc(c.contract)}</code>
+      <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制'">复制合约</button>
+      <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener</a>
+    </div>
+  </div>`).join(''):'<div class="empty">没有符合条件的合约</div>';
+}
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');filter=b.dataset.f;render();
+});
+document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
+fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+  coins=d.coins||[];
+  document.getElementById('updated').textContent='最后更新 '+d.updated_at+' · 新合约提取后自动评级上榜';
+  render();
+}).catch(()=>{document.getElementById('updated').textContent='数据加载失败，请刷新';});
+</script>
+</body>
+</html>
