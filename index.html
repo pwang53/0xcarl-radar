@@ -280,7 +280,7 @@ function render(){
     d.style.animationDelay=(i*0.09)+'s';
     const pc=pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
-      <span class="lab">${esc(c.name)}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
+      <span class="lab">${esc(c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
     d.onclick=()=>{sel=c.contract;render()};
     radar.appendChild(d);
   });
@@ -291,7 +291,7 @@ function render(){
       <div class="sub">${c.chain==='Solana'?'🟣':c.chain==='BSC'?'🟡':'🔵'} ${esc(c.chain)} · ${esc(c.symbol)}</div></div></div>
       <div class="score">${Math.round(c.scores.weighted*10)}<small> /100</small></div></div>
     <div class="chips"><span class="chip">捕获于 ${esc(c.posted_at)}</span><span class="chip">${'⭐'.repeat(c.stars)}</span>
-      <span class="chip">首扫市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span></div>
+      <span class="chip">首扫市值 ${esc(c.mcap_label)}</span><span class="chip">${esc(c.tier)}</span>${c.resonance?'<span class="chip" style="color:var(--yellow);border-color:rgba(255,159,10,.5)">🔥 双群共振</span>':''}</div>
     <div class="contract"><code>${esc(c.contract)}</code>
       <button onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='已复制 ✓'">复制合约</button>
       <a href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener">DexScreener ↗</a>
@@ -344,7 +344,7 @@ function render(){
     return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
       ${listMode==='board'?`<div class="rank">${i===0&&pc!==null?'👑':i+1}</div>`:''}
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
-      <div class="info"><div class="n">${esc(c.name)} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
+      <div class="info"><div class="n">${esc(c.name)}${c.resonance?' <span style="color:var(--yellow);font-size:11px">🔥双群共振</span>':''} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
       <div class="m">${listMode==='board'
         ? `${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · ${esc(c.mcap_label)}${live[c.contract]?' → '+fmtMcap(live[c.contract]):''}`
         : `${esc(c.posted_at)} · ${'⭐'.repeat(c.stars)} 首扫 ${esc(c.mcap_label)} · ${verdictLabel[c.verdict]}`}</div></div>
