@@ -117,6 +117,23 @@
   .mini .n{font-weight:650;font-size:14px;display:flex;align-items:center;gap:8px}
   .mini .thumb{width:28px;height:28px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex:none}
   .mini .m{color:var(--muted);font-size:11.5px;margin-top:6px;line-height:1.65}
+
+  .board{margin-top:16px}
+  .board h3{font-size:16px;font-weight:650}
+  .rows{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+  .row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:10px 14px;cursor:pointer;transition:all .25s}
+  .row:hover{background:rgba(255,255,255,.1);transform:translateX(3px)}
+  .row.sel{border-color:rgba(100,210,255,.8)}
+  .row.top{border-color:rgba(255,214,10,.55);background:linear-gradient(90deg,rgba(255,214,10,.13),rgba(255,255,255,.05))}
+  .rank{font-size:17px;font-weight:750;width:30px;text-align:center;color:var(--muted)}
+  .row.top .rank{color:var(--gold)}
+  .row .thumb{width:34px;height:34px;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex:none;border:1.5px solid rgba(255,255,255,.3)}
+  .row .info{flex:1;min-width:0}
+  .row .n{font-weight:650;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row .m{color:var(--muted);font-size:11.5px;margin-top:2px}
+  .row .chg{text-align:right;flex:none}
+  .row .chg b{font-size:19px;letter-spacing:-.5px}
+  .row .chg span{display:block;color:var(--muted);font-size:11px;margin-top:1px}
   footer{color:var(--muted);font-size:11.5px;text-align:center;margin:22px 0 6px;line-height:1.7}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -152,6 +169,11 @@
   </section>
   <section class="panel detail" id="detail"></section>
 </div>
+<section class="panel board">
+  <h3>🚀 首扫涨幅榜</h3>
+  <div class="sub">按捕获后涨幅排名 · 每 20 秒实时更新 · 点选查看详情</div>
+  <div class="rows" id="board"></div>
+</section>
 <section class="panel recent">
   <h3>最近信号</h3>
   <div class="sub">最新捕获在前 · 点选查看详情</div>
@@ -234,6 +256,17 @@ function render(){
       ${c.trigger?`<p style="margin-top:6px;color:var(--muted)">🎯 ${esc(c.trigger)}</p>`:''}</div>
   `:'<div class="sub">暂无信号</div>';
   if(sel!==lastSel){detail.classList.remove('fade-in');void detail.offsetWidth;detail.classList.add('fade-in');lastSel=sel;}
+
+  const ranked=[...coins].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9));
+  document.getElementById('board').innerHTML=ranked.map((c,i)=>{
+    const pc=pct(c);
+    return `<div class="row ${i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render();window.scrollTo({top:0,behavior:'smooth'})">
+      <div class="rank">${i===0&&pc!==null?'👑':i+1}</div>
+      <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
+      <div class="info"><div class="n">${esc(c.name)} <span style="color:var(--muted);font-weight:400;font-size:12px">${esc(c.chain)}</span></div>
+      <div class="m">${'⭐'.repeat(c.stars)} ${verdictLabel[c.verdict]} · 首扫 ${esc(c.mcap_label)}${live[c.contract]?' → 现 '+fmtMcap(live[c.contract]):''} · ${esc(c.posted_at)} 捕获</div></div>
+      <div class="chg"><b style="color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(1)+'%'}</b><span>首扫至今</span></div>
+    </div>`}).join('');
   document.getElementById('recent').innerHTML=coins.map(c=>`
     <div class="mini ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
       <div class="n"><span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>${esc(c.name)} · ${esc(c.chain)}</div>
