@@ -200,7 +200,7 @@
 <section class="panel recent side">
   <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
   <div class="sub" id="list-sub">最新捕获在前 · 点选查看详情</div>
-  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false,listMode='recent',radarFilter='all';render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
+  <div class="tabs" style="margin:12px 0 2px"><button id="f-all" onclick="onlyAction=false,listMode='recent',radarFilter='all',radarSig='';render()">全部</button><button id="f-act" onclick="onlyAction=true;render()">只看可行动 🟢🟡</button></div>
   <div class="rows" id="recent"></div>
 </section>
 <div class="col">
@@ -232,7 +232,7 @@
 <div class="actionbar" id="actionbar"></div>
 <footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
-let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false,listMode='recent',radarFilter='all';
+let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false,listMode='recent',radarFilter='all',radarSig='';
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function pct(c){const l=live[c.contract];if(!l||!c.first_mcap_usd)return null;return (l/c.first_mcap_usd-1)*100}
 async function loadLive(){await Promise.all(coins.map(async c=>{try{const r=await fetch('https://api.dexscreener.com/latest/dex/tokens/'+encodeURIComponent(c.contract));const d=await r.json();const pairs=(d.pairs||[]).filter(x=>x.marketCap||x.fdv).sort((a,b)=>((b.liquidity?.usd||0)-(a.liquidity?.usd||0)));if(pairs[0]){live[c.contract]=pairs[0].marketCap||pairs[0].fdv;const im=pairs.find(x=>x.info&&x.info.imageUrl);if(im)liveImg[c.contract]=im.info.imageUrl;}}catch(e){}
@@ -271,6 +271,11 @@ function render(){
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+结论+市值档+共振综合排）`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
+  const sig=rows.map(c=>c.contract).join('|')+chain+radarFilter;
+  if(sig===radarSig){
+    radar.querySelectorAll('.blip').forEach(e=>e.classList.toggle('sel',e.dataset.contract===sel));
+  }else{
+  radarSig=sig;
   radar.querySelectorAll('.blip').forEach(e=>e.remove());
   // 黄金角螺旋：按综合排名从中心向外均匀铺开，天然不重叠
   const posMap={};
@@ -290,9 +295,11 @@ function render(){
     const pc=pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
       <span class="lab">${esc(c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
+    d.dataset.contract=c.contract;
     d.onclick=()=>{sel=c.contract;render()};
     radar.appendChild(d);
   });
+  }
   const c=coins.find(x=>x.contract===sel);
   const detail=document.getElementById('detail');
   detail.innerHTML=c?`
