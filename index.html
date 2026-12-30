@@ -204,7 +204,6 @@
     <h2>选标雷达</h2>
     <div class="sub" id="tierline">加载中…</div>
     <div class="tabs" id="chaintabs"></div>
-    <div class="scanrow"><span id="scancount"></span><span id="updated"></span></div>
     <div class="radar-wrap">
       <div class="radar" id="radar">
         <div class="rings"></div>
@@ -239,7 +238,7 @@
 </section>
 </div>
 <div class="actionbar" id="actionbar"></div>
-<footer>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
+<footer><div style="margin-bottom:4px"><span id="scancount"></span> · 数据<span id="updated"></span></div>星级与结论是判断整理，不是收益保证。市值等数字为评级抓取瞬间值。安全门未通过 = 不可买，不因星级高而放行。</footer>
 <script>
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},onlyAction=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
