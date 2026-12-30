@@ -358,9 +358,10 @@ function render(){
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
   document.getElementById('list-sub').textContent=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 每 20 秒实时更新';
   
+  const searched=coins.filter(c=>!query||(c.name+c.symbol+c.contract+(c.sender||'')).toLowerCase().includes(query));
   const listCoins=listMode==='board'
-    ? [...coins].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9))
-    : coins;
+    ? [...searched].sort((a,b)=>(pct(b)??-1e9)-(pct(a)??-1e9))
+    : searched;
   document.getElementById('recent').innerHTML=listCoins.map((c,i)=>{
     const pc=pct(c);
     return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="sel='${esc(c.contract)}';render()">
@@ -373,7 +374,7 @@ function render(){
       <div class="chg"><b style="font-size:${listMode==='board'?'16':'15'}px;color:${pc===null?'var(--muted)':pc>=0?'var(--mint)':'#ff8a80'}">${pc===null?'—':(pc>=0?'+':'')+pc.toFixed(listMode==='board'?1:0)+'%'}</b>${listMode==='recent'?`<span>${relTime(c.posted_at)}</span>`:''}</div>
     </div>`}).join('');
 }
-document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();render()};
+document.getElementById('q').oninput=e=>{query=e.target.value.trim().toLowerCase();const hit=coins.find(c=>!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query));if(hit&&query)sel=hit.contract;render()};
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   coins=recentOnly(d.coins);
   document.getElementById('updated').textContent='更新 '+d.updated_at;
