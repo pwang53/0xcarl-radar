@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "瓦猫",
+   "symbol": "瓦猫",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000003ca974dbfea0a47777",
+   "posted_at": "2026-12-30 00:56",
+   "sender": "月之牧童",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "mcap_label": "$7.4K",
+   "first_mcap_usd": 7371,
+   "tier": "地板下（远低于$120K，内盘极早期）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：市值仅约$7.4K、远低于$120K地板，持有人极少且央视《瓦猫》关联与安全均未完全验证，极早期内盘波动过大。",
+   "narrative": "BSC flap.sh新发的中文猫meme，约00:54创建，叙事称源于央视首部猫主角正剧《瓦猫》，附X与微博链接，动物+中文叙事在BSC方向对路；但Ave摘要明确指出未说明代币与剧集的合作或机制，社区也未形成围绕该合约的集中传播，关联未验证。Ave市值约$7.4K、流动性约$4.7K、持有人约52，5分钟量约$15.9K、买卖各143笔基本对半，无明显貔貅式买卖失衡，但量能相对市值极高、1分钟曾-10.7%，属内盘剧烈博弈。筹码上内盘合约占约88.8%，最大真实钱包约2.7%。Ave显示无增发、无黑名单、无暂停、无外部调用、所有权已移除、风险分55；但GoPlus显示合约未开源、貔貅状态未知，安全门未完全验证。",
+   "expectation": "无明确预期：未见与央视剧集的真实合作、播出催化或持续传播证据，纯极早期热度；若后续真有剧集热度外溢才可能形成预期。",
+   "trigger": "放量突破并站稳$120K地板、持有人明显扩张、叙事关联验证清楚且安全复核通过后再重新评估；地板下不提前买，冲高不追。",
+   "safety": {
+    "status": "blocked",
+    "label": "合约未开源、貔貅状态未知，未完全验证=暂不可买"
+   },
+   "scores": {
+    "narrative": 4.5,
+    "heat": 5,
+    "timing": 3,
+    "chips": 3.5,
+    "weighted": 4.2
+   },
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafybeibu4nd6or6wfdaox5rh3tr4jjuacbtoevjyybsast3gdxcmcyvbne"
+  },
+  {
    "stars": 2,
    "verdict": "red",
    "narrative": "X Layer 上的 Xeno（xeno.cash），12-30 00:46 双群再次共振。Ave市值约$599K（首扫$664K，约-10%），持有人约795（首扫777），1h +12.6%、1h量约$94K（约市值16%）、24h量约$423K，但24h涨幅已约+1263%，属大涨后高位震荡。合约固定供应10亿、无税无黑名单无暂停；但主池是带未开源 hooks 的 Uniswap V4 池，hooks可改费率甚至拦截转账，LP锁定0%，Ave风险分55。叙事来源与传播面仍未验证。",
