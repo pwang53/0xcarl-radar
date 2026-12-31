@@ -1,6 +1,40 @@
 {
  "coins": [
   {
+   "name": "Anonymous Cat",
+   "symbol": "ZCAT",
+   "chain": "Solana",
+   "contract": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+   "posted_at": "2026-12-30 11:56",
+   "sender": "me",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/thumbs/temp_HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR_d005e7beef97456e82288bfb7dfff9d7.jpg",
+   "mcap_label": "$29,048,912",
+   "first_mcap_usd": 29048912,
+   "live_mcap_usd": 29048912,
+   "tier": "背景层（>$20M）",
+   "stars": 3,
+   "verdict": "red",
+   "verdict_text": "不买：异动复评确认这不是小盘新币，而是2026-08-30在StonkFun发行的Anonymous Cat（ZCAT）老盘，首评市值约$29.0M、已在>$20M背景层，24h约+54%–61%后1h量放大到约$62K–$70K；动物猫+Zcash隐私叙事有承接、筹码分散，但现价追高胜率低，3%转账税也抬高摩擦。现价不追。",
+   "narrative": "Solana上的Anonymous Cat（ZCAT），StonkFun发行，2026-08-30 17:30（CST）创建，CrazyDAO的me于12-30 11:56发出，18:30因1h量由约$12K放大5倍至约$62K触发异动复评。叙事是匿名猫梗嫁接Zcash隐私/反监控话题，Ave挂@SOLCAT_PF及一条THETRENCHERYA的X帖，社区靠Moonshot投票喊单和“不是吸血鬼（vamp）”共识传播；但Ave同时提示官方材料未核实，社区有重仓打包、侧钱包操控的互相矛盾指控，无真实产品或路线图材料。19:10复核DexScreener主池（Raydium ZCAT/ZEC）市值约$29.0M、流动性约$750K，另有Meteora ZCAT/SOL池约$234K流动性；24h涨约+54%、1h约+10.5%，主池1h量约$62K、24h量约$674K，holders约30,274。Top1约3.0%、Top10合计约18.5%，筹码分散是加分项，但市值已远超主猎区、且是拉升后的量能放大，时机分低。",
+   "expectation": "预期主要是Zcash隐私话题热度延续、社区投票争取Moonshot曝光和大号互动；未见有日期的官方催化剂、产品发布或Zcash官方联动证据。若隐私叙事降温或投票热度退潮，高市值老盘回撤空间大。",
+   "trigger": "不买。复评条件：深度回踩$15M–$18M区间企稳、1h/24h量能不枯竭且holders不流失，或出现可核实的官方/Zcash侧互动与新催化剂后再评估；$29M附近放量冲高不追，跌破$20M且量能萎缩则移出关注。",
+   "safety": {
+    "label": "GoPlus权限面干净但有3%转账税：mint/freeze/metadata均无权限、无transfer hook、税率不可升级；Ave风险分55、貔貅未知、phishing约26.7%",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 6.5,
+    "heat": 6,
+    "timing": 2.5,
+    "chips": 7,
+    "weighted": 5.65
+   }
+  },
+  {
    "name": "黑马",
    "symbol": "黑马",
    "chain": "X Layer",
@@ -2278,6 +2312,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 19:10",
+ "updated_at": "2026-12-30 19:14",
  "price_updated_at": "2026-12-30 19:10 CST"
 }
