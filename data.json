@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "黑马",
+   "symbol": "黑马",
+   "chain": "X Layer",
+   "contract": "0xF3264AD4bAA7301eb1ecaf05811C3DB82BD64b4a",
+   "posted_at": "2026-12-30 19:00",
+   "sender": "小本.",
+   "sources": [
+    "钻在OK"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/xlayer/0xf3264ad4baa7301eb1ecaf05811c3db82bd64b4a_888.webp",
+   "mcap_label": "$5,347",
+   "first_mcap_usd": 5347,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：X Layer上的「黑马」，借OKX被称dark horse+RGBHorse一键发币的社区联想，官方推文未点名本合约；中文叙事不在BSC，且首扫市值仅约$5,347、流动性约$2.7K–$4.5K、holders仅49，远在$120K地板下，1h量约$1.4K且卖压占优，安全未完全验证。现价不碰。",
+   "narrative": "X Layer上的黑马（黑马），xeno.cash发行，钻在OK的小本.于12-30 19:00发出。Ave摘要称社区把@blknoiz06说OKX是中心化交易所里的dark horse、靠XLayer等推动链上生态，与RGBHorse一键发币/平头哥联想拼成「黑马」叙事，但官方推文没有直接点名该代币，无官网/TG承接，联动未核实。19:10首扫市值约$5,347，流动性约$2.7K（主池储备约$4.3K），holders仅49；24h量约$9.3K、24h约+190.7%，但1h约-9.1%、1h量约$1.4K且卖出量约$826大于买入约$607，15分钟卖出量约$589对买入仅约$80，近端明显转弱。最大仓约54.0%为合约地址（疑似池/联合曲线），其余大户约1.8%–2.9%，筹码表面不极端，但盘子太薄、承接几乎为零。",
+   "expectation": "无明确预期：未见OKX/RGBHorse官方点名本合约，也无产品发布或催化剂日期；纯社区联想热度，无预期盘，且中文叙事不在BSC不符合系统规则。",
+   "trigger": "不买。复评条件：官方渠道明确点名本合约，或放量站稳$120K地板上方、holders与流动性显著放大且安全门补齐；跌破$3K或量能枯竭则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买 Ave风险分55、貔貅未知、LP锁定0%；无mint/黑名单/外部调用标记",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 3.5,
+    "heat": 2.5,
+    "timing": 2,
+    "chips": 3,
+    "weighted": 2.9
+   }
+  },
+  {
    "name": "Pikku",
    "symbol": "Pikku",
    "chain": "Solana",
@@ -2245,6 +2278,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 18:10",
+ "updated_at": "2026-12-30 19:10",
  "price_updated_at": "2026-12-30 19:10 CST"
 }
