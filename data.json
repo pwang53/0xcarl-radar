@@ -1,6 +1,39 @@
 {
  "coins": [
   {
+   "name": "Pikku",
+   "symbol": "Pikku",
+   "chain": "Solana",
+   "contract": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+   "posted_at": "2026-12-30 18:01",
+   "sender": "家俊",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/thumbs/temp_7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump_e5ac6df1d1d6467bae7c3f7e88e6c845.webp",
+   "mcap_label": "$55,591",
+   "first_mcap_usd": 55591,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：Solana上pump.fun老盘Pikku，无官网/X/TG承接、叙事未核实，Ave仅提到一条Cloudflare浏览器岛屿世界推文且与本代币关系未明；首扫市值约$55,591在$120K地板下，1h量仅约$483、24h约-14.7%，安全未完全验证。现价不追。",
+   "narrative": "Solana上的Pikku（Pikku），pump.fun发行，2026-12-07 12:02（CST）创建，CrazyDAO的家俊于12-30 18:01发出。Ave无项目介绍，appendix里官网/X/TG全为空；Ave摘要称没有项目方官方推文，无法确认来历、核心梗或机制，社区材料仅一条推文提到Pikku运行在Cloudflare上、由浏览器绘制岛屿世界，但未说明与该Solana代币的关系，其余多为Pikachu/Pika等同类名代币传播，不能算本盘背书。18:10首扫市值约$55,591，流动性约$22.2K，holders约855；24h量约$40.6K、24h约-14.7%、4h约+7.8%，但1h仅-2.4%且1h量约$483，近端量能已枯竭。最大仓约19.0%为主池，其余大户约2.2%–3.3%，Top10合计约43.2%，筹码不算极端集中，但地板下薄盘承接弱。",
+   "expectation": "无明确预期：未见官方互动、产品发布或催化剂日期，Cloudflare岛屿世界说法与本合约的联动未核实；无预期纯热度盘，热度退潮后回撤风险高。",
+   "trigger": "不买。复评条件：官方渠道明确确认本合约且叙事可核实，或放量站稳$120K地板上方、1h量能持续放大且安全门补齐；跌破$35K或量能继续枯竭则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买 GoPlus显示mint/freeze/metadata无权限、无转账税/hook，权限面干净；但Ave风险分55、rug标记100、phishing约5.0%、cluster约3.2%、貔貅未知",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 3,
+    "heat": 3.5,
+    "timing": 3,
+    "chips": 5.5,
+    "weighted": 3.5
+   }
+  },
+  {
    "name": "sparky",
    "symbol": "SPARKY",
    "chain": "X Layer",
@@ -2209,6 +2242,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-30 17:40",
+ "updated_at": "2026-12-30 18:10",
  "price_updated_at": "2026-12-30 18:10 CST"
 }
