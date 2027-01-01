@@ -1,41 +1,6 @@
 {
  "coins": [
   {
-   "name": "未识别合约",
-   "symbol": "—",
-   "chain": "BSC",
-   "contract": "0x84b4c883f9a68d3449e88446fc2e2a38a7606633",
-   "posted_at": "2026-12-31 22:39",
-   "sender": "Jiann",
-   "sources": [
-    "CrazyDAO"
-   ],
-   "resonance": false,
-   "image": "",
-   "mcap_label": "无市场数据",
-   "first_mcap_usd": 0,
-   "live_mcap_usd": 0,
-   "tier": "无市场数据（地板下）",
-   "stars": 1,
-   "verdict": "red",
-   "verdict_text": "不买：CrazyDAO的Jiann于22:39发出并标注BNB，但该地址在BSC上无合约代码（链上查无此合约），Ave/DexScreener/GeckoTerminal/GoPlus均无记录、无交易池、无市值。疑似钱包地址误发或未部署/错链，无法核实叙事与安全，直接放弃；若群里补发正确合约再重新评级。",
-   "narrative": "📖什么叙事\n未识别合约，无叙事。Ave/GMGN/网页搜索均查不到该合约的代币信息与市场数据。\n\n📰具体来源\n微信群提取到的合约，发送者信息见来源栏；链标注 BSC 未核实。\n\n🔥热度\n无市场数据：无价格、无成交、无持币记录（Ave 返回 invalid token id，GMGN 无数据）。\n\n🔮预期\n无预期。无效/无市场合约，不参与。\n\n🐦推特挖掘证据\n未查到任何相关帖子。\n\n🧩筹码分析\n无数据，无法分析。结论：不碰，不要转账不要买。",
-   "expectation": "无预期：连合约与市场都不存在，无可赌的未来事件；只有补发正确合约才有复评价值。",
-   "trigger": "🔴不买：无合约/无市场数据。若Jiann或群友补发正确合约地址，再按新币重新查询评级；在此之前不要向该地址转账或尝试买入。",
-   "safety": {
-    "label": "不可买：BSC上无合约代码，Ave/DexScreener/GoPlus均无记录，安全无从验证",
-    "status": "blocked"
-   },
-   "scores": {
-    "narrative": 1,
-    "heat": 1,
-    "chips": 1,
-    "weighted": 1.0
-   },
-   "live_vol_usd": 0,
-   "live_liq_usd": 0
-  },
-  {
    "name": "Clav Riddle",
    "symbol": "Mogwarts",
    "chain": "Solana",
