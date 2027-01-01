@@ -437,7 +437,7 @@ function render(){
       </span></div>
     </div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
-    <div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>
+    ${(()=>{const parts=String(c.narrative||'').split(/\n\s*\n/).filter(x=>x.trim());const heads=['📖','📰','🔥','🔮','🐦','🧩'];if(parts.length>=3&&heads.some(h=>parts[0].startsWith(h))){return parts.map(p=>{const nl=p.indexOf('\n');const t=nl>0?p.slice(0,nl):p;const b=nl>0?p.slice(nl+1):'';return `<div class="box"><div class="lab">${esc(t)}</div><p>${esc(b)}</p></div>`}).join('')}return `<div class="box"><div class="lab">叙事</div><p>${esc(c.narrative)}</p></div>`})()}
     <div class="box"><div class="lab">首扫至今 · 市值</div>
       ${pct(c)!==null?`<div class="bigpct" style="color:${pct(c)>=0?'var(--mint)':'#ff8a80'}">${pct(c)>=0?'+':''}${pct(c).toFixed(2)}%</div>
       <p style="font-size:14px">首扫市值 <b>${c.first_mcap_usd?fmtMcap(c.first_mcap_usd):esc(c.mcap_label)}</b> → 现市值 <b>${fmtMcap(live[c.contract])}</b></p>`
@@ -450,7 +450,7 @@ function render(){
       <div>⏰ 时机<b>${c.scores.timing}</b><div class="bar"><i style="width:${c.scores.timing*10}%"></i></div></div>
       <div>🧩 筹码<b>${c.scores.chips}</b><div class="bar"><i style="width:${c.scores.chips*10}%"></i></div></div>
     </div>
-    <div class="box"><div class="lab">🔮 预期</div><p>${esc(c.expectation)}</p></div>
+    ${String(c.narrative||'').includes('🔮 预期')?'':`<div class="box"><div class="lab">🔮 预期</div><p>${esc(c.expectation)}</p></div>`}
   `:'<div class="sub">暂无信号</div>';
   fetchLow(c);
   if(sel!==lastSel){detail.classList.remove('fade-in');void detail.offsetWidth;detail.classList.add('fade-in');lastSel=sel;}
