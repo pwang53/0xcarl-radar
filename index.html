@@ -367,7 +367,7 @@ function render(){
   document.getElementById('chaintabs').innerHTML=chains.map(ch=>{
     const n=ch==='all'?coins.length:coins.filter(c=>c.chain===ch).length;
     const dot=ch==='Solana'?'🟣':ch==='BSC'?'🟡':ch==='all'?'':'🔵';
-    return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)}</button>`;
+    return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':({'Solana':'SOL','X Layer':'OKX'}[ch]||esc(ch))}</button>`;
   }).join('');
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
   const rf=[['all','全部'],['res','🔥 共振'],['fresh','🕐 1小时内']];
