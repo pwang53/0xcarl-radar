@@ -433,7 +433,8 @@ function render(){
       ${c.sender?`<div><span>发送者</span><b>${esc(c.sender)}</b></div>`:''}
       <div><span>星级</span><b>${'⭐'.repeat(c.stars)}</b></div>
       <div><span>首扫市值</span><b>${c.first_mcap_usd?fmtMcap(c.first_mcap_usd):esc(c.mcap_label)}</b></div>
-      <div><span>市值档位</span><b>${esc(c.tier)}</b></div>
+      <div><span>当前市值</span><b>${fmtMcap(c.live_mcap_usd||live[c.contract])}</b></div>
+      <div><span>市值档位</span><b>${(()=>{const m=c.live_mcap_usd||live[c.contract]||c.first_mcap_usd||0;return m<1.2e5?'地板下（<$120K）':m<5e5?'早期（$120K–$500K）':m<=5e6?'主战场（$500K–$5M）':m<=2e7?'优质小盘（$5M–$20M）':'背景（>$20M）'})()}</b></div>
       ${mins[c.contract]?`<div><span>首扫后最低</span><b>${fmtMcap(mins[c.contract].v)} <small style="color:var(--muted);font-weight:400">${esc(mins[c.contract].t)}</small>${dexMcap[c.contract]&&live[c.contract]&&(dexMcap[c.contract]/live[c.contract]>1.5||live[c.contract]/dexMcap[c.contract]>1.5)?' <span style="color:var(--yellow)">⚠️价格源分歧</span>':''}${live[c.contract]&&mins[c.contract].v?` <span style="color:var(--mint)">反弹 +${((live[c.contract]/mins[c.contract].v-1)*100).toFixed(1)}%</span>`:''}</b></div>`:''}
       ${(c.sources&&c.sources.length)?`<div><span>来源</span><b>${esc(c.sources.join(' + '))}</b></div>`:''}
       <div><span>信号</span><b style="color:var(--yellow)">${c.resonance?'🔥 多源共振':esc(c.signal||((c.sources||[]).some(x=>x.startsWith('X·'))?'🐦 X喊单':(c.sources||[]).some(x=>x.startsWith('TG·'))?'✈️ TG喊单':'💬 微信群'))}</b></div>
