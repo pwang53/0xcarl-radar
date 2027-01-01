@@ -389,7 +389,7 @@ function render(){
       const mcap=c.first_mcap_usd||0;
       const tier=mcap>=5e5&&mcap<=5e6?18:mcap>=1.2e5?14:mcap>=5e4?7:0;
       return fresh+volScore+agePen+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
-    let rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,9);if(rows.length<9){const extra=visible().filter(c=>!rows.includes(c)).sort((a,b)=>rankScore(b)-rankScore(a));rows=rows.concat(extra.slice(0,9-rows.length));}
+    let rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,9);if(rows.length<9){const extra=visible().filter(c=>sourceFilter==='all'||srcCat(c)[sourceFilter]).filter(c=>!rows.includes(c)).sort((a,b)=>rankScore(b)-rankScore(a));rows=rows.concat(extra.slice(0,9-rows.length));}
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
