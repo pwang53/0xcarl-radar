@@ -448,6 +448,7 @@ function render(){
     <div class="grid2">
       <div>📖 叙事<b>${c.scores.narrative}</b><div class="bar"><i style="width:${c.scores.narrative*10}%"></i></div></div>
       <div>🔥 热度<b>${c.scores.heat}</b><div class="bar"><i style="width:${c.scores.heat*10}%"></i></div></div>
+      <div>🧩 筹码<b>${c.scores.chips??'—'}</b><div class="bar"><i style="width:${(c.scores.chips||0)*10}%"></i></div></div>
     </div>
     ${String(c.narrative||'').includes('🔮 预期')?'':`<div class="box"><div class="lab">🔮 预期</div><p>${esc(c.expectation)}</p></div>`}
   `:'<div class="sub">暂无信号</div>';
