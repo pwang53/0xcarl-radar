@@ -1,6 +1,78 @@
 {
  "coins": [
   {
+   "name": "Clav Riddle",
+   "symbol": "Mogwarts",
+   "chain": "Solana",
+   "contract": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
+   "posted_at": "2026-12-31 22:13",
+   "sender": "爱幻想的梭哈弟",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/thumbs/temp_8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump_f43c99a8997547d5947843732aaf816d.webp",
+   "mcap_label": "$121,268",
+   "first_mcap_usd": 121268,
+   "live_mcap_usd": 121268,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 2,
+   "verdict": "yellow",
+   "verdict_text": "等触发（偏弱）：Clav looksmaxxing衍生梗（Clav Riddle+Mogwarts）借AutismCapital帖子传播，首扫$121K刚摸到$120K地板、1h已+379%垂直，TVL仅约$22K、Ave rug风险率100%，现价不追。只等回踩$60K–$80K且安全复核过关、或放量站稳$200K上方再复评；Clav本人明确说过不发币、无官方背书，纯热度盘。",
+   "narrative": "Solana pump.fun新盘，2026-12-31 21:25（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:13发出。叙事是looksmaxxing网红Clavicular（Braden Peters）的衍生梗：币名Clav Riddle、符号Mogwarts（mog+Hogwarts拼贴），元数据挂AutismCapital的X帖子链接借势传播；Clav本人公开说过不会发币、与用他名字的币无关，无官方背书、无社区承接证据。22:21首扫市值约$121K（刚过地板）、TVL约$22K、holders约1,129，1h +379%、1h量约$331K（约为市值2.7倍），买/卖笔数约7,990/8,234卖压略占上风；主池约9.8%，最大真实大户约4.3%。同类Clav衍生盘已有多只，本盘辨识度靠AutismCapital链接。",
+   "expectation": "无明确预期，纯热度：赌Clav looksmaxxing梗与AutismCapital转发带来的短时流量继续扩散，无日期催化剂、无官方联动可能（本人已声明不发币）；按规则无预期只配C档快进快出，且本盘安全尾巴更重。",
+   "trigger": "🟡等触发（偏弱）：回踩$60K–$80K企稳且Ave rug风险率回落、安全复核通过才考虑小仓C档；或放量站稳$200K上方、holders继续增长再复评。现价$121K垂直段+薄池不追；跌破$50K或量能枯竭直接放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买：Ave风险分55、无mint/黑名单方法、LP黑洞锁定、税0/0；但rug风险率100%、honeypot项未给出结论、TVL仅约$22K薄池",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 4.5,
+    "heat": 7.5,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 4.88
+   },
+   "live_vol_usd": 330746,
+   "live_liq_usd": 22376
+  },
+  {
+   "name": "the curse is lifted",
+   "symbol": "free",
+   "chain": "Solana",
+   "contract": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+   "posted_at": "2026-12-31 22:11",
+   "sender": "爱幻想的梭哈弟",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/beaf775c3dbbe5318bcb9f192b9c9b17e731af1510c76c067de84293211d5b37.webp",
+   "mcap_label": "$426,883",
+   "first_mcap_usd": 426883,
+   "live_mcap_usd": 426883,
+   "tier": "早期档（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发：跨年“诅咒解除”祝福梗+Banana Cat动物元素，叙事是今晚最应景的一档，holders约2,277、1h量约$603K热度真实；但首扫$427K已是1h +266%的垂直拉升段，卖单笔数已略超买单（10,946 vs 10,031），现价追就是接力。等回踩$200K–$250K企稳、或放量站稳$500K上方再复评，跨年夜后叙事快速过期，不恋战。",
+   "narrative": "Solana pump.fun新盘，2026-12-31 20:04（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:11发出。梗源是X跨年刷屏的祝福copypasta“if you are seeing this, the curse is lifted, enjoy 2027”，配Banana Cat动物图传播，元数据挂@skisznnw的帖子链接、简介称由uxento Discord发出，无官方账号点名本合约、也无独立社区承接证据。22:22首扫市值约$427K（早期档上沿）、TVL约$109K、holders约2,277，1h +266%、1h量约$603K（约为市值1.4倍），买/卖笔数约10,031/10,946接近对半、卖压已不弱；最大仓是主池约5.8%，其后真实大户约3.8%/2.7%/2.5%，筹码不算极端集中。同名curse/free盘大量存在，本盘是当前量能最大的一个。",
+   "expectation": "有明确但极短的预期：赌跨年夜到元旦当天“诅咒解除”祝福梗在X继续刷屏扩散、Banana Cat图被更多大号转发；催化剂就是今晚跨年本身，过了元旦叙事迅速过期，无后续日期事件承接，按C档快进快出纪律对待。",
+   "trigger": "🟡等触发：回踩$200K–$250K区间企稳（低点不再下移、卖压衰减）可小仓C档，止损放回踩低点下方、+70%先回本留5% moonbag；或放量突破并站稳$500K上方复评。现价$427K垂直段不追；元旦后若量能枯竭或跌破$150K直接放弃。",
+   "safety": {
+    "label": "基本过门但留尾巴：Ave风险分55、无mint/黑名单方法、LP黑洞锁定、税0/0；但honeypot项未给出结论、phishing钱包占比约41.5%、cluster率约1.07，机器人/对冲盘特征明显",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 6.5,
+    "heat": 8,
+    "timing": 3,
+    "chips": 5,
+    "weighted": 5.95
+   },
+   "live_vol_usd": 602876,
+   "live_liq_usd": 109136
+  },
+  {
    "name": "Newmemes",
    "symbol": "MEMES",
    "chain": "X Layer",
@@ -3044,6 +3116,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-31 21:42",
+ "updated_at": "2026-12-31 22:24",
  "price_updated_at": "2026-12-31 22:20 CST"
 }
