@@ -428,7 +428,7 @@ function render(){
         <a class="mini-btn icbtn" title="X 搜索" href="https://x.com/search?q=${encodeURIComponent(c.contract)}&f=live" target="_blank" rel="noopener"><img src="icons/x.ico" alt="X"></a>
         <a class="mini-btn icbtn" title="GMGN" href="https://gmgn.ai/${({'BSC':'bsc','Solana':'sol','X Layer':'xlayer'}[c.chain]||'bsc')}/token/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="icons/gmgn.png" alt="GMGN"></a>
         <a class="mini-btn icbtn" title="FOMO" href="https://fomo.family/coin?address=${encodeURIComponent(c.contract)}&chainId=${({'Solana':'1399811149','BSC':'56','Base':'8453','Ethereum':'1'}[c.chain]||'56')}" target="_blank" rel="noopener"><img src="icons/fomo.ico" alt="FOMO"></a>
-        <a class="mini-btn icbtn" title="DexScreener" href="https://dexscreener.com/search?q=${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="icons/dex.ico" alt="DexScreener"></a>
+        <a class="mini-btn icbtn" title="DexScreener" href="https://dexscreener.com/${({'Solana':'solana','BSC':'bsc','Base':'base','Ethereum':'ethereum','X Layer':'xlayer'}[c.chain]||'bsc')}/${encodeURIComponent(c.contract)}" target="_blank" rel="noopener"><img src="icons/dex.ico" alt="DexScreener"></a>
       </span></div>
     </div>
     <div class="banner ${c.verdict}"><span>${tierOf(c)}</span><span>${safetyIcon[c.safety.status]||''} ${esc(c.safety.label)}</span></div>
