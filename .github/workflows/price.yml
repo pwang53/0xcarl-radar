@@ -13,6 +13,8 @@ jobs:
       - uses: actions/setup-python@v6
         with: {python-version: '3.12'}
       - name: Update live mcap
+        env:
+          AVE_API_KEY: ${{ secrets.AVE_API_KEY }}
         run: |
           python3 - <<'PY'
           import json, urllib.request, time, datetime
@@ -54,6 +56,24 @@ jobs:
               except Exception as e:
                   print('dex',c['symbol'],e)
               time.sleep(0.3)
+          # X Layer用Ave(需仓库Secret AVE_API_KEY)
+          import os as _os
+          ave_key=_os.environ.get('AVE_API_KEY')
+          if ave_key:
+              for c in d['coins']:
+                  if c['chain']!='X Layer': continue
+                  try:
+                      req=urllib.request.Request(f"https://prod.ave-api.com/v2/tokens/{c['contract']}-xlayer",headers={'X-API-KEY':ave_key})
+                      dd=json.load(urllib.request.urlopen(req,timeout=15))
+                      t=(dd.get('data') or {}).get('token') or {}
+                      if t.get('market_cap'):
+                          c['live_mcap_usd']=round(float(t['market_cap']))
+                          c['live_vol_usd']=round(float(t.get('tx_volume_u_24h') or 0))
+                          c['live_liq_usd']=round(float(t.get('tvl') or 0))
+                          c['live_chg24']=round(float(t.get('price_change_24h') or 0),2)
+                  except Exception as e:
+                      print('ave',c['symbol'],e)
+                  time.sleep(2)
           # 24h涨幅:用24小时前快照市值算,不依赖外部字段
           import os
           hist=json.load(open('price_history.json')) if os.path.exists('price_history.json') else {}
