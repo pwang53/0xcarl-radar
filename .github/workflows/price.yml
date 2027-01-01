@@ -77,6 +77,11 @@ jobs:
                   except Exception as e:
                       print('ave',c['symbol'],e)
                   time.sleep(2)
+          # 异常市值双检:超过首扫100倍且超$100M的视为脏数据,清掉现价
+          for c in d['coins']:
+              lm=c.get('live_mcap_usd') or 0; fm=c.get('first_mcap_usd') or 0
+              if lm>1e8 and fm and lm>fm*100:
+                  print('sanity drop',c['symbol'],lm); c['live_mcap_usd']=None; c['live_chg24']=None
           # 24h涨幅:用24小时前快照市值算,不依赖外部字段
           import os
           hist=json.load(open('price_history.json')) if os.path.exists('price_history.json') else {}
