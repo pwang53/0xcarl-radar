@@ -1,6 +1,40 @@
 {
  "coins": [
   {
+   "name": "Kintara",
+   "symbol": "KINS",
+   "chain": "Solana",
+   "contract": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
+   "posted_at": "2027-01-01 15:11",
+   "sender": "@52hz_eth",
+   "sources": [
+    "X·@52hz_eth"
+   ],
+   "resonance": false,
+   "signal": "🐦 X喊单",
+   "image": "",
+   "mcap_label": "$2,098,466",
+   "first_mcap_usd": 2098466,
+   "live_mcap_usd": 2098466,
+   "tier": "主档（$500K–$5M）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "观察回踩$1.2M–$1.5M企稳且量能不崩再复评；24h约+489%垂直拉升段不追，跌破$1M放量放弃。",
+   "expectation": "赌GameFi复苏+新版本先对老玩家开放、回购销毁机制可能改变（@52hz_eth说法，未见官方确认日期）；无日期催化剂确认前属热度+产品预期。",
+   "trigger": "观察回踩$1.2M–$1.5M企稳且量能不崩再复评；24h约+489%垂直拉升段不追，跌破$1M放量放弃。",
+   "safety": "GoPlus安全检查通过（2027-01-01查）；Ave风险分55、无mint/黑名单方法、税未给出，LP锁定Ave显示0%需留意；GMGN locked_ratio约1%。",
+   "scores": {
+    "narrative": 5.5,
+    "heat": 8,
+    "chips": 5.5,
+    "weighted": 6.0
+   },
+   "live_vol_usd": 1723243,
+   "live_liq_usd": 188107,
+   "live_chg24": 488.54,
+   "narrative": "📖 什么叙事\nKintara是Solana上的浏览器等距MMO（kintara.gg，官方X @PlayKintara）：采集、制作、战斗、交易、探索，免费玩到总等级10级；持有1000枚$KINS解锁等级上限与付费区域，持满24小时解锁市场出售/玩家交易等。$KINS是准入门槛+消耗型代币（付费转盘、市场手续费等），不是游戏内日常货币（日常用金币），玩家增长不自动等于代币需求。团队匿名、无公开路线图/代币分配/金库审计。\n\n📰 具体来源\n游戏与合约见kintara.gg、@PlayKintara，合约经多篇2026年12月实测文核对一致（2026-05-22随游戏上线、无预售无空投）；2026-12-01大更新加Greenvale新区、Farming技能、三副本与Season 3。X·@52hz_eth 2027-01-01 15:11 CST称GameFi赛季复苏、$KINS连续7个月上线新内容、总玩家超7.4万、新版本先对老玩家开放、回购销毁机制可能改变——玩家数与新版本/回购说法本轮未见官方原文确认，按KOL口径记录。\n\n🔥 热度\n首扫市值约$2.10M（GMGN/Ave一致，2027-01-01 15:44 CST），24h约+489%、24h量约$1.72M（约为市值82%），1h量约$88K、1h约+6%至+8%，持币约22,006–22,089；1h卖出笔数多于买入（1267 vs 996，GMGN），高位换手明显。2026年12月市值曾约$34万–$39万，本轮属老盘复活垂直拉升。\n\n🔮 预期\n赌GameFi复苏叙事+新版本开放+回购销毁机制改变带来二次热度（@52hz_eth预期，未确认日期）；产品本身持续更新是真锚点，但代币需求链条弱（门槛仅约$2、持有非消耗）。时机上24h垂直拉升后不追，等回踩。\n\n🐦 推特挖掘证据\n@52hz_eth 2027-01-01 15:11 CST发帖喊单并附合约；官方@PlayKintara为游戏更新源头（2026年12月更新主要在X发布）。本轮未查到游戏官方认领本次拉升或确认回购销毁改变的帖子，不作官方背书计。\n\n🧩 筹码分析\nGoPlus安全检查通过，Ave风险分55、无mint/黑名单方法，mint/freeze已放弃（多源一致）；Top10约23.1%（2027-01-01 14:08轮记录），主池约占4.5%（Ave持仓榜首位为PumpSwap主池）；流动性约$188K–$202K，LP锁定Ave显示0%、GMGN locked_ratio约1%，薄流动性下砸盘滑点风险高（数据2027-01-01 15:44 CST）。"
+  },
+  {
    "name": "Large Meme",
    "symbol": "LM",
    "chain": "Solana",
@@ -3877,6 +3911,6 @@
    "live_chg24": -8.67
   }
  ],
- "updated_at": "2027-01-01 12:41 CST",
+ "updated_at": "2027-01-01 15:44 CST",
  "price_updated_at": "2027-01-01 15:44 CST"
 }
