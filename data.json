@@ -1,6 +1,43 @@
 {
  "coins": [
   {
+   "name": "Dogcz",
+   "symbol": "DOGCZ",
+   "chain": "X Layer",
+   "contract": "0xf287578dc5ccd2027113a1d514b9109728d152ab",
+   "posted_at": "2027-01-01 01:53",
+   "sender": "哎",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/h3ee7d271d1e5589abbdfbd5c9e830e7b",
+   "mcap_label": "$8,522",
+   "first_mcap_usd": 8522,
+   "live_mcap_usd": 8660,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：CZ的狗衍生名盘，真正的CZ狗叙事盘是BSC的BROCCOLI（市值千万级），本盘是2027-01-01 01:27在X Layer xeno.cash新发的同名盘，挂的还是旧Dogcz BSC CTO的X/TG链接，旧盘已跌到约$4.7K；首扫约$8,522远低于$120K地板，流动性约$4.8K、持币47人，创建半小时内已+365%垂直拉升，且中文/CZ叙事不在BSC、安全门未完全验证，现价无性价比。",
+   "narrative": "📖 什么叙事\nDogcz = CZ的狗。真正的CZ狗叙事盘是BSC上的BROCCOLI（CZ's Dog，2025-02 Four.meme发射、CTO、已上币安等所，市值千万级）。本盘是2027-01-01 01:27 CST在X Layer经xeno.cash新发的同名衍生盘，元数据挂旧Dogcz BSC CTO的X（@dogcz_cto）与TG（dogczbscCTO）链接；同一分钟BSC flap.sh也新发了一个同名Dogcz（0x1951…7777，持币2人），疑似同一波跨链重发/蹭名。无CZ/币安官方背书，中文/CZ叙事却不在BSC。\n\n📰 具体来源\nCrazyDAO 哎 2027-01-01 01:53 发出。旧Dogcz BSC盘（0x5d22…7777，flap.sh）现市值约$4.7K、持币256人、24h量约$27K，已基本沉寂；BROCCOLI与本盘无任何官方关系，未查到CZ或币安提及本合约。\n\n🔥 热度\n首扫约$8,522（Ave，01:56 CST），地板下；流动性约$4.8K，持币47人，1h量约$10K已超过市值，1h交易180笔（买109笔），创建约半小时已+365%，纯新盘垂直段。\n\n🔮 预期\n无预期，纯热度：赌CZ狗/BROCCOLI板块再起时同名盘被当低价替代炒，无日期催化剂、无官方承接。时机上半小时+365%已透支地板下小盘的赔率。\n\n🐦 推特挖掘证据\n搜过DOGCZ、@dogcz_cto：未查到本合约的X喊单帖或KOL背书，搜索结果只有BROCCOLI与旧BSC Dogcz盘的行情页；元数据里的@dogcz_cto是旧BSC CTO账号，未验证其认领本X Layer合约。\n\n🧩 筹码分析\nAve Top持仓：第一大户45.18%疑似池子/发射合约，黑洞约3.21%，剔除后前10真实钱包约26.2%，最大真实钱包5.07%。LP锁定0%，GoPlus（X Layer）显示合约未开源、创建者余额0、cannot_buy=0、税率空白；Ave代币税0/0但池子税1/1口径不一致。数据时间2027-01-01 01:56 CST。",
+   "expectation": "无预期，纯热度：CZ狗同名衍生盘，无官方承接、无日期催化剂，赌BROCCOLI板块热度外溢。",
+   "trigger": "观察点：放量站稳$120K地板上方、流动性补到$15K以上且补齐开源/税率/LP验证、并有@dogcz_cto公开认领本合约后再复评；跌回$5K下方或1h量能枯竭则放弃。现价地板下垂直段不追。",
+   "safety": {
+    "label": "未完全验证=暂不可买：GoPlus合约未开源、税率空白（Ave代币税0/0与池子税1/1不一致）、LP锁定0%；创建者余额0、cannot_buy=0",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 2.5,
+    "heat": 4,
+    "chips": 2,
+    "weighted": 2.8
+   },
+   "live_vol_usd": 9981,
+   "live_liq_usd": 4793,
+   "live_chg24": 365.34
+  },
+  {
    "name": "The Black Bull",
    "symbol": "STAR",
    "chain": "X Layer",
@@ -3420,6 +3457,6 @@
    "live_chg24": -3.96
   }
  ],
- "updated_at": "2027-01-01 01:27",
+ "updated_at": "2027-01-01 01:56",
  "price_updated_at": "2027-01-01 01:53 CST"
 }
