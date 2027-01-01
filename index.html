@@ -327,18 +327,20 @@ let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveL
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
   if(c.live_mcap_usd){ // 快照源(GeckoTerminal)优先
-    if(c.live_vol_usd>=10000)return false;
-    if(ageH>1&&c.live_vol_usd!==undefined&&c.live_vol_usd<10000)return true;
+    if(c.live_vol_usd>=100000&&c.live_mcap_usd>=70000)return false;
+    if(ageH>1&&c.live_vol_usd!==undefined&&c.live_vol_usd<100000)return true;
+    if(ageH>1&&c.live_mcap_usd<70000)return true;
     if(c.live_liq_usd!==undefined&&c.live_liq_usd>0&&c.live_liq_usd<10000)return true;
     if(ageH>2&&c.live_mcap_usd<30000)return true;
     if(ageH>24&&c.live_mcap_usd<80000)return true;
     if(pc!==null&&pc<-70)return true;
     return false;}
   // 无快照(X Layer等)才用DexScreener
-  if(liveVol[c.contract]>=10000&&liveTx1[c.contract]>=10)return false;
+  if(liveVol[c.contract]>=100000&&liveTx1[c.contract]>=10)return false;
   if(ageH>1&&liveTx1[c.contract]!==undefined&&liveTx1[c.contract]<5)return true;
   if(liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<10000)return true;
-  if(ageH>1&&liveVol[c.contract]!==undefined&&liveVol[c.contract]<10000)return true;
+  if(ageH>1&&liveVol[c.contract]!==undefined&&liveVol[c.contract]<100000)return true;
+  if(ageH>1&&live[c.contract]&&live[c.contract]<70000)return true;
   if(ageH>2&&live[c.contract]&&live[c.contract]<30000)return true;
   if(ageH>24&&live[c.contract]&&live[c.contract]<80000)return true;
   if(pc!==null&&pc<-70)return true;
