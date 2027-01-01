@@ -1,6 +1,74 @@
 {
  "coins": [
   {
+   "name": "The Black Bull",
+   "symbol": "STAR",
+   "chain": "X Layer",
+   "contract": "0xd8e1b72c2de157a335a9a24f0edc77338d25f204",
+   "posted_at": "2027-01-01 01:20",
+   "sender": "古乐",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "",
+   "mcap_label": "$67,953",
+   "first_mcap_usd": 67953,
+   "live_mcap_usd": 67953,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "不买：X Layer上借Solana热门币The Black Bull（ANSEM）名字的同名盘，符号却是STAR，未查到与原项目/Ansem的任何官方关系；首扫约$67,953（主池FDV口径）低于$120K地板，且1h已+161%垂直拉升、24h量约为市值3.3倍，对冲/接力特征重，现价追入性价比差。",
+   "narrative": "📖什么叙事\nX Layer上的The Black Bull（STAR），主池2026-12-28创建，CrazyDAO的古乐于2027-01-01 01:20发出。名字借的是Solana热门meme The Black Bull（符号ANSEM、与Ansem本人设强绑定、已上BingX/BitMart合约），但本盘在X Layer、符号STAR，未查到官网、官方X或与原项目的任何承接关系，按同名借势盘处理。合约以0204结尾，符合XLaunch发射台地址特征。\n\n📰具体来源\nCrazyDAO（发送者古乐）；原叙事源头为Solana的ANSEM（2026-06 Pump.fun发射，社区CTO、官方声明与Ansem本人无隶属），本盘未见官方点名或背书。\n\n🔥热度\n01:27首扫主池FDV约$67,953、储备约$33.0K，1h +161%、24h +275%，24h量约$224K（约为市值3.3倍），1h买1,096笔/卖879笔、独立买家约392。量能真实放大但已是急拉中段，量/市值比过高有对冲嫌疑（GeckoTerminal，2027-01-01 01:27 CST）。\n\n🔮预期\n无预期，纯热度：赌X Layer资金继续借ANSEM黑牛叙事炒同名盘，无日期催化剂、无官方联动可能已证实。时机补充：1h +161%垂直段+地板下，时机分低。\n\n🐦推特挖掘证据\n未查到本合约的X喊单证据；搜索结果均为Solana原盘ANSEM，与本盘无关。\n\n🧩筹码分析\nGoPlus（X Layer）：开源、非貔貅、不可增发、无黑名单、创建者余额0；但买卖税字段为空未给出、LP锁定情况未查到。主池储备约$33K，其余池子储备不足$1K，薄盘拉砸成本低（2027-01-01 01:27 CST）。",
+   "expectation": "无预期，纯热度：借Solana ANSEM黑牛热度的X Layer同名盘，无官方承接、无日期催化剂。",
+   "trigger": "观察点：放量站稳$120K地板上方且量/市值比回落到正常区间、补齐官方承接证据与税率/LP验证后再复评；跌回$30K下方或1h量能枯竭则放弃。现价垂直段不追。",
+   "safety": {
+    "label": "未完全验证=暂不可买：GoPlus开源/非貔貅/不可增发/无黑名单/创建者余额0；但买卖税未给出、LP锁定未查到",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 3,
+    "heat": 7,
+    "timing": 2,
+    "chips": 3.5,
+    "weighted": 3.85
+   }
+  },
+  {
+   "name": "Agent-4",
+   "symbol": "AGENT4",
+   "chain": "Solana",
+   "contract": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+   "posted_at": "2027-01-01 00:07",
+   "sender": "Finn",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://cdn.dexscreener.com/cms/images/XlEYAPIue_yhwgP8?width=800&height=800&quality=95&format=auto",
+   "mcap_label": "$116,873",
+   "first_mcap_usd": 116873,
+   "live_mcap_usd": 116873,
+   "tier": "地板下（<$120K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "等触发（偏弱）：sir.computer自复制AI agent发射台热度下的子agent币，叙事蹭的是当前Solana最热的AI agent发射台之一；但本币与SIR官方的承接关系未核实（元数据写Created on rapidlaunch.io），首扫约$116,873刚在$120K地板下方、1h -36%正从约$287K高点回落，接飞刀风险大。等站稳地板或深回踩企稳再复评。",
+   "narrative": "📖什么叙事\nSolana pump.fun新盘Agent-4（AGENT4），2026-12-31 21:53（CST）创建、已毕业上PumpSwap，CrazyDAO的Finn于2027-01-01 00:07发出。DexScreener挂的官网是sir.computer的pad页、X链接为@agent_4_sir，叙事蹭sir.computer（Self-Improving Replicator，自复制AI agent发射台，旗舰币SIR 12-30发射、12-31市值约$450K、holders约56K）的子agent概念；但链上元数据描述写的是Created on rapidlaunch.io，未查到SIR官方点名本合约，承接关系未核实。\n\n📰具体来源\nCrazyDAO（发送者Finn）；sir.computer为12-30上线的新发射台，有第三方拆解报道（blog.2040.ai，12-31），本币未见官方背书证据。\n\n🔥热度\n01:27首扫市值约$116,873（PumpSwap主池）、流动性约$22.9K，1h量约$94K、24h量约$710K，1h -36%、自约$287K高点回落约六成，1h买3,021笔/卖2,756笔卖压仍在（DexScreener/GMGN，2027-01-01 01:27 CST）。GMGN holders约69,577，疑含空投感染式分发的粉尘地址，含金量存疑。\n\n🔮预期\n预期弱：赌sir.computer发射台热度延续、子agent币被官方或大号点名承接；无日期催化剂，发射台热度退潮则叙事快速过期。时机补充：地板下+1h急跌中，时机分低，不接飞刀。\n\n🐦推特挖掘证据\n元数据挂@agent_4_sir一条X帖链接，未查到大号喊单或SIR官方转发本合约的证据。\n\n🧩筹码分析\nGoPlus（Solana）：mint/freeze权限均无、metadata不可改、无转账费/transfer hook；GMGN locked_ratio为0。流动性仅约$22.9K薄池，holders数字疑被粉尘地址灌水，大户占比未查到（2027-01-01 01:27 CST）。",
+   "expectation": "预期弱：赌sir.computer自复制AI发射台热度延续并承接到子agent币，无日期催化剂、无官方点名证据。",
+   "trigger": "观察点：放量站稳$150K上方且核实与SIR官方关系再复评；或回踩$60K–$80K企稳（低点不再下移、卖压衰减）再评估小仓。现价地板下急跌中不接；跌破$50K或量能枯竭放弃。",
+   "safety": {
+    "label": "基本过门留尾巴：GoPlus mint/freeze无权限、metadata不可改、无转账费/hook；但流动性仅约$22.9K、GMGN LP锁定率0、holders疑粉尘灌水",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 5,
+    "heat": 8,
+    "timing": 3,
+    "chips": 4,
+    "weighted": 5.5
+   }
+  },
+  {
    "name": "Clav Riddle",
    "symbol": "Mogwarts",
    "chain": "Solana",
@@ -155,20 +223,21 @@
    "chain": "X Layer",
    "contract": "0x7ad96ef5d96e6489bb503b7e7d5dc4041f3d0196",
    "posted_at": "2026-12-31 19:20",
-   "sender": "Sharky。💋",
+   "sender": "Sharky。💋 / 阿宅5号机",
    "sources": [
-    "钻在OK"
+    "钻在OK",
+    "CrazyDAO"
    ],
-   "resonance": false,
+   "resonance": true,
    "image": "",
    "mcap_label": "$20,786",
    "first_mcap_usd": 20786,
-   "live_mcap_usd": 20786,
+   "live_mcap_usd": 31761,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
-   "verdict_text": "不买：首扫市值约$20,786，远低于$120K地板；1h已约+98%、1h量约$8.3K（约为市值40%），是地板下急拉段，现价追入性价比差。发射台叙事未核实到产品与官方承接，安全门未过。",
-   "narrative": "📖什么叙事\nX Layer上的Trux（TRUX），12-31 11:55（CST）创建，钻在OK的Sharky。💋于19:20发出，是本批唯一新鲜币。Ave摘要称其为X Layer代币发射台，主打创建者自设代币规则、由合约从首次交易起执行，材料仅来自@truxfun一条介绍，未见官网/产品页/团队说明，搜索结果大量是Tron（TRX）与美股内容，与Trux无关，持续传播账号未确认。合约以0196结尾，符合XLaunch发射台的地址特征。19:33首扫市值约$20,786、TVL约$11.1K、holders约99；24h约+310%、1h约+98%，1h量约$8.3K、买138笔/卖40笔，量能正在放大但已是急拉中段，地板下薄盘拉砸成本低。\n\n📰具体来源\n钻在OK\n\n🔥热度\n见评分热度分 7，量能细节未查到。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 3.5，大户细节未查到。",
+   "verdict_text": "不买（🔥双群共振更新）：2026-12-31 23:57又被CrazyDAO的阿宅5号机发出，与钻在OK首发构成双群共振，只记录不升级。现市值约$31,761（首扫$20,786，+53%），仍远低于$120K地板，发射台叙事与安全门均未过，维持不买。",
+   "narrative": "📖什么叙事\nX Layer上的Trux（TRUX），12-31 11:55（CST）创建，钻在OK的Sharky。💋于19:20发出，是本批唯一新鲜币。Ave摘要称其为X Layer代币发射台，主打创建者自设代币规则、由合约从首次交易起执行，材料仅来自@truxfun一条介绍，未见官网/产品页/团队说明，搜索结果大量是Tron（TRX）与美股内容，与Trux无关，持续传播账号未确认。合约以0196结尾，符合XLaunch发射台的地址特征。19:33首扫市值约$20,786、TVL约$11.1K、holders约99；24h约+310%、1h约+98%，1h量约$8.3K、买138笔/卖40笔，量能正在放大但已是急拉中段，地板下薄盘拉砸成本低。\n\n📰具体来源\n钻在OK（Sharky。💋 12-31 19:20首发）+ CrazyDAO（阿宅5号机 12-31 23:57再发），🔥双群共振。\n\n🔥热度\n共振更新（2027-01-01 01:27 CST，GeckoTerminal）：现市值约$31,761（首扫$20,786，+53%）、储备约$12.7K、24h量约$40.4K，仍在地板下。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 3.5，大户细节未查到。",
    "expectation": "预期弱：若发射台产品真实上线并有持续发币量，平台币叙事才有承接；目前无产品证据、无日期催化剂，纯靠新发射台概念与群内流转。",
    "trigger": "不买。复评条件：放量站稳$120K地板上方、holders持续增长且补齐官网/产品与官方X承接、安全验证（税率/貔貅/LP）后再评估；跌回$10K下方或1h量能枯竭则放弃。",
    "safety": {
@@ -3170,6 +3239,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-31 22:41",
+ "updated_at": "2027-01-01 01:27",
  "price_updated_at": "2027-01-01 01:20 CST"
 }
