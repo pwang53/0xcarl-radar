@@ -379,7 +379,7 @@ function render(){
       const tier=mcap>=5e5&&mcap<=5e6?18:mcap>=1.2e5?14:mcap>=5e4?7:0;
       return fresh+volScore+agePen+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
     const rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,12);
-  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+市值档+共振综合排）`;
+  document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
   const sig=rows.map(c=>c.contract).sort().join('|')+chain+radarFilter;
