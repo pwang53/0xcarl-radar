@@ -46,6 +46,9 @@ jobs:
                   req=urllib.request.Request('https://api.dexscreener.com/latest/dex/tokens/'+c['contract'],headers={'User-Agent':'Mozilla/5.0'})
                   dd=json.load(urllib.request.urlopen(req,timeout=15))
                   pairs=[p for p in (dd.get('pairs') or []) if p.get('marketCap') or p.get('fdv')]
+                  if len(pairs)>=3:
+                      ms=sorted((p.get('marketCap') or p.get('fdv')) for p in pairs);med=ms[len(ms)//2]
+                      pairs=[p for p in pairs if med/5 <= (p.get('marketCap') or p.get('fdv')) <= med*5] or pairs
                   pairs.sort(key=lambda p: ((p.get('liquidity') or {}).get('usd') or 0)+((p.get('volume') or {}).get('h24') or 0), reverse=True)
                   if pairs:
                       p=pairs[0]
