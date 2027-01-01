@@ -1,6 +1,42 @@
 {
  "coins": [
   {
+   "name": "Catoshi Rush",
+   "symbol": "CATOSHI",
+   "chain": "Solana",
+   "contract": "HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b",
+   "posted_at": "2026-12-31 21:30",
+   "sender": "me",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/ipfs/solana/HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b_888_20261218180742.webp",
+   "mcap_label": "$975,008",
+   "first_mcap_usd": 975008,
+   "live_mcap_usd": 975008,
+   "tier": "主档（$500K–$5M）",
+   "stars": 3,
+   "verdict": "red",
+   "verdict_text": "不买现价：首扫市值约$975,008（主档），但24h已约+849%、6h约+74%，是老盘CTO后的垂直拉升段，时机分低；且3%转账费的费率权限未放弃、metadata可改、Top10约占80%（含约50.5%未锁定大仓），安全门未完全通过。等深度回踩企稳并核清大仓/权限后再复评。",
+   "narrative": "Solana上的Catoshi Rush（CATOSHI），2026-09-14在StonkFun创建的老盘，CrazyDAO的me于12-31 21:30发出。叙事是“Satoshi的猫”版Catoshi Nakameowto，动物梗易懂；官网catoshirush.com、X@catoshirushCTO与TG均已挂出，官网称社区运营（CTO）、持有CATOSHI可获得RUSH分发，并有raffle/bingo玩法、部分票款买RUSH质押赚BTC——分发与BTC收益的实际到账未独立核实。主池为Raydium CATOSHI/RUSH，首扫市值约$975,008（DexScreener约$987K）、流动性约$158K、holders约883；24h约+849%、24h量约$345K–$395K，1h约+19%、1h量约$25K–$27K（买约138–145笔/卖约114–116笔），5分钟已转弱。筹码高度集中：最大仓约50.5%（官网称约500M为treasury，但GoPlus显示未锁定）、第二/三仓约10.3%/7.2%，Top10合计约80%。",
+   "expectation": "预期偏弱：赌CTO社区持续运营、RUSH分发/raffle玩法真实落地并带来复购与传播；无明确日期催化剂，也无Satoshi/比特币官方联动证据，本质仍是猫梗+分发机制的热度盘。",
+   "trigger": "🔴不买现价。复评条件：回踩$400K–$550K企稳（1h量不枯竭、holders不流失），且核清约50.5%大仓的锁定/treasury证明、转账费权限处置后再评估；或放量站稳$1.4M上方且量能持续再看。跌破$300K或大仓异动转出则放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买：GoPlus mint/freeze无权限、无transfer hook、LP黑洞锁定，但3%转账费且费率权限未放弃、metadata可改；Ave风险分55、phishing钱包率约51.9%、貔貅未知，Top10约80%",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 6.5,
+    "heat": 7.5,
+    "timing": 2.5,
+    "chips": 3,
+    "weighted": 5.43
+   },
+   "live_vol_usd": 344480,
+   "live_liq_usd": 158293
+  },
+  {
    "name": "Trux",
    "symbol": "TRUX",
    "chain": "X Layer",
@@ -2972,6 +3008,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-31 20:22",
+ "updated_at": "2026-12-31 21:32",
  "price_updated_at": "2026-12-31 21:30 CST"
 }
