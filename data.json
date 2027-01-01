@@ -19,7 +19,7 @@
    "stars": 1,
    "verdict": "red",
    "verdict_text": "不买：CrazyDAO的Jiann于22:39发出并标注BNB，但该地址在BSC上无合约代码（链上查无此合约），Ave/DexScreener/GeckoTerminal/GoPlus均无记录、无交易池、无市值。疑似钱包地址误发或未部署/错链，无法核实叙事与安全，直接放弃；若群里补发正确合约再重新评级。",
-   "narrative": "2026-12-31 22:39 CrazyDAO的Jiann发出，脚本标注🔶 BNB [EVM]。核查：BSC链上该地址无合约代码，Ave（BSC/ETH/Base）查无此币，DexScreener无交易对，GeckoTerminal BSC 404，GoPlus BSC无记录，网页搜索亦无该地址信息。无币名、无池子、无holders/量能数据，叙事无从核实。",
+   "narrative": "📖什么叙事\n未识别合约，无叙事。Ave/GMGN/网页搜索均查不到该合约的代币信息与市场数据。\n\n📰具体来源\n微信群提取到的合约，发送者信息见来源栏；链标注 BSC 未核实。\n\n🔥热度\n无市场数据：无价格、无成交、无持币记录（Ave 返回 invalid token id，GMGN 无数据）。\n\n🔮预期\n无预期。无效/无市场合约，不参与。\n\n🐦推特挖掘证据\n未查到任何相关帖子。\n\n🧩筹码分析\n无数据，无法分析。结论：不碰，不要转账不要买。",
    "expectation": "无预期：连合约与市场都不存在，无可赌的未来事件；只有补发正确合约才有复评价值。",
    "trigger": "🔴不买：无合约/无市场数据。若Jiann或群友补发正确合约地址，再按新币重新查询评级；在此之前不要向该地址转账或尝试买入。",
    "safety": {
@@ -29,7 +29,6 @@
    "scores": {
     "narrative": 1,
     "heat": 1,
-    "timing": 1,
     "chips": 1,
     "weighted": 1.0
    },
