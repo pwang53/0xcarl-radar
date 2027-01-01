@@ -275,6 +275,7 @@
 .icbtn img{width:18px;height:18px;border-radius:4px}
 .tabs{flex-wrap:wrap}
 .pill{display:inline-block;padding:5px 12px;border-radius:999px;background:#1c1d1d;border:1px solid #2c2d2d;color:#ccc;font-size:12px;margin-right:6px;cursor:pointer}.pill.on{background:#bcfa34;color:#111;border-color:#bcfa34;font-weight:700}
+.ticker{overflow:hidden;white-space:nowrap;margin:0 0 12px;border:1px solid #262727;border-radius:999px;padding:7px 0;background:#111212}.ticker-in{display:inline-block;animation:tick 40s linear infinite}.ticker span{margin:0 14px;font-size:13px;cursor:pointer}@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 </style>
 </head>
 <body data-mtab="list">
@@ -283,6 +284,7 @@
   <h1><span class="live-dot"></span>0xCARL 雷达捕获器</h1>
   <div class="tools"><input id="q" type="search" placeholder="搜索币名或合约"></div>
 </header>
+<div class="ticker" id="ticker"></div>
 <div class="work">
 <section class="panel recent side">
   <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
@@ -360,6 +362,9 @@ function relTime(ts){const t=Date.parse(String(ts||'').replace(' ','T'));if(isNa
 function recentOnly(list){const cut=Date.now()-3*864e5;return (list||[]).filter(c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));return isNaN(t)||t>=cut;});}
 function visible(){return coins.filter(c=>(chain==='all'||(chain==='Base/ETH'?['Base','Ethereum'].includes(c.chain):c.chain===chain))&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
+  const top=[...coins].filter(c=>c.live_chg24!==undefined&&c.live_chg24!==null&&!isDead(c)).sort((a,b)=>b.live_chg24-a.live_chg24).slice(0,10);
+  const tickHtml=top.map((c,i)=>`<span onclick="pickCoin('${esc(c.contract)}')">${i+1}. $${esc(c.symbol)} <b style="color:${c.live_chg24>=0?'var(--mint)':'#ff8a80'}">${c.live_chg24>=0?'+':''}${Math.round(c.live_chg24)}%</b></span>`).join('');
+  document.getElementById('ticker').innerHTML=top.length?`<div class="ticker-in">${tickHtml}${tickHtml}</div>`:'';
   const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
   document.getElementById('tierline').textContent='';
   const chains=['all',...new Set(coins.map(c=>['Base','Ethereum'].includes(c.chain)?'Base/ETH':c.chain))];
