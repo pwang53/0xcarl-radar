@@ -372,8 +372,8 @@ function render(){
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
   const rf=[['all','全部'],['res','🔥 共振'],['fresh','🕐 1小时内']];
   document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
-  const srcCat=c=>{const ss=c.sources||[];return {wechat:ss.some(x=>/CrazyDAO|选53|钻在OK/.test(x)),x:ss.some(x=>x.startsWith('X·')),tg:ss.some(x=>x.startsWith('TG·'))}};
-  const sf=[['all','全部来源'],['wechat','💬 微信群'],['x','🐦 X喊单'],['tg','✈️ TG喊单']];
+  const srcCat=c=>{const ss=c.sources||[];return {wechat:ss.some(x=>/CrazyDAO|选53|钻在OK/.test(x)),social:ss.some(x=>x.startsWith('X·')||x.startsWith('TG·'))}};
+  const sf=[['all','全部来源'],['wechat','💬 微信群'],['social','🐦 X / TG']];
   document.getElementById('source-filters').innerHTML=sf.map(([k,t])=>{const n=k==='all'?coins.length:coins.filter(c=>srcCat(c)[k]).length;return `<button class="${sourceFilter===k?'active':''}" onclick="sourceFilter='${k}';render()">${t}</button>`}).join('');
   const allRows=visible().filter(c=>sourceFilter==='all'||srcCat(c)[sourceFilter]).filter(c=>showDead||!isDead(c)).filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
