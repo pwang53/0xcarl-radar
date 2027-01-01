@@ -281,9 +281,8 @@
 <div class="aurora"></div>
 <header>
   <h1><span class="live-dot"></span>0xCARL 雷达捕获器</h1>
-  <div class="tools"><span class="pill">同名已折叠</span><input id="q" type="search" placeholder="搜索币名或合约"></div>
+  <div class="tools"><input id="q" type="search" placeholder="搜索币名或合约"></div>
 </header>
-<div class="decision" id="decision"></div>
 <div class="work">
 <section class="panel recent side">
   <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
@@ -463,11 +462,7 @@ function render(){
   const best=[...coins].filter(c=>pct(c)!==null).sort((a,b)=>pct(b)-pct(a))[0];
   const topAct=[...greens,...yellows].sort((a,b)=>b.scores.weighted-a.scores.weighted)[0];
   const pick=c=>c?`onclick="pickCoin('${esc(c.contract)}')"`:'';
-  document.getElementById('decision').innerHTML=`
-    <div class="dcard" onclick="radarFilter='res';render()"><div class="t">🔥 多源共振</div><div class="v" style="color:var(--yellow)">${coins.filter(c=>c.resonance).length} 个</div><div class="s">点此只看共振币</div></div>
-    <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].symbol||[...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
-    <div class="dcard" ${pick(best)}><div class="t">👑 首扫涨幅王</div><div class="v" style="color:var(--mint)">${best?(pct(best)>=0?'+':'')+pct(best).toFixed(0)+'%':'—'}</div><div class="s">${best?esc(best.name)+' · 现 '+fmtMcap(live[best.contract]):'加载中'}</div></div>
-    <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].symbol||coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
+  
 
   document.getElementById('actionbar').innerHTML=c?`
     <div class="who"><b>$${esc(c.symbol||c.name)}</b> <button class="copyic" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button><span>${'⭐'.repeat(c.stars)} · 现 ${live[c.contract]?fmtMcap(live[c.contract]):esc(c.mcap_label)}</span></div>
