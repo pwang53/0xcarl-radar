@@ -2252,10 +2252,9 @@
    },
    "scores": {
     "narrative": 6,
-    "heat": 9,
-    "timing": 2,
-    "chips": 5,
-    "weighted": 5.8
+    "heat": 7,
+    "chips": 4,
+    "weighted": 6.0
    },
    "name": "Pope Leo XIV Dog",
    "symbol": "Max",
