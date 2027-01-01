@@ -294,6 +294,7 @@
     <div class="sub" id="tierline">加载中…</div>
     <div class="tabs" id="chaintabs"></div>
     <div class="tabs" id="radar-filters" style="margin-top:8px"></div>
+    <div class="tabs" id="source-filters" style="margin-top:8px"></div>
     <div class="radar-wrap">
       <div class="radar" id="radar">
         <div class="rings"></div>
@@ -320,7 +321,7 @@
 <script>
 function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
 function pickCoin(ct){sel=ct;if(window.innerWidth<=820)mTab('detail');render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
-let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',radarSig='',showDead=false;
+let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',sourceFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
 function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);
   if(c.live_mcap_usd){ // 快照源(GeckoTerminal)优先
@@ -367,7 +368,10 @@ function render(){
   document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
   const rf=[['all','全部'],['res','🔥 共振'],['fresh','🕐 1小时内']];
   document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
-  const allRows=visible().filter(c=>showDead||!isDead(c)).filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
+  const srcCat=c=>{const ss=c.sources||[];return {wechat:ss.some(x=>/CrazyDAO|选53|钻在OK/.test(x)),x:ss.some(x=>x.startsWith('X·')),tg:ss.some(x=>x.startsWith('TG·'))}};
+  const sf=[['all','全部来源'],['wechat','💬 微信群'],['x','🐦 X喊单'],['tg','✈️ TG喊单']];
+  document.getElementById('source-filters').innerHTML=sf.map(([k,t])=>{const n=k==='all'?coins.length:coins.filter(c=>srcCat(c)[k]).length;return `<button class="${sourceFilter===k?'active':''}" onclick="sourceFilter='${k}';render()">${t} ${n}</button>`}).join('');
+  const allRows=visible().filter(c=>sourceFilter==='all'||srcCat(c)[sourceFilter]).filter(c=>showDead||!isDead(c)).filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
       const fresh=Math.max(0,30-ageH*2);const vol=c.live_vol_usd||liveVol[c.contract]||0;const volScore=vol>=5e5?20:vol>=1e5?15:vol>=3e4?10:vol>=1e4?5:0;const agePen=ageH>48?-25:ageH>24?-12:0;
       const mcap=c.first_mcap_usd||0;
@@ -419,7 +423,8 @@ function render(){
       <div><span>首扫市值</span><b>${esc(c.mcap_label)}</b></div>
       <div><span>市值档位</span><b>${esc(c.tier)}</b></div>
       ${mins[c.contract]?`<div><span>首扫后最低</span><b>${fmtMcap(mins[c.contract].v)} <small style="color:var(--muted);font-weight:400">${esc(mins[c.contract].t)}</small>${dexMcap[c.contract]&&live[c.contract]&&(dexMcap[c.contract]/live[c.contract]>1.5||live[c.contract]/dexMcap[c.contract]>1.5)?' <span style="color:var(--yellow)">⚠️价格源分歧</span>':''}${live[c.contract]&&mins[c.contract].v?` <span style="color:var(--mint)">反弹 +${((live[c.contract]/mins[c.contract].v-1)*100).toFixed(1)}%</span>`:''}</b></div>`:''}
-      ${c.resonance?'<div><span>信号</span><b style="color:var(--yellow)">🔥 双群共振</b></div>':''}
+      ${(c.sources&&c.sources.length)?`<div><span>来源</span><b>${esc(c.sources.join(' + '))}</b></div>`:''}
+      <div><span>信号</span><b style="color:var(--yellow)">${c.resonance?'🔥 多源共振':esc(c.signal||((c.sources||[]).some(x=>x.startsWith('X·'))?'🐦 X喊单':(c.sources||[]).some(x=>x.startsWith('TG·'))?'✈️ TG喊单':'💬 微信群'))}</b></div>
       <div><span>合约</span><span style="display:flex;align-items:center;gap:8px;max-width:78%">
         <b style="font-family:ui-monospace,monospace;font-size:11px;word-break:break-all;text-align:right">${esc(c.contract)}</b>
         <button class="mini-btn" style="flex:none;padding:5px 9px" title="复制合约" onclick="navigator.clipboard.writeText('${esc(c.contract)}');this.textContent='✓'">⧉</button>
@@ -456,7 +461,7 @@ function render(){
   const topAct=[...greens,...yellows].sort((a,b)=>b.scores.weighted-a.scores.weighted)[0];
   const pick=c=>c?`onclick="pickCoin('${esc(c.contract)}')"`:'';
   document.getElementById('decision').innerHTML=`
-    <div class="dcard" onclick="radarFilter='res';render()"><div class="t">🔥 双群共振</div><div class="v" style="color:var(--yellow)">${coins.filter(c=>c.resonance).length} 个</div><div class="s">点此只看共振币</div></div>
+    <div class="dcard" onclick="radarFilter='res';render()"><div class="t">🔥 多源共振</div><div class="v" style="color:var(--yellow)">${coins.filter(c=>c.resonance).length} 个</div><div class="s">点此只看共振币</div></div>
     <div class="dcard" ${pick([...coins].sort((a,b)=>b.stars-a.stars)[0])}><div class="t">⭐ 最高星级</div><div class="v">${coins.length?Math.max(...coins.map(c=>c.stars)):0} 星</div><div class="s">${coins.length?esc([...coins].sort((a,b)=>b.stars-a.stars)[0].symbol||[...coins].sort((a,b)=>b.stars-a.stars)[0].name):'暂无'}</div></div>
     <div class="dcard" ${pick(best)}><div class="t">👑 首扫涨幅王</div><div class="v" style="color:var(--mint)">${best?(pct(best)>=0?'+':'')+pct(best).toFixed(0)+'%':'—'}</div><div class="s">${best?esc(best.name)+' · 现 '+fmtMcap(live[best.contract]):'加载中'}</div></div>
     <div class="dcard" ${pick(coins[0])}><div class="t">🛰️ 最新捕获</div><div class="v">${coins[0]?esc(coins[0].symbol||coins[0].name):'—'}</div><div class="s">${coins[0]?esc(coins[0].posted_at)+' · '+'⭐'.repeat(coins[0].stars):''}</div></div>`;
