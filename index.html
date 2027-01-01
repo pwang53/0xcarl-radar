@@ -393,7 +393,7 @@ function render(){
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
   const radar=document.getElementById('radar');
-  const sig=rows.map(c=>c.contract).sort().join('|')+chain+radarFilter;
+  const sig=rows.map(c=>c.contract+Math.round(rankScore(c))).sort().join('|')+chain+radarFilter+sourceFilter;
   if(sig===radarSig){
     radar.querySelectorAll('.blip').forEach(e=>e.classList.toggle('sel',e.dataset.contract===sel));
   }else{
@@ -416,7 +416,7 @@ function render(){
     d.style.animationDelay=(i*0.09)+'s';
     const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
-      <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''}</span>`;
+      <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''} · ${Math.round(rankScore(c))}</span>`;
     d.dataset.contract=c.contract;
     d.onclick=()=>pickCoin(c.contract);
     radar.appendChild(d);
