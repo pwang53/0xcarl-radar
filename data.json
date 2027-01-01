@@ -1,6 +1,42 @@
 {
  "coins": [
   {
+   "name": "未识别合约",
+   "symbol": "—",
+   "chain": "BSC（标注BNB，未核实）",
+   "contract": "0x84b4c883f9a68d3449e88446fc2e2a38a7606633",
+   "posted_at": "2026-12-31 22:39",
+   "sender": "Jiann",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "",
+   "mcap_label": "无市场数据",
+   "first_mcap_usd": 0,
+   "live_mcap_usd": 0,
+   "tier": "无市场数据（地板下）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：CrazyDAO的Jiann于22:39发出并标注BNB，但该地址在BSC上无合约代码（链上查无此合约），Ave/DexScreener/GeckoTerminal/GoPlus均无记录、无交易池、无市值。疑似钱包地址误发或未部署/错链，无法核实叙事与安全，直接放弃；若群里补发正确合约再重新评级。",
+   "narrative": "2026-12-31 22:39 CrazyDAO的Jiann发出，脚本标注🔶 BNB [EVM]。核查：BSC链上该地址无合约代码，Ave（BSC/ETH/Base）查无此币，DexScreener无交易对，GeckoTerminal BSC 404，GoPlus BSC无记录，网页搜索亦无该地址信息。无币名、无池子、无holders/量能数据，叙事无从核实。",
+   "expectation": "无预期：连合约与市场都不存在，无可赌的未来事件；只有补发正确合约才有复评价值。",
+   "trigger": "🔴不买：无合约/无市场数据。若Jiann或群友补发正确合约地址，再按新币重新查询评级；在此之前不要向该地址转账或尝试买入。",
+   "safety": {
+    "label": "不可买：BSC上无合约代码，Ave/DexScreener/GoPlus均无记录，安全无从验证",
+    "status": "blocked"
+   },
+   "scores": {
+    "narrative": 1,
+    "heat": 1,
+    "timing": 1,
+    "chips": 1,
+    "weighted": 1.0
+   },
+   "live_vol_usd": 0,
+   "live_liq_usd": 0
+  },
+  {
    "name": "Clav Riddle",
    "symbol": "Mogwarts",
    "chain": "Solana",
@@ -14,14 +50,14 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/temp_8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump_f43c99a8997547d5947843732aaf816d.webp",
    "mcap_label": "$121,268",
    "first_mcap_usd": 121268,
-   "live_mcap_usd": 167016,
+   "live_mcap_usd": 129677,
    "tier": "早期档（$120K–$500K）",
    "stars": 2,
    "verdict": "yellow",
-   "verdict_text": "等触发（偏弱）：Clav looksmaxxing衍生梗（Clav Riddle+Mogwarts）借AutismCapital帖子传播，首扫$121K刚摸到$120K地板、1h已+379%垂直，TVL仅约$22K、Ave rug风险率100%，现价不追。只等回踩$60K–$80K且安全复核过关、或放量站稳$200K上方再复评；Clav本人明确说过不发币、无官方背书，纯热度盘。",
-   "narrative": "Solana pump.fun新盘，2026-12-31 21:25（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:13发出。叙事是looksmaxxing网红Clavicular（Braden Peters）的衍生梗：币名Clav Riddle、符号Mogwarts（mog+Hogwarts拼贴），元数据挂AutismCapital的X帖子链接借势传播；Clav本人公开说过不会发币、与用他名字的币无关，无官方背书、无社区承接证据。22:21首扫市值约$121K（刚过地板）、TVL约$22K、holders约1,129，1h +379%、1h量约$331K（约为市值2.7倍），买/卖笔数约7,990/8,234卖压略占上风；主池约9.8%，最大真实大户约4.3%。同类Clav衍生盘已有多只，本盘辨识度靠AutismCapital链接。",
+   "verdict_text": "等触发（偏弱，异动复评维持）：站上$120K地板后现约$130K（异动时$135K）、holders涨到约1,273、1h量约$465K，热度还在但仍是垂直段+薄池（TVL约$23K）、Ave rug风险率100%，未到站稳$200K的升级触发，现价不追。只等回踩$60K–$80K且安全复核过关、或放量站稳$200K上方再复评；Clav本人明确说过不发币、无官方背书，纯热度盘。",
+   "narrative": "Solana pump.fun新盘，2026-12-31 21:25（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:13发出。叙事是looksmaxxing网红Clavicular（Braden Peters）的衍生梗：币名Clav Riddle、符号Mogwarts（mog+Hogwarts拼贴），元数据挂AutismCapital的X帖子链接借势传播；Clav本人公开说过不会发币、与用他名字的币无关，无官方背书、无社区承接证据。22:21首扫市值约$121K（刚过地板）、TVL约$22K、holders约1,129，1h +379%、1h量约$331K（约为市值2.7倍），买/卖笔数约7,990/8,234卖压略占上风；主池约9.8%，最大真实大户约4.3%。同类Clav衍生盘已有多只，本盘辨识度靠AutismCapital链接。 22:39异动复评：市值站上$120K地板（异动时约$135K，现约$130K）、holders约1,273、1h量约$465K、1h +413%，TVL约$23K仍薄；结论维持⭐⭐🟡偏弱，未触发升级。",
    "expectation": "无明确预期，纯热度：赌Clav looksmaxxing梗与AutismCapital转发带来的短时流量继续扩散，无日期催化剂、无官方联动可能（本人已声明不发币）；按规则无预期只配C档快进快出，且本盘安全尾巴更重。",
-   "trigger": "🟡等触发（偏弱）：回踩$60K–$80K企稳且Ave rug风险率回落、安全复核通过才考虑小仓C档；或放量站稳$200K上方、holders继续增长再复评。现价$121K垂直段+薄池不追；跌破$50K或量能枯竭直接放弃。",
+   "trigger": "🟡等触发（偏弱，复评维持）：回踩$60K–$80K企稳且Ave rug风险率回落、安全复核通过才考虑小仓C档；或放量站稳$200K上方、holders继续增长再复评。现约$130K垂直段+薄池不追；跌破$50K或量能枯竭直接放弃。",
    "safety": {
     "label": "未完全验证=暂不可买：Ave风险分55、无mint/黑名单方法、LP黑洞锁定、税0/0；但rug风险率100%、honeypot项未给出结论、TVL仅约$22K薄池",
     "status": "warn"
@@ -33,8 +69,8 @@
     "chips": 4,
     "weighted": 4.88
    },
-   "live_vol_usd": 302672,
-   "live_liq_usd": 26699
+   "live_vol_usd": 465377,
+   "live_liq_usd": 23080
   },
   {
    "name": "the curse is lifted",
@@ -3116,6 +3152,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-31 22:24",
+ "updated_at": "2026-12-31 22:41",
  "price_updated_at": "2026-12-31 22:50 CST"
 }
