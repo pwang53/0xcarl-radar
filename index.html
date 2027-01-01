@@ -274,6 +274,7 @@
 .icbtn{width:30px;height:30px;padding:0!important;display:inline-flex;align-items:center;justify-content:center;border-radius:9px;font-size:14px;font-weight:700}
 .icbtn img{width:18px;height:18px;border-radius:4px}
 .tabs{flex-wrap:wrap}
+.pill{display:inline-block;padding:5px 12px;border-radius:999px;background:#1c1d1d;border:1px solid #2c2d2d;color:#ccc;font-size:12px;margin-right:6px;cursor:pointer}.pill.on{background:#bcfa34;color:#111;border-color:#bcfa34;font-weight:700}
 </style>
 </head>
 <body data-mtab="list">
@@ -473,7 +474,9 @@ function render(){
     <a class="go" style="background:#3b2d5c!important;border-color:#6d5bd0!important" href="https://fomo.family/coin?address=${encodeURIComponent(c.contract)}&chainId=${({'Solana':'1399811149','BSC':'56','Base':'8453','Ethereum':'1'}[c.chain]||'56')}" target="_blank" rel="noopener" title="FOMO"><img src="icons/fomo.ico" alt="FOMO" style="width:20px;height:20px;border-radius:5px"></a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
-  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'过去24小时涨幅':'首扫至今涨幅')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'过去24小时涨幅':'首扫至今涨幅')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>';
+  document.getElementById('list-sub').innerHTML=listMode==='board'
+    ? `<span class="pill ${board24?'on':''}" onclick="board24=true;render()">24h涨幅</span><span class="pill ${!board24?'on':''}" onclick="board24=false;render()">首扫涨幅</span><span class="pill ${showDead?'on':''}" onclick="showDead=!showDead;render()">💀 死币</span>`
+    : `<span class="pill ${showDead?'on':''}" onclick="showDead=!showDead;render()">💀 死币</span>`;
   
   const searched=coins.filter(c=>showDead||!isDead(c)).filter(c=>!query||(c.name+c.symbol+c.contract+(c.sender||'')).toLowerCase().includes(query));
   const boardKey=c=>{const ageH=(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T')))/36e5;const vol=c.live_vol_usd||liveVol[c.contract]||0;const stale=((ageH>12&&vol<30000)||(ageH>24&&vol<500000))?1e9:0;return ((board24?(c.live_chg24??null):pct(c))??-1e9)-stale-((liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<3000)?1e12:0);};
