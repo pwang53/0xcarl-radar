@@ -61,9 +61,9 @@ jobs:
           ave_key=_os.environ.get('AVE_API_KEY')
           if ave_key:
               for c in d['coins']:
-                  if c['chain']!='X Layer': continue
+                  if c['chain'] not in ('X Layer','BSC'): continue
                   try:
-                      req=urllib.request.Request(f"https://prod.ave-api.com/v2/tokens/{c['contract']}-xlayer",headers={'X-API-KEY':ave_key})
+                      req=urllib.request.Request(f"https://prod.ave-api.com/v2/tokens/{c['contract']}-{'xlayer' if c['chain']=='X Layer' else 'bsc'}",headers={'X-API-KEY':ave_key})
                       dd=json.load(urllib.request.urlopen(req,timeout=15))
                       t=(dd.get('data') or {}).get('token') or {}
                       if t.get('market_cap'):
