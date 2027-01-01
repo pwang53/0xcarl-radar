@@ -359,11 +359,11 @@ function relTime(ts){const t=Date.parse(String(ts||'').replace(' ','T'));if(isNa
   const m=Math.max(0,Math.round((Date.now()-t)/6e4));
   return m<1?'刚刚':m<60?m+'分钟前':m<1440?Math.floor(m/60)+'小时前':Math.floor(m/1440)+'天前';}
 function recentOnly(list){const cut=Date.now()-3*864e5;return (list||[]).filter(c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));return isNaN(t)||t>=cut;});}
-function visible(){return coins.filter(c=>(chain==='all'||c.chain===chain)&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
+function visible(){return coins.filter(c=>(chain==='all'||(chain==='Base/ETH'?['Base','Ethereum'].includes(c.chain):c.chain===chain))&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
   const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
   document.getElementById('tierline').textContent='';
-  const chains=['all',...new Set(coins.map(c=>c.chain))];
+  const chains=['all',...new Set(coins.map(c=>['Base','Ethereum'].includes(c.chain)?'Base/ETH':c.chain))];
   document.getElementById('chaintabs').innerHTML=chains.map(ch=>{
     const n=ch==='all'?coins.length:coins.filter(c=>c.chain===ch).length;
     const dot=ch==='Solana'?'🟣':ch==='BSC'?'🟡':ch==='all'?'':'🔵';
