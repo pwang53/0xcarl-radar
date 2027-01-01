@@ -329,7 +329,7 @@
 function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
 function pickCoin(ct){sel=ct;if(window.innerWidth<=820)mTab('detail');render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
 let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',board24=true,radarFilter='all',sourceFilter='all',radarSig='',showDead=false;
-function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+Math.round(v/1e5)/10+'M';if(v>=1e3)return'$'+Math.round(v/1e3)+'K';return'$'+Math.round(v)}
+function fmtMcap(v){if(!v)return'—';if(v>=1e9)return'$'+Math.round(v/1e8)/10+'B';if(v>=1e6)return'$'+Math.round(v/1e5)/10+'M';if(v>=1e3)return'$'+Math.round(v/1e3)+'K';return'$'+Math.round(v)}
 function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
   if(c.live_mcap_usd){ // 快照源(GeckoTerminal)优先
     if(c.live_vol_usd>=100000&&c.live_mcap_usd>=70000)return false;
