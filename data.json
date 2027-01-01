@@ -16,10 +16,10 @@
    "first_mcap_usd": 67953,
    "live_mcap_usd": 73764,
    "tier": "地板下（<$120K）",
-   "stars": 2,
+   "stars": 3,
    "verdict": "red",
    "verdict_text": "不买：X Layer上借Solana热门币The Black Bull（ANSEM）名字的同名盘，符号却是STAR，未查到与原项目/Ansem的任何官方关系；首扫约$67,953（主池FDV口径）低于$120K地板，且1h已+161%垂直拉升、24h量约为市值3.3倍，对冲/接力特征重，现价追入性价比差。",
-   "narrative": "📖什么叙事\n借 Solana 热门币 The Black Bull（ANSEM，Ansem 本人概念、已上 BingX/BitMart 永续）的名字，本盘在 X Layer、符号 STAR，无任何承接，同名借势盘。\n\n📰具体来源\nCrazyDAO 古乐 2027-01-01 01:20 发出。原项目在 Solana，与本盘无关。\n\n🔥热度\n首扫约 $68K 地板下，1h +161%，24h 量约 $224K 为市值 3.3 倍，垂直段。\n\n🔮预期\n无预期，纯热度借名。\n\n🐦推特挖掘证据\n搜索全是 Solana ANSEM 的内容，未查到 X Layer STAR 的官方账号/官网/承接证据。\n\n🧩筹码分析\n储备约 $33K，买卖税与 LP 锁定未验证，未完全验证不可买。",
+   "narrative": "📖什么叙事\nSTAR = 徐明星（Star Xu，OKX 创始人，X @star_okx）的名字币，在他自己的 X Layer 上。角度是创始人概念：X Layer 生态起势时，创始人名字币是天然的旗帜。名字 The Black Bull 另借 Solana ANSEM 热度，但核心叙事是徐明星本人。无官方背书，社区盘。\n\n📰具体来源\nCrazyDAO 古乐 2027-01-01 01:20 发出。徐明星 2026-12-28 在 X 发帖称 X Layer 代币生态正在升温、交易有奖励。\n\n🔥热度\n首扫约 $68K 地板下，1h +161%，24h 量约 $224K 为市值 3.3 倍，垂直段。\n\n🔮预期\n赌 X Layer 生态继续升温、徐明星再发帖带热度时创始人币被当旗帜炒；无日期催化剂，靠生态热度。\n\n🐦推特挖掘证据\n@star_okx 2026-12-28 原帖：The token ecosystem on X Layer is heating up。未查到他点名本合约。\n\n🧩筹码分析\n储备约 $33K，买卖税与 LP 锁定未验证，未完全验证不可买。",
    "expectation": "无预期，纯热度：借Solana ANSEM黑牛热度的X Layer同名盘，无官方承接、无日期催化剂。",
    "trigger": "观察点：放量站稳$120K地板上方且量/市值比回落到正常区间、补齐官方承接证据与税率/LP验证后再复评；跌回$30K下方或1h量能枯竭则放弃。现价垂直段不追。",
    "safety": {
@@ -27,11 +27,10 @@
     "status": "warn"
    },
    "scores": {
-    "narrative": 3,
+    "narrative": 5.5,
     "heat": 7,
-    "timing": 2,
     "chips": 3.5,
-    "weighted": 3.85
+    "weighted": 5.6
    },
    "live_vol_usd": 259590,
    "live_liq_usd": 34929,
