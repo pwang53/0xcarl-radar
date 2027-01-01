@@ -285,7 +285,7 @@
 <div class="decision" id="decision"></div>
 <div class="work">
 <section class="panel recent side">
-  <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent';render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
+  <div class="tabs" style="margin:0 0 4px"><button id="tab-recent" onclick="listMode='recent',board24=false;render()">🛰️ 最近信号</button><button id="tab-board" onclick="listMode='board';render()">🚀 涨幅榜</button></div>
   <div class="sub" id="list-sub">最新捕获在前 · 点选查看详情</div>
   <div class="rows" id="recent"></div>
 </section>
@@ -322,9 +322,9 @@
 <script>
 function mTab(t){document.body.dataset.mtab=t;document.getElementById('mt-detail').classList.toggle('active',t==='detail');document.getElementById('mt-list').classList.toggle('active',t==='list');}
 function pickCoin(ct){sel=ct;if(window.innerWidth<=820)mTab('detail');render();if(window.innerWidth<=820){const d=document.querySelector('.detail');if(d)setTimeout(()=>d.scrollIntoView({behavior:'smooth',block:'start'}),60);}}
-let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',radarFilter='all',sourceFilter='all',radarSig='',showDead=false;
+let coins=[],chain='all',query='',sel=null,lastSel=null,live={},liveImg={},liveLiq={},liveVol={},livePair={},liveTx1={},flapPool={},dexMcap={},mins=JSON.parse(localStorage.getItem('radarMins')||'{}'),onlyAction=false,listMode='recent',board24=false,radarFilter='all',sourceFilter='all',radarSig='',showDead=false;
 function fmtMcap(v){if(!v)return'—';if(v>=1e6)return'$'+(v/1e6).toFixed(2)+'M';if(v>=1e3)return'$'+(v/1e3).toFixed(1)+'K';return'$'+v.toFixed(0)}
-function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=pct(c);
+function isDead(c){const ageH=(Date.now()-new Date(c.posted_at.replace(' ','T')).getTime())/36e5;const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
   if(c.live_mcap_usd){ // 快照源(GeckoTerminal)优先
     if(c.live_vol_usd>=10000)return false;
     if(ageH>1&&c.live_vol_usd!==undefined&&c.live_vol_usd<10000)return true;
@@ -403,7 +403,7 @@ function render(){
     d.style.left=Math.min(90,Math.max(10,x))+'%';
     d.style.top=Math.min(90,Math.max(10,y))+'%';
     d.style.animationDelay=(i*0.09)+'s';
-    const pc=pct(c);
+    const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
       <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
     d.dataset.contract=c.contract;
@@ -473,15 +473,15 @@ function render(){
     <a class="go" style="background:#3b2d5c!important;border-color:#6d5bd0!important" href="https://fomo.family/coin?address=${encodeURIComponent(c.contract)}&chainId=${({'Solana':'1399811149','BSC':'56','Base':'8453','Ethereum':'1'}[c.chain]||'56')}" target="_blank" rel="noopener" title="FOMO"><img src="icons/fomo.ico" alt="FOMO" style="width:20px;height:20px;border-radius:5px"></a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
-  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':'按首扫至今涨幅排名 · 价格快照每 10 分钟更新';
+  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'按过去24小时涨幅排名':'按首扫至今涨幅排名')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>')+' <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'按过去24小时涨幅排名':'按首扫至今涨幅排名')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>';
   
   const searched=coins.filter(c=>showDead||!isDead(c)).filter(c=>!query||(c.name+c.symbol+c.contract+(c.sender||'')).toLowerCase().includes(query));
-  const boardKey=c=>{const ageH=(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T')))/36e5;const vol=c.live_vol_usd||liveVol[c.contract]||0;const stale=((ageH>12&&vol<30000)||(ageH>24&&vol<500000))?1e9:0;return (pct(c)??-1e9)-stale-((liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<3000)?1e12:0);};
+  const boardKey=c=>{const ageH=(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T')))/36e5;const vol=c.live_vol_usd||liveVol[c.contract]||0;const stale=((ageH>12&&vol<30000)||(ageH>24&&vol<500000))?1e9:0;return ((board24?(c.live_chg24??null):pct(c))??-1e9)-stale-((liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<3000)?1e12:0);};
   const listCoins=listMode==='board'
     ? [...searched].sort((a,b)=>boardKey(b)-boardKey(a))
     : searched;
   document.getElementById('recent').innerHTML=listCoins.map((c,i)=>{
-    const pc=pct(c);
+    const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
     return `<div class="row ${listMode==='board'&&i===0&&pc!==null?'top':''} ${c.contract===sel?'sel':''}" onclick="pickCoin('${esc(c.contract)}')">
       ${listMode==='board'?`<div class="rank">${i===0&&pc!==null?'👑':i+1}</div>`:''}
       <span class="thumb">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,1))}</span>
