@@ -1,6 +1,42 @@
 {
  "coins": [
   {
+   "name": "Newmemes",
+   "symbol": "MEMES",
+   "chain": "X Layer",
+   "contract": "0xf9941904cb11c8669d79bb8db73d13c35a60f204",
+   "posted_at": "2026-12-31 21:31",
+   "sender": "罗松林",
+   "sources": [
+    "CrazyDAO"
+   ],
+   "resonance": false,
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreifou2fw3drqvwl4rnyadcmqr3euqp5hetdlc2e25tbjd42bu6hrba",
+   "mcap_label": "$3,245",
+   "first_mcap_usd": 3245,
+   "live_mcap_usd": 3245,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "不买：首扫市值约$3,245，远低于$120K地板，holders仅约19的极薄微盘；创建约10分钟已较发行价约+70%、且已从盘中高点回落约一半，1h量约$6.2K约为市值的近2倍，对冲/刷量嫌疑重。叙事只是通用“Newmemes”梗、仅挂OKX官方X链接，无官方点名本合约的证据，安全门未过。",
+   "narrative": "X Layer（vect.fun）上的Newmemes（MEMES），2026-12-31 21:30（CST）创建，CrazyDAO的罗松林于21:31发出。名字是通用“新迷因”梗，Ave摘要称源于OKX牛市喊话、社区借MEMES泛梗扩散，但材料仅挂OKX官方X账号链接，未见OKX点名本合约，也无官网/TG/独立社区承接，Ave自己亦称多链同名讨论混杂、难以确认归属。21:40首扫市值约$3,245、TVL约$5.0K、holders约19；较发行价约+70%，盘中高点约$6.4K市值已回落约一半，1h量约$6.2K（买62笔/卖44笔）约为市值近2倍，极薄盘对冲明显。同名MEMES在其他链大量存在，本合约无辨识度。",
+   "expectation": "无预期，纯热度：赌的是OKX/X Layer泛迷因情绪与“Newmemes”通用梗的短时扩散，无明确日期催化剂，也无官方联动证据；按规则无预期只配C档快进快出，而本盘连地板与安全门都未过。",
+   "trigger": "🔴不买。仅当放量站稳$120K地板上方、holders显著增长且出现可核实的官方/社区承接与安全复核通过时才复评；在此之前不参与，跌回发行价下方或量能枯竭直接放弃。",
+   "safety": {
+    "label": "未完全验证=暂不可买：GoPlus显示合约未开源、蜜罐/增发/黑名单等关键项未给出，Ave风险分55、LP锁定0%、主池税约1%/1%，holders仅约19",
+    "status": "warn"
+   },
+   "scores": {
+    "narrative": 2.5,
+    "heat": 5,
+    "timing": 2,
+    "chips": 2.5,
+    "weighted": 3.03
+   },
+   "live_vol_usd": 6237,
+   "live_liq_usd": 5011
+  },
+  {
    "name": "Catoshi Rush",
    "symbol": "CATOSHI",
    "chain": "Solana",
@@ -3008,6 +3044,6 @@
    "resonance": true
   }
  ],
- "updated_at": "2026-12-31 21:32",
+ "updated_at": "2026-12-31 21:42",
  "price_updated_at": "2026-12-31 21:40 CST"
 }
