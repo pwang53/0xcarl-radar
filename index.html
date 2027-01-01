@@ -369,10 +369,10 @@ function render(){
   document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
   const allRows=visible().filter(c=>showDead||!isDead(c)).filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
-      const fresh=Math.max(0,30-ageH*1.2);
+      const fresh=Math.max(0,30-ageH*2);const vol=c.live_vol_usd||liveVol[c.contract]||0;const volScore=vol>=5e5?20:vol>=1e5?15:vol>=3e4?10:vol>=1e4?5:0;const agePen=ageH>48?-25:ageH>24?-12:0;
       const mcap=c.first_mcap_usd||0;
       const tier=mcap>=5e5&&mcap<=5e6?18:mcap>=1.2e5?14:mcap>=5e4?7:0;
-      return fresh+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
+      return fresh+volScore+agePen+c.stars*7+(c.verdict==='green'?30:c.verdict==='yellow'?18:0)+tier+(c.resonance?15:0);};
     const rows=[...allRows].sort((a,b)=>rankScore(b)-rankScore(a)).slice(0,17);
   document.getElementById('scancount').textContent=`捕获 ${coins.length} · 雷达显示 ${rows.length}/${allRows.length}（按新鲜度+星级+市值档+共振综合排）`;
   if(!coins.find(c=>c.contract===sel))sel=rows[0]?.contract;
