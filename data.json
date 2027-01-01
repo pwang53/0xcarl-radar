@@ -1,6 +1,142 @@
 {
  "coins": [
   {
+   "name": "Opiumbird",
+   "symbol": "Opium",
+   "chain": "Solana",
+   "contract": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+   "posted_at": "2027-01-01 11:14",
+   "sender": "爱幻想的梭哈弟",
+   "sources": [
+    "💬CrazyDAO"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "https://www.iconaves.com/ipfs/solana/AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump_888.webp",
+   "mcap_label": "$274,820",
+   "first_mcap_usd": 274820,
+   "live_mcap_usd": 274820,
+   "tier": "早期（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "观察回踩$150K–$180K企稳，或放量站稳$400K上方再复评；1h垂直拉升段不追。",
+   "expectation": "赌2027年兑现「2027才懂Opium Bird」的老梗锚点、动物梗传播扩散；但本盘是新发借势盘，原盘同在交易，资金可能回流原盘。",
+   "trigger": "观察回踩$150K–$180K企稳，或放量站稳$400K上方再复评；1h垂直拉升段不追。",
+   "safety": "GoPlus：mint/freeze权限无、metadata不可改、无转账费（2027-01-01查）；Ave风险分55，流动性约$39K–$72K口径不一。",
+   "scores": {
+    "narrative": 5,
+    "heat": 9,
+    "chips": 5,
+    "weighted": 5.8
+   },
+   "live_vol_usd": 2531475,
+   "live_liq_usd": 71795,
+   "live_chg24": 1009.92,
+   "narrative": "📖 什么叙事\nSolana pump.fun新发动物梗盘，借2023年Opium Bird（长毛大衣鸟、「calm luh fit」）病毒梗，梗的原始说法是「2027年你才会懂这个梗」。注意本合约是2027-01-01新发的借势盘，2024年5月原盘（HmCx…hMGR）同名同梗仍在交易且市值约$434K–$512K，两盘在抢同一叙事资金。\n\n📰 具体来源\n梗源为2023年TikTok AI伪纪录片鸟类视频走红；原盘官网opiumbirdsol.com自述2024-05-06 pump.fun发射。本盘元数据挂X帖@pronouncenectar与YouTube链接，未查到原梗创作者或原盘官方认领本合约。\n\n🔥 热度\n首扫市值约$275K（Ave，2027-01-01 11:30 CST），24h约+1010%、1h约+110%垂直拉升；24h量约$2.53M、1h量约$461K，持币约2,147，1h卖出笔数多于买入（约8,086 vs 6,292），高位换手剧烈。\n\n🔮 预期\n赌2027年兑现「2027才懂」的日期锚点带来二次传播；无官方活动/日期催化剂，且原盘分流是明确证伪风险。\n\n🐦 推特挖掘证据\n搜过币名/合约：未查到大V点名本合约；同名原盘有官网与社区传播，本盘主要靠pump.fun内盘热度与微信群喊单。\n\n🧩 筹码分析\nGoPlus mint/freeze无权限、metadata不可改；持币约2,147较分散，流动性约$39K–$72K（GMGN/Ave口径不一），1h卖压大于买压，追高滑点与砸盘风险高。"
+  },
+  {
+   "name": "The Thunder Dragon",
+   "symbol": "Druk",
+   "chain": "BSC",
+   "contract": "0xca520000000000000000005d9f4c8f525aaa7777",
+   "posted_at": "2026-12-31 19:50",
+   "sender": "W.",
+   "sources": [
+    "💬CrazyDAO"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiblngbfplibkcztcxtj7paa4xeua3c32bvjqxbr4dmdj5ixhhczai",
+   "mcap_label": "$34,000",
+   "first_mcap_usd": 34000,
+   "live_mcap_usd": 147170,
+   "tier": "早期（$120K–$500K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "观察回踩$80K–$100K企稳并完成安全复核；同名仿盘/蜜罐众多，认准合约。",
+   "expectation": "无预期，纯热度；赌雷龙动物梗在BSC的短线传播，无官方承接与日期催化剂。",
+   "trigger": "观察回踩$80K–$100K企稳并完成安全复核；同名仿盘/蜜罐众多，认准合约。",
+   "safety": "未完全验证：GoPlus本轮无返回；Ave风险分55、税0、LP锁定0%。同名Druk仿盘多个被报蜜罐，本合约未见蜜罐实锤但不可放松。",
+   "scores": {
+    "narrative": 3.5,
+    "heat": 6,
+    "chips": 3,
+    "weighted": 3.95
+   },
+   "live_vol_usd": 698215,
+   "live_liq_usd": 39045,
+   "live_chg24": 106.13,
+   "narrative": "📖 什么叙事\nBSC flap.sh发射的雷龙（Druk，不丹国家象征动物）动物梗币。中文/动物梗在BSC合规，但未查到任何官方、名人或不丹相关机构承接，属于纯梗盘；同名Druk仿盘在BSC大量出现，其中多个被安全站点报为蜜罐。\n\n📰 具体来源\n元数据挂一条X帖链接（x.com/i/status/2138640060853498137），未查到源头账号认领或官方背书；2026-12-31 19:50由CrazyDAO的W.发出，异动监测显示市值由约$34K升至站上$120K地板。\n\n🔥 热度\n首扫约$34K，现约$147K（Ave，2027-01-01 11:30 CST；DexScreener flap池口径约$155K–$241K，价格源分歧⚠️）；24h约+106%、1h约+11%，24h量约$698K约为市值4.7倍，对冲/刷量嫌疑，持币约857。\n\n🔮 预期\n无预期，纯热度；无日期催化剂，靠动物梗短线轮动。\n\n🐦 推特挖掘证据\n搜过币名/合约：X上未查到大V点名本合约，搜索结果多为同名仿盘的蜜罐警告，传播证据弱且混杂。\n\n🧩 筹码分析\nAve风险分55、买卖税0、LP锁定0%；GoPlus本轮无返回未完全验证。24h量/市值比过高，筹码与真实买盘质量存疑。"
+  },
+  {
+   "name": "X0100",
+   "symbol": "X0100",
+   "chain": "X Layer",
+   "contract": "0x1540fda908099716b6225ebe977c74d93fc40100",
+   "posted_at": "2027-01-01 06:26",
+   "sender": "ฅ畅畅ฅ",
+   "sources": [
+    "💬钻在OK"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "",
+   "mcap_label": "$13,054",
+   "first_mcap_usd": 13054,
+   "live_mcap_usd": 13054,
+   "tier": "地板下（<$120K）",
+   "stars": 2,
+   "verdict": "red",
+   "verdict_text": "观察能否站上$120K地板并有真实买盘；地板下不追。",
+   "expectation": "无预期，纯热度；赌X Layer生态轮动，无官方承接证据。",
+   "trigger": "观察能否站上$120K地板并有真实买盘；地板下不追。",
+   "safety": "未完全验证：GoPlus未开源、税率空白；Ave风险分80、LP锁定0%。",
+   "scores": {
+    "narrative": 3,
+    "heat": 5,
+    "chips": 2.5,
+    "weighted": 3.35
+   },
+   "live_vol_usd": 84541,
+   "live_liq_usd": 7359,
+   "live_chg24": 720.72,
+   "narrative": "📖 什么叙事\nX Layer新盘，Ave简介称主打自动销毁与持币奖励机制，名字X0100疑似蹭X Layer/OKX数字梗。未查到官网、官方账号或OKX任何承接，机制叙事无外部验证。\n\n📰 具体来源\n2027-01-01 06:26由钻在OK的ฅ畅畅ฅ发出；搜过币名与合约，未查到新闻、官方帖或项目方出处。\n\n🔥 热度\n首扫市值约$13K（Ave，2027-01-01 11:30 CST），远低于$120K地板；24h约+721%但1h约-9.5%，24h量约$84.5K为市值约6.5倍，持币约126，内盘对冲特征明显。\n\n🔮 预期\n无预期，纯热度；无日期催化剂。\n\n🐦 推特挖掘证据\n搜过X/网页：未查到任何账号提及本合约。\n\n🧩 筹码分析\nGoPlus未开源、税率空白，Ave风险分80、LP锁定0%、流动性约$7.4K极薄，未完全验证。"
+  },
+  {
+   "name": "Uplo Launchpad",
+   "symbol": "Uplo",
+   "chain": "X Layer",
+   "contract": "0xa932938efa741bee6c0910d0fa1ef23b51771010",
+   "posted_at": "2027-01-01 06:40",
+   "sender": "Ah_o",
+   "sources": [
+    "💬CrazyDAO"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "",
+   "mcap_label": "$2,477",
+   "first_mcap_usd": 2477,
+   "live_mcap_usd": 2477,
+   "tier": "地板下（<$120K）",
+   "stars": 1,
+   "verdict": "red",
+   "verdict_text": "死盘观察：持币个位数、流动性近零，不参与。",
+   "expectation": "无预期，纯热度；发射台叙事无产品与官方证据。",
+   "trigger": "死盘观察：持币个位数、流动性近零，不参与。",
+   "safety": "未完全验证：GoPlus未开源、税率空白；Ave风险分80、LP锁定0%。",
+   "scores": {
+    "narrative": 2,
+    "heat": 3,
+    "chips": 2,
+    "weighted": 2.2
+   },
+   "live_vol_usd": 31721,
+   "live_liq_usd": 72,
+   "live_chg24": 3.38,
+   "narrative": "📖 什么叙事\nX Layer上名为Uplo Launchpad的新盘，疑似蹭发射台概念。Ave明确标注公开资料不足、无明确梗源；未查到产品、官网或官方账号，叙事不成立。\n\n📰 具体来源\n2027-01-01 06:40由CrazyDAO的Ah_o发出；搜过币名与合约，未查到任何出处。\n\n🔥 热度\n首扫市值约$2.5K（Ave，2027-01-01 11:30 CST），持币仅8、流动性约$72，1h量约$38，基本死盘；24h量约$31.7K与现市值严重不匹配，为早期对冲残量。\n\n🔮 预期\n无预期，纯热度。\n\n🐦 推特挖掘证据\n搜过X/网页：未查到任何提及。\n\n🧩 筹码分析\nGoPlus未开源、税率空白，Ave风险分80、LP锁定0%，流动性近零无法正常退出。"
+  },
+  {
    "name": "SHARP",
    "symbol": "SHARP",
    "chain": "Solana",
@@ -3707,6 +3843,6 @@
    "live_chg24": -8.67
   }
  ],
- "updated_at": "2027-01-01 07:48 CST",
+ "updated_at": "2027-01-01 11:30 CST",
  "price_updated_at": "2027-01-01 11:24 CST"
 }
