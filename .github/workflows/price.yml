@@ -32,7 +32,7 @@ jobs:
                           a = t['attributes']; fdv = float(a.get('fdv_usd') or a.get('market_cap_usd') or 0)
                           for c in chunk:
                               if c['contract'].lower() == (a.get('address') or '').lower() and fdv > 0:
-                                  c['live_mcap_usd'] = round(fdv); c['live_vol_usd'] = round(float((a.get('volume_usd') or {}).get('h24') or 0)); c['live_liq_usd'] = round(float(a.get('total_reserve_in_usd') or 0))
+                                  c['live_mcap_usd'] = round(fdv); c['live_vol_usd'] = round(float((a.get('volume_usd') or {}).get('h24') or 0)); c['live_liq_usd'] = round(float(a.get('total_reserve_in_usd') or 0)); c['live_chg24'] = round(float(((a.get('price_change_percentage') or {}).get('h24')) or 0),2)
                   except Exception as e:
                       print(n, e)
                   time.sleep(1)
@@ -50,6 +50,7 @@ jobs:
                       c['live_mcap_usd']=round(p.get('marketCap') or p.get('fdv'))
                       c['live_vol_usd']=round((p.get('volume') or {}).get('h24') or 0)
                       c['live_liq_usd']=round((p.get('liquidity') or {}).get('usd') or 0)
+                      c['live_chg24']=round((p.get('priceChange') or {}).get('h24') or 0,2)
               except Exception as e:
                   print('dex',c['symbol'],e)
               time.sleep(0.3)
