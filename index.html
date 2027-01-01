@@ -363,7 +363,7 @@ function recentOnly(list){const cut=Date.now()-3*864e5;return (list||[]).filter(
 function visible(){return coins.filter(c=>(chain==='all'||(chain==='Base/ETH'?['Base','Ethereum'].includes(c.chain):c.chain===chain))&&(!query||(c.name+c.symbol+c.contract).toLowerCase().includes(query)))}
 function render(){
   const top=[...coins].filter(c=>c.live_chg24!==undefined&&c.live_chg24!==null&&!isDead(c)).sort((a,b)=>b.live_chg24-a.live_chg24).slice(0,10);
-  const tickHtml=top.map((c,i)=>`<span onclick="pickCoin('${esc(c.contract)}')">${i+1}. $${esc(c.symbol)} <b style="color:${c.live_chg24>=0?'var(--mint)':'#ff8a80'}">${c.live_chg24>=0?'+':''}${Math.round(c.live_chg24)}%</b></span>`).join('');
+  const tickHtml=top.map((c,i)=>`<span class="tk" onclick="pickCoin('${esc(c.contract)}')"><span class="rk">${i+1}</span>${c.image?`<img src="${esc(c.image)}" onerror="this.remove()">`:''}$${esc(c.symbol)} <b style="color:${c.live_chg24>=0?'var(--mint)':'#ff8a80'}">${c.live_chg24>=0?'+':''}${Math.round(c.live_chg24)}%</b></span>`).join('');
   document.getElementById('ticker').innerHTML=top.length?`<div class="ticker-in">${tickHtml}${tickHtml}</div>`:'';
   const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
   document.getElementById('tierline').textContent='';
