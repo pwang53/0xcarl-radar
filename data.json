@@ -1,6 +1,40 @@
 {
  "coins": [
   {
+   "name": "Large Meme",
+   "symbol": "LM",
+   "chain": "Solana",
+   "contract": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "posted_at": "2027-01-01 12:30",
+   "sender": "_",
+   "sources": [
+    "💬CrazyDAO"
+   ],
+   "resonance": false,
+   "signal": "💬 微信群",
+   "image": "https://www.iconaves.com/ipfs/thumbs/H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump_8aa10b69f00b4188b1849a76c3f97d12_w144-fwebp-q78-a0.webp",
+   "mcap_label": "$289,513",
+   "first_mcap_usd": 289513,
+   "live_mcap_usd": 289513,
+   "tier": "早期（$120K–$500K）",
+   "stars": 3,
+   "verdict": "yellow",
+   "verdict_text": "观察回踩$130K–$160K企稳且量能不崩，或放量站稳$450K（破前高约$427K）再复评；1h垂直拉升段不追，跌破$100K放量放弃。",
+   "expectation": "无明确日期催化剂；赌SIR自复制/感染扩散meta继续发酵、表情在钱包间传播带来二次买盘，属纯机制+热度预期，未见官方活动锚点。",
+   "trigger": "观察回踩$130K–$160K企稳且量能不崩，或放量站稳$450K（破前高约$427K）再复评；1h垂直拉升段不追，跌破$100K放量放弃。",
+   "safety": "GoPlus安全检查通过（2027-01-01查）；Ave风险分55、无mint/黑名单方法、买卖税0，Ave LP锁定显示0%需留意。",
+   "scores": {
+    "narrative": 4.8,
+    "heat": 9,
+    "chips": 4,
+    "weighted": 5.6
+   },
+   "live_vol_usd": 1281401,
+   "live_liq_usd": 91262,
+   "live_chg24": 1127.78,
+   "narrative": "📖 什么叙事\nSolana pump.fun新发机制梗盘（2027-01-01 11:48 CST发射，经uxento快速发射工具，简介仅写“Launched on discord.gg/uxento”）。名字Large Meme借大型模型（LLM）概念，Ave摘要称其故事是让一个表情借SIR自复制技术在Solana钱包间不断扩散、越传播越大，与今日SIR/SAM同属“感染/自复制”机制meta；但官方如何运行该技术未见公开说明，叙事真实性未验证。\n\n📰 具体来源\n代币元数据挂X帖@TheBlueprint99（status 2139056024250188076），未查到该账号或SIR官方认领本合约的公开声明，也未查到新闻/官方活动出处；同名仿盘已出现（另一“LM/Large Meme”合约市值约$1.7K），认准本合约。\n\n🔥 热度\n首扫市值约$290K（Ave，2027-01-01 12:41 CST），发射后1h约+1128%、24h量约$1.28M（约为市值4.4倍），GMGN 1h量约$1.54M；Ave持币约74,846、1h交易地址约8,223，但1h卖出笔数多于买入（约32,171 vs 28,636），且现价已较盘中高点（市值约$427K）回落约三成，高位换手与对冲/感染刷量嫌疑并存。\n\n🔮 预期\n无预期日期锚点，纯机制+热度：赌SIR自复制meta继续扩散、感染钱包转化为真实买盘；若只是微额空投刷持币数，热度证伪很快。时机上1h垂直拉升后不追。\n\n🐦 推特挖掘证据\n搜过币名/ticker/合约与@TheBlueprint99：未查到大V点名本合约的帖子，传播主要靠pump.fun内盘、扫描器/喊单账号与微信群；元数据所挂X帖是目前唯一源头线索，互动与账号影响力未验证。\n\n🧩 筹码分析\nGoPlus安全检查通过，Ave风险分55、无mint/黑名单方法、税0，LP锁定Ave显示0%。Top10持仓含主池约22.2%、剔除主池后约14.9%（Ave，2027-01-01查），表面分散；但74,846持币在发射1h内出现明显异常，疑为感染微额空投/机器人地址膨胀，不能按真实社区人数计。流动性Ave TVL约$91K、DexScreener主池约$37K，滑点与砸盘风险高。"
+  },
+  {
    "name": "Opiumbird",
    "symbol": "Opium",
    "chain": "Solana",
@@ -3843,6 +3877,6 @@
    "live_chg24": -8.67
   }
  ],
- "updated_at": "2027-01-01 11:30 CST",
+ "updated_at": "2027-01-01 12:41 CST",
  "price_updated_at": "2027-01-01 12:34 CST"
 }
