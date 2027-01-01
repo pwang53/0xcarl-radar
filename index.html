@@ -294,9 +294,7 @@
   <section class="panel radarpanel">
     <h2>选标雷达</h2>
     <div class="sub" id="tierline">加载中…</div>
-    <div class="tabs" id="chaintabs"></div>
-    <div class="tabs" id="radar-filters" style="margin-top:8px"></div>
-    <div class="tabs" id="source-filters" style="margin-top:8px"></div>
+    <div id="chaintabs" style="overflow-x:auto;white-space:nowrap;padding-bottom:4px"></div>
     <div class="radar-wrap">
       <div class="radar" id="radar">
         <div class="rings"></div>
@@ -362,17 +360,12 @@ function render(){
   const g=coins.filter(c=>c.verdict==='green').length,y=coins.filter(c=>c.verdict==='yellow').length,r=coins.filter(c=>c.verdict==='red').length;
   document.getElementById('tierline').textContent=`精选 ${g} · 跟踪 ${y} · 降温 ${r}`;
   const chains=['all',...new Set(coins.map(c=>c.chain))];
-  document.getElementById('chaintabs').innerHTML=chains.map(ch=>{
-    const n=ch==='all'?coins.length:coins.filter(c=>c.chain===ch).length;
-    const dot=ch==='Solana'?'🟣':ch==='BSC'?'🟡':ch==='all'?'':'🔵';
-    return `<button data-ch="${esc(ch)}" class="${chain===ch?'active':''}">${dot} ${ch==='all'?'全部':esc(ch)} ${n}</button>`;
-  }).join('');
-  document.querySelectorAll('#chaintabs button').forEach(b=>b.onclick=()=>{chain=b.dataset.ch;render()});
-  const rf=[['all','全部'],['res','🔥 共振'],['fresh','🕐 1小时内']];
-  document.getElementById('radar-filters').innerHTML=rf.map(([k,t])=>`<button class="${radarFilter===k?'active':''}" onclick="radarFilter='${k}';render()">${t}</button>`).join('');
   const srcCat=c=>{const ss=c.sources||[];return {wechat:ss.some(x=>/CrazyDAO|选53|钻在OK/.test(x)),x:ss.some(x=>x.startsWith('X·')),tg:ss.some(x=>x.startsWith('TG·'))}};
-  const sf=[['all','全部来源'],['wechat','💬 微信群'],['x','🐦 X喊单'],['tg','✈️ TG喊单']];
-  document.getElementById('source-filters').innerHTML=sf.map(([k,t])=>{const n=k==='all'?coins.length:coins.filter(c=>srcCat(c)[k]).length;return `<button class="${sourceFilter===k?'active':''}" onclick="sourceFilter='${k}';render()">${t} ${n}</button>`}).join('');
+  document.getElementById('chaintabs').innerHTML=
+    chains.map(ch=>`<span class="pill ${chain===ch?'on':''}" onclick="chain='${esc(ch)}';render()">${ch==='all'?'全部':esc(ch)}</span>`).join('')
+    +`<span class="pill ${radarFilter==='res'?'on':''}" onclick="radarFilter=radarFilter==='res'?'all':'res';render()">🔥 共振</span>`
+    +`<span class="pill ${radarFilter==='fresh'?'on':''}" onclick="radarFilter=radarFilter==='fresh'?'all':'fresh';render()">🕐 1小时内</span>`
+    +[['wechat','💬 微信'],['x','🐦 X'],['tg','✈️ TG']].map(([k,t])=>`<span class="pill ${sourceFilter===k?'on':''}" onclick="sourceFilter=sourceFilter==='${k}'?'all':'${k}';render()">${t}</span>`).join('');
   const allRows=visible().filter(c=>sourceFilter==='all'||srcCat(c)[sourceFilter]).filter(c=>showDead||!isDead(c)).filter(c=>radarFilter==='all'?true:radarFilter==='action'?c.verdict!=='red':radarFilter==='res'?c.resonance:(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T'))<36e5));
   const rankScore=c=>{const t=Date.parse(String(c.posted_at||'').replace(' ','T'));const ageH=isNaN(t)?24:Math.max(0,(Date.now()-t)/36e5);
       const fresh=Math.max(0,30-ageH*2);const vol=c.live_vol_usd||liveVol[c.contract]||0;const volScore=vol>=5e5?20:vol>=1e5?15:vol>=3e4?10:vol>=1e4?5:0;const agePen=ageH>48?-25:ageH>24?-12:0;
@@ -406,7 +399,7 @@ function render(){
     d.style.animationDelay=(i*0.09)+'s';
     const pc=(listMode==='board'&&board24)?(c.live_chg24??null):pct(c);
     d.innerHTML=`<div class="ava-wrap" style="animation-delay:${(hash(c.contract)%40)/10}s"><span class="pulse"></span><div class="ava">${(c.image||liveImg[c.contract])?`<img src="${esc(c.image||liveImg[c.contract])}" alt="" loading="lazy" onerror="this.remove()">`:esc((c.symbol||c.name).slice(0,2))}</div></div>
-      <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''}${pc!==null?' <span class="'+(pc>=0?'up':'down')+'">'+(pc>=0?'+':'')+pc.toFixed(0)+'%</span>':''}</span>`;
+      <span class="lab">${esc(c.symbol||c.name)}${c.resonance?' 🔥':''}</span>`;
     d.dataset.contract=c.contract;
     d.onclick=()=>pickCoin(c.contract);
     radar.appendChild(d);
