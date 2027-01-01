@@ -35,3 +35,5 @@
 热度按原方式：Ave 脚本量能（1h/24h量、量/市值比、持币）+ FOMO 净买入/观点 + 喊单密度综合判断，🔥热度段写可核实数字并注明来源。GMGN 正式 key 需充值，Peiqi 2026-12-31 决定稍后再弄；gmgn_fetch.py 脚本已备好（官方测试key），深挖重要币时可零token补 GMGN 数字。
 - 抓取方式（2026-12-31 实测）：官方 gmgn-cli 脚本零token拉，`python3 ~/workspace/goals/daily-crypto-heat-briefing/hidden_files/gmgn_fetch.py <sol|bsc|base|eth> <合约>`，输出市值/流动性/持币/1h+24h量/买卖笔数。当前用 GMGN 官方公开测试 key，正式 key 待 Peiqi 在 gmgn.ai/ai 创建后换上（环境变量 GMGN_API_KEY）。脚本失败才用 Ave 兜底并标注。
 - 叙事评分五项（2026-12-31）：故事真不真（可核实事实/官方承接）、传播性、预期锚点、天花板、证伪风险。分档：8-10真产品+官方承接+催化剂；6-7真故事承接弱/强传播无官方；5-6故事成立但传播窄或部分证伪；3-4纯梗纯机制跟风；<3编故事仿盘叙事已死。部分真实要给分：如 Max 不是教皇私人宠物但确实住教皇官邸由身边人养、梵蒂冈发官方照片，proximity 真实适当加分（5.5→6），不许一刀切按假叙事打。
+- 分工（Peiqi 2027-01-01）：电脑安装只做网页功能（index.html），炒币系统只做数据。chain 字段只许标准枚举 BSC/Solana/X Layer/Base/Ethereum，备注写叙事段绝不塞 chain。数据质量归炒币系统：六段叙事、权重70/20/10、first_mcap_usd与mcap_label一致、sender/sources/resonance真实。不改 index.html，渲染问题通知电脑安装。
+- 核实门（Peiqi 2027-01-01）：评级前先核实是真代币合约（Ave/DexScreener/GoPlus 能查到代币信息/市场数据），核实不了的不写 data.json、不上网页（可能只是钱包地址），只在炒币系统内部说明跳过。脏数据不行。
