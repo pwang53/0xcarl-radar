@@ -54,6 +54,18 @@ jobs:
               except Exception as e:
                   print('dex',c['symbol'],e)
               time.sleep(0.3)
+          # 24h涨幅:用24小时前快照市值算,不依赖外部字段
+          import os
+          hist=json.load(open('price_history.json')) if os.path.exists('price_history.json') else {}
+          now_ts=int(time.time())
+          for c in d['coins']:
+              if not c.get('live_mcap_usd'): continue
+              h=hist.setdefault(c['contract'],[])
+              h.append([now_ts,c['live_mcap_usd']])
+              h[:]=[x for x in h if x[0]>now_ts-90000]
+              old=[x for x in h if x[0]<=now_ts-82800]
+              if old: c['live_chg24']=round((c['live_mcap_usd']/old[-1][1]-1)*100,2)
+          json.dump(hist,open('price_history.json','w'))
           d['price_updated_at']=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-6))).strftime('%Y-%m-%d %H:%M CST')
           json.dump(d, open('data.json','w'), ensure_ascii=False, indent=1)
           PY
@@ -61,6 +73,6 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json
+          git add data.json price_history.json
           git diff --cached --quiet || git commit -m "Price snapshot"
           git push
