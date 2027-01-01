@@ -473,7 +473,7 @@ function render(){
     <a class="go" style="background:#3b2d5c!important;border-color:#6d5bd0!important" href="https://fomo.family/coin?address=${encodeURIComponent(c.contract)}&chainId=${({'Solana':'1399811149','BSC':'56','Base':'8453','Ethereum':'1'}[c.chain]||'56')}" target="_blank" rel="noopener" title="FOMO"><img src="icons/fomo.ico" alt="FOMO" style="width:20px;height:20px;border-radius:5px"></a>`:'';
   document.getElementById('tab-recent').className=listMode==='recent'?'active':'';
   document.getElementById('tab-board').className=listMode==='board'?'active':'';
-  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最近3天新币 · 最新在前 · 点选看叙事':(board24?'过去24小时涨幅榜 · 看现在谁在动':'首扫至今涨幅榜 · 验证捕获眼光')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>')+' · <a href="#" onclick="document.getElementById(\'about\').style.display=\'block\';return false" style="color:var(--muted)">使用说明</a> <a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最近3天新币 · 最新在前 · 点选看叙事':(board24?'过去24小时涨幅榜 · 看现在谁在动':'首扫至今涨幅榜 · 验证捕获眼光')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>';
+  document.getElementById('list-sub').innerHTML=(listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'过去24小时涨幅':'首扫至今涨幅')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>')+' '<a href="#" onclick="showDead=!showDead;render();return false" style="color:var(--teal)">'+(showDead?'隐藏死币':'显示死币 💀')+'</a>';document.getElementById('list-sub').dataset.x=listMode==='recent'?'最新捕获在前 · 点选查看详情':(board24?'过去24小时涨幅':'首扫至今涨幅')+' · <a href="#" onclick="board24=!board24;render();return false" style="color:var(--lime)">'+(board24?'切首扫榜':'切24h榜')+'</a>';
   
   const searched=coins.filter(c=>showDead||!isDead(c)).filter(c=>!query||(c.name+c.symbol+c.contract+(c.sender||'')).toLowerCase().includes(query));
   const boardKey=c=>{const ageH=(Date.now()-Date.parse(String(c.posted_at||'').replace(' ','T')))/36e5;const vol=c.live_vol_usd||liveVol[c.contract]||0;const stale=((ageH>12&&vol<30000)||(ageH>24&&vol<500000))?1e9:0;return ((board24?(c.live_chg24??null):pct(c))??-1e9)-stale-((liveLiq[c.contract]!==undefined&&liveLiq[c.contract]<3000)?1e12:0);};
@@ -519,15 +519,5 @@ fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{
   render();flapPools().then(()=>loadLive().then(render));setInterval(()=>{loadLive().then(render)},20000);setInterval(async()=>{try{const d=await(await fetch('data.json?t='+Date.now())).json();const fresh=recentOnly(d.coins);const oldSet=new Set(coins.map(c=>c.contract));const added=fresh.filter(c=>!oldSet.has(c.contract));if(JSON.stringify(fresh)!==JSON.stringify(coins)){coins=fresh;coins.forEach(c=>{if(c.live_mcap_usd)live[c.contract]=c.live_mcap_usd});document.getElementById('updated').textContent='上次新币评级 '+d.updated_at;if(added.length){sel=added[0].contract;toast('🛰️ 新币捕获：'+(added[0].symbol||added[0].name)+' ⭐'.repeat(added[0].stars));document.title='🛰️ 新币 '+(added[0].symbol||'')+' · 0xCARL 雷达';}render();loadLive();}}catch(e){}},30000);
 }).catch(()=>{document.getElementById('tierline').textContent='数据加载失败，请刷新';});
 </script>
-<div id="about" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:99" onclick="this.style.display='none'"><div style="max-width:520px;margin:8vh auto;background:#111212;border:1px solid #262727;border-radius:12px;padding:20px;color:#e8e8e8;font-size:14px;line-height:1.7" onclick="event.stopPropagation()">
-<h3 style="margin:0 0 10px;color:#bcfa34">0xCARL 雷达捕获器 · 使用说明</h3>
-<p>这是<b>新币发现窗口</b>，不是持仓追踪。只显示最近 <b>3 天</b>捕获的币，过期自动归档。</p>
-<p>🛰️ <b>雷达</b>：综合排名前 12（新鲜度+星级+交易量+共振），越靠中心越值得先看。</p>
-<p>🚀 <b>涨幅榜</b>：默认过去 24 小时涨幅，看现在谁在动；可切首扫榜，验证捕获时的眼光。老币低量自动沉底。</p>
-<p>⭐ <b>星级</b>：叙事 70% + 热度 20% + 筹码 10%。点币看六段叙事：什么叙事/来源/热度/预期/推特证据/筹码。</p>
-<p>💀 死币默认隐藏。价格每 10 分钟快照更新。点图标可跳 X / GMGN / FOMO / DexScreener 深挖。</p>
-<p style="color:#999">仅供信息参考，不构成投资建议。</p>
-<button onclick="document.getElementById('about').style.display='none'" style="background:#bcfa34;border:0;border-radius:8px;padding:8px 18px;font-weight:700">知道了</button>
-</div></div>
 </body>
 </html>
