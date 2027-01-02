@@ -15,7 +15,7 @@
    "image": "https://www.iconaves.com/ipfs/solana/4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump_888.webp",
    "mcap_label": "$204,572",
    "first_mcap_usd": 204572,
-   "live_mcap_usd": 440787,
+   "live_mcap_usd": 412673,
    "tier": "早期（$120K–$500K）",
    "stars": 2,
    "verdict": "red",
@@ -29,9 +29,9 @@
     "chips": 4,
     "weighted": 4.9
    },
-   "live_vol_usd": 2124714,
-   "live_liq_usd": 47108,
-   "live_chg24": 1626,
+   "live_vol_usd": 2146850,
+   "live_liq_usd": 45564,
+   "live_chg24": 1516,
    "narrative": "📖 什么叙事\nLiveWar是Solana pump.fun新发的战争/地缘政治梗币（已毕业上PumpSwap），元数据描述为空、无官网无产品，未查到任何官方账号或新闻机构认领本合约。它是2027-01-01同日晚间第二只战争梗盘——同日16:51发的Warcoin（$WAR）已在20:18复评时跌破$120K转红、晚间进一步跌至约$8K，本币属同题材跟风分流盘，认合约不认名字。21:00异动复评：市值自脚本基线约$164K翻倍至约$330K触发，但只是价格/热度异动，叙事本体没有新证据升级。\n\n📰 具体来源\n合约2027-01-01 20:47 CST由CrazyDAO群成员爱幻想的梭哈弟发出。背景是当天伊朗威胁报复、特朗普被曝考虑对伊新打击的地缘新闻升温，战争梗有真实新闻土壤，但与本币无官方关系，未见任何官方背书。\n\n🔥 热度\n首扫市值约$205K（2027-01-01 20:51 CST），21:01复评现约$301K（GMGN）/$316K（DexScreener主池），较首扫约+47%~+54%，仍属早期档（$120K–$500K）。1h涨幅约+963%（DexScreener）至+993%（GMGN），GMGN 1h量约$636K、约为市值的2.1倍，24h量约$799K；持币由约890升至1,554，分布在扩散。但1h卖出笔数11,509仍多于买入10,232（GMGN），买卖金额近乎对冲（买约$325K/卖约$311K），机器人/churn与高位换手嫌疑明显，热度分维持8.5不因翻倍上调。\n\n🔮 预期\n赌美伊局势继续升级的头条（新打击、官方强硬表态）把战争梗推成当日主线；但同题材Warcoin同日已冲高后跌至约$8K，证明该梗当天承接极弱、轮动极快。无日期催化剂、无官方锚点，纯头条热度，降温即证伪。时机上1h垂直拉升段不追，等回踩企稳再看。\n\n🐦 推特挖掘证据\n2027-01-01 21:01复评再次轻量搜索币名/合约，未搜到官方账号、创始人认领或大KOL背书帖，结果主要是同名战争梗盘与老$WAR，传播尚未形成可核实的X主线；元数据无社媒链接。\n\n🧩 筹码分析\n安全门通过：GoPlus显示mint/freeze无权限、metadata不可改、无transfer fee/hook（2027-01-01查）；但GMGN locked_ratio 0%、流动性约$36K（DexScreener主池约$37K），相对1h量很薄，滑点与瞬时砸穿风险高。持币升至约1,554（数据2027-01-01 21:01 CST），早期盈利钱包砸盘空间仍在。"
   },
   {
@@ -49,7 +49,7 @@
    "image": "https://www.iconaves.com/ipfs/solana/Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump_888.webp",
    "mcap_label": "$303,849",
    "first_mcap_usd": 303849,
-   "live_mcap_usd": 35810,
+   "live_mcap_usd": 36973,
    "tier": "早期（$120K–$500K）",
    "stars": 3,
    "verdict": "red",
@@ -63,9 +63,9 @@
     "chips": 5,
     "weighted": 5.45
    },
-   "live_vol_usd": 1923948,
-   "live_liq_usd": 13148,
-   "live_chg24": 51.02,
+   "live_vol_usd": 1924824,
+   "live_liq_usd": 13386,
+   "live_chg24": 55.92,
    "narrative": "📖 什么叙事\nWarcoin（$WAR）是2027-01-01 16:51 CST在Solana pump.fun新发的战争/地缘政治梗币，元数据只写“Deployed using j7tracker.io”并挂一条@Soltoshii的X帖子链接，没有官网、产品或官方承接。Ave摘要称其包装借用了“美国战争部实体币+伊朗核打击”话题，但这只是Ave对社区说法的归纳，未查到美国战争部或任何官方账号认领本合约。Solana上另有老$WAR（C9dJ…pump，社区接管盘，市值约$347K、持币约1.8万）同名同ticker，本币是新发分流盘，认合约不认ticker。\n\n📰 具体来源\n合约2027-01-01 16:51 CST创建、已毕业上PumpSwap；18:16由CrazyDAO群成员爱幻想的梭哈弟发出。背景是2027-01-01当天伊朗威胁“痛苦”报复、特朗普被曝考虑对伊新打击的地缘新闻升温，战争梗有真实新闻土壤，但与本币无官方关系。Ave摘要还提到多个自称$WAR社群账号、多个合约与迁移喊单，归属混乱，按未背书处理。\n\n🔥 热度\n首扫市值约$304K（2027-01-01 18:08系统记录），18:40评级时约$271K（Ave）/$278K（GMGN），早期档（$120K–$500K）。1h涨幅约+95%（Ave，GMGN口径+139%），1h量约$1.19M、约为市值的4.4倍，24h量约$2.25M；1h交易约46,859笔、参与地址约6,333，但持币仅约3,522，卖出笔数25,285多于买入21,574，买卖金额近乎对冲，机器人/对倒 churn 嫌疑明显。盘中高点市值约$450K，现价距高点约-39%，垂直拉升后高位换手。\n\n🔮 预期\n赌美伊局势继续升级的头条（新打击、官方强硬表态）把战争梗推成当日主线，老$WAR曾在地缘叙事下跑到千万级证明品类有天花板；但无日期催化剂、无官方锚点，属纯头条热度，局势降温或无新消息即证伪。时机上已垂直拉升并自高点回落约39%，不追，等回踩企稳或突破前高站稳。\n\n🐦 推特挖掘证据\n元数据挂@Soltoshii一条X帖子（status/2139152278221406346）为唯一社媒链接；本轮轻量搜索币名/ticker/合约，未搜到官方账号、创始人认领或大KOL背书帖，搜索结果主要是老$WAR（C9dJ…pump）与同名盘，说明传播尚未形成可核实的X主线。Ave摘要所述多账号喊单/迁移说法未独立核实，不作背书计。\n\n🧩 筹码分析\n安全门通过：GoPlus/安全脚本✅无红旗，Ave风险分55、无mint/黑名单方法、买卖税0%、mint/freeze无权限；但LP锁定0%、Ave rug风险率30%，留尾巴。Top10约21.3%（含主池约7.0%，剔池约14.3%），最大普通钱包约2.9%，持币约3,522；早期大额盈利钱包5个、浮盈最高约5.3倍，砸盘空间在。流动性GMGN口径约$37.6K、Ave全池TVL约$62K，相对1h量很薄，滑点与瞬时砸穿风险高（数据2027-01-01 18:40 CST）。"
   },
   {
@@ -83,7 +83,7 @@
    "image": "",
    "mcap_label": "$2,098,466",
    "first_mcap_usd": 2098466,
-   "live_mcap_usd": 1814800,
+   "live_mcap_usd": 1833507,
    "tier": "主档（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
@@ -97,9 +97,9 @@
     "chips": 5.5,
     "weighted": 6.0
    },
-   "live_vol_usd": 1593089,
-   "live_liq_usd": 173302,
-   "live_chg24": 66.77,
+   "live_vol_usd": 1590801,
+   "live_liq_usd": 174315,
+   "live_chg24": 73.94,
    "narrative": "📖 什么叙事\nKintara是Solana上的浏览器等距MMO（kintara.gg，官方X @PlayKintara）：采集、制作、战斗、交易、探索，免费玩到总等级10级；持有1000枚$KINS解锁等级上限与付费区域，持满24小时解锁市场出售/玩家交易等。$KINS是准入门槛+消耗型代币（付费转盘、市场手续费等），不是游戏内日常货币（日常用金币），玩家增长不自动等于代币需求。团队匿名、无公开路线图/代币分配/金库审计。\n\n📰 具体来源\n游戏与合约见kintara.gg、@PlayKintara，合约经多篇2026年12月实测文核对一致（2026-05-22随游戏上线、无预售无空投）；2026-12-01大更新加Greenvale新区、Farming技能、三副本与Season 3。X·@52hz_eth 2027-01-01 15:11 CST称GameFi赛季复苏、$KINS连续7个月上线新内容、总玩家超7.4万、新版本先对老玩家开放、回购销毁机制可能改变——玩家数与新版本/回购说法本轮未见官方原文确认，按KOL口径记录。\n\n🔥 热度\n首扫市值约$2.10M（GMGN/Ave一致，2027-01-01 15:44 CST），24h约+489%、24h量约$1.72M（约为市值82%），1h量约$88K、1h约+6%至+8%，持币约22,006–22,089；1h卖出笔数多于买入（1267 vs 996，GMGN），高位换手明显。2026年12月市值曾约$34万–$39万，本轮属老盘复活垂直拉升。\n\n🔮 预期\n赌GameFi复苏叙事+新版本开放+回购销毁机制改变带来二次热度（@52hz_eth预期，未确认日期）；产品本身持续更新是真锚点，但代币需求链条弱（门槛仅约$2、持有非消耗）。时机上24h垂直拉升后不追，等回踩。\n\n🐦 推特挖掘证据\n@52hz_eth 2027-01-01 15:11 CST发帖喊单并附合约；官方@PlayKintara为游戏更新源头（2026年12月更新主要在X发布）。本轮未查到游戏官方认领本次拉升或确认回购销毁改变的帖子，不作官方背书计。\n\n🧩 筹码分析\nGoPlus安全检查通过，Ave风险分55、无mint/黑名单方法，mint/freeze已放弃（多源一致）；Top10约23.1%（2027-01-01 14:08轮记录），主池约占4.5%（Ave持仓榜首位为PumpSwap主池）；流动性约$188K–$202K，LP锁定Ave显示0%、GMGN locked_ratio约1%，薄流动性下砸盘滑点风险高（数据2027-01-01 15:44 CST）。"
   },
   {
@@ -117,7 +117,7 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump_8aa10b69f00b4188b1849a76c3f97d12_w144-fwebp-q78-a0.webp",
    "mcap_label": "$289,513",
    "first_mcap_usd": 289513,
-   "live_mcap_usd": 129917,
+   "live_mcap_usd": 141155,
    "tier": "主力（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
@@ -131,9 +131,9 @@
     "chips": 3.5,
     "weighted": 5.4
    },
-   "live_vol_usd": 2867233,
-   "live_liq_usd": 26499,
-   "live_chg24": 391,
+   "live_vol_usd": 2870015,
+   "live_liq_usd": 27674,
+   "live_chg24": 433,
    "narrative": "📖 什么叙事\nSolana pump.fun新发机制梗盘（2027-01-01 11:48 CST发射，经uxento快速发射工具，简介仅写“Launched on discord.gg/uxento”）。名字Large Meme借大型模型（LLM）概念，Ave摘要称其故事是让一个表情借SIR自复制技术在Solana钱包间不断扩散、越传播越大，与SIR/SAM同属“感染/自复制”机制meta；官方如何运行该技术仍未见公开说明，16:01异动复评未查到叙事升级证据。\n\n📰 具体来源\n代币元数据挂X帖@TheBlueprint99（status 2139056024250188076），未查到该账号或SIR官方认领本合约的公开声明，也未查到新闻/官方活动出处；同名仿盘已出现，认准本合约。微信群CrazyDAO 12:30由发送者_发出，16:00脚本因市值翻倍（$261K→$550K）触发复评。\n\n🔥 热度\n首扫市值约$290K（12:41）→16:01约$623K（Ave/GMGN双源一致，+115%），已越过上次$450K复评线、逼近ATH约$669K；1h约+72%~79%，1h量约$381K–$460K、24h量约$3.5M–$3.9M。但小时量能从峰值约$1.58M逐级萎缩至约$372K–$460K，价涨量缩背离；1h卖出笔数仍多于买入（约8,495 vs 8,103），买入金额仅略高于卖出，高位换手明显。\n\n🔮 预期\n无预期日期锚点，纯机制+热度：赌SIR自复制meta继续扩散、感染钱包转化为真实买盘；若只是微额空投刷持币数，热度证伪很快。时机上逼近ATH的垂直段不追，等回踩$350K–$420K企稳或突破ATH回踩站稳再看。\n\n🐦 推特挖掘证据\n复评时搜过币名/ticker/合约与SIR：未查到大V或官方点名本合约的新帖子，传播主要靠pump.fun内盘、扫描器/喊单账号与微信群；元数据所挂@TheBlueprint99 X帖仍是唯一源头线索，互动与账号影响力未验证。\n\n🧩 筹码分析\n安全门通过（12:41 GoPlus查；16:01 Ave风险分55、税0、mint/freeze已放弃），LP锁定Ave显示0%。Top10持仓约20.2%（含池，公开扫描器数据）；持币数16:01已膨胀至约17万（Ave 170,575/GMGN 173,550），发射约4小时出现明显异常，疑为感染微额空投/机器人地址膨胀，不能按真实社区人数计。流动性约$57K、仅占市值约9%，滑点与砸盘风险高（2027-01-01 16:01 CST查）。"
   },
   {
@@ -151,7 +151,7 @@
    "image": "https://www.iconaves.com/ipfs/solana/AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump_888.webp",
    "mcap_label": "$274,820",
    "first_mcap_usd": 274820,
-   "live_mcap_usd": 75144,
+   "live_mcap_usd": 84007,
    "tier": "早期（$120K–$500K）",
    "stars": 3,
    "verdict": "red",
@@ -165,9 +165,9 @@
     "chips": 5,
     "weighted": 5.8
    },
-   "live_vol_usd": 1924883,
-   "live_liq_usd": 19521,
-   "live_chg24": 213,
+   "live_vol_usd": 1927306,
+   "live_liq_usd": 20684,
+   "live_chg24": 250,
    "narrative": "📖 什么叙事\nSolana pump.fun新发动物梗盘，借2023年Opium Bird（长毛大衣鸟、「calm luh fit」）病毒梗，梗的原始说法是「2027年你才会懂这个梗」。注意本合约是2027-01-01新发的借势盘，2024年5月原盘（HmCx…hMGR）同名同梗仍在交易且市值约$434K–$512K，两盘在抢同一叙事资金。\n\n📰 具体来源\n梗源为2023年TikTok AI伪纪录片鸟类视频走红；原盘官网opiumbirdsol.com自述2024-05-06 pump.fun发射。本盘元数据挂X帖@pronouncenectar与YouTube链接，未查到原梗创作者或原盘官方认领本合约。\n\n🔥 热度\n首扫市值约$275K（Ave，2027-01-01 11:30 CST），24h约+1010%、1h约+110%垂直拉升；24h量约$2.53M、1h量约$461K，持币约2,147，1h卖出笔数多于买入（约8,086 vs 6,292），高位换手剧烈。\n\n🔮 预期\n赌2027年兑现「2027才懂」的日期锚点带来二次传播；无官方活动/日期催化剂，且原盘分流是明确证伪风险。\n\n🐦 推特挖掘证据\n搜过币名/合约：未查到大V点名本合约；同名原盘有官网与社区传播，本盘主要靠pump.fun内盘热度与微信群喊单。\n\n🧩 筹码分析\nGoPlus mint/freeze无权限、metadata不可改；持币约2,147较分散，流动性约$39K–$72K（GMGN/Ave口径不一），1h卖压大于买压，追高滑点与砸盘风险高。"
   },
   {
@@ -185,7 +185,7 @@
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiblngbfplibkcztcxtj7paa4xeua3c32bvjqxbr4dmdj5ixhhczai",
    "mcap_label": "$34,000",
    "first_mcap_usd": 34000,
-   "live_mcap_usd": 138170,
+   "live_mcap_usd": 135470,
    "tier": "早期（$120K–$500K）",
    "stars": 2,
    "verdict": "red",
@@ -199,9 +199,9 @@
     "chips": 3,
     "weighted": 3.95
    },
-   "live_vol_usd": 433474,
-   "live_liq_usd": 33437,
-   "live_chg24": -40.29,
+   "live_vol_usd": 429893,
+   "live_liq_usd": 33755,
+   "live_chg24": -36.61,
    "narrative": "📖 什么叙事\nBSC flap.sh发射的雷龙（Druk，不丹国家象征动物）动物梗币。中文/动物梗在BSC合规，但未查到任何官方、名人或不丹相关机构承接，属于纯梗盘；同名Druk仿盘在BSC大量出现，其中多个被安全站点报为蜜罐。\n\n📰 具体来源\n元数据挂一条X帖链接（x.com/i/status/2138640060853498137），未查到源头账号认领或官方背书；2026-12-31 19:50由CrazyDAO的W.发出，异动监测显示市值由约$34K升至站上$120K地板。\n\n🔥 热度\n首扫约$34K，现约$147K（Ave，2027-01-01 11:30 CST；DexScreener flap池口径约$155K–$241K，价格源分歧⚠️）；24h约+106%、1h约+11%，24h量约$698K约为市值4.7倍，对冲/刷量嫌疑，持币约857。\n\n🔮 预期\n无预期，纯热度；无日期催化剂，靠动物梗短线轮动。\n\n🐦 推特挖掘证据\n搜过币名/合约：X上未查到大V点名本合约，搜索结果多为同名仿盘的蜜罐警告，传播证据弱且混杂。\n\n🧩 筹码分析\nAve风险分55、买卖税0、LP锁定0%；GoPlus本轮无返回未完全验证。24h量/市值比过高，筹码与真实买盘质量存疑。"
   },
   {
@@ -219,7 +219,7 @@
    "image": "",
    "mcap_label": "$13,054",
    "first_mcap_usd": 13054,
-   "live_mcap_usd": 17009,
+   "live_mcap_usd": 16327,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -233,9 +233,9 @@
     "chips": 2.5,
     "weighted": 3.35
    },
-   "live_vol_usd": 108733,
-   "live_liq_usd": 8749,
-   "live_chg24": 988.57,
+   "live_vol_usd": 109065,
+   "live_liq_usd": 8597,
+   "live_chg24": 944.96,
    "narrative": "📖 什么叙事\nX Layer新盘，Ave简介称主打自动销毁与持币奖励机制，名字X0100疑似蹭X Layer/OKX数字梗。未查到官网、官方账号或OKX任何承接，机制叙事无外部验证。\n\n📰 具体来源\n2027-01-01 06:26由钻在OK的ฅ畅畅ฅ发出；搜过币名与合约，未查到新闻、官方帖或项目方出处。\n\n🔥 热度\n首扫市值约$13K（Ave，2027-01-01 11:30 CST），远低于$120K地板；24h约+721%但1h约-9.5%，24h量约$84.5K为市值约6.5倍，持币约126，内盘对冲特征明显。\n\n🔮 预期\n无预期，纯热度；无日期催化剂。\n\n🐦 推特挖掘证据\n搜过X/网页：未查到任何账号提及本合约。\n\n🧩 筹码分析\nGoPlus未开源、税率空白，Ave风险分80、LP锁定0%、流动性约$7.4K极薄，未完全验证。"
   },
   {
@@ -287,7 +287,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/lRWknyg5ZDd1uhnO?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$82,650",
    "first_mcap_usd": 82650,
-   "live_mcap_usd": 55417,
+   "live_mcap_usd": 57988,
    "tier": "地板下（<$120K）",
    "stars": 3,
    "verdict": "red",
@@ -302,9 +302,9 @@
     "chips": 3.5,
     "weighted": 5.25
    },
-   "live_vol_usd": 80001,
-   "live_liq_usd": 10700,
-   "live_chg24": -33.71
+   "live_vol_usd": 79106,
+   "live_liq_usd": 10956,
+   "live_chg24": -33.47
   },
   {
    "name": "扭羊歌",
@@ -321,7 +321,7 @@
    "image": "",
    "mcap_label": "$11,311",
    "first_mcap_usd": 11311,
-   "live_mcap_usd": 11317,
+   "live_mcap_usd": 11647,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -336,9 +336,9 @@
     "chips": 2.5,
     "weighted": 3.6
    },
-   "live_vol_usd": 8665,
-   "live_liq_usd": 6235,
-   "live_chg24": -21.82
+   "live_vol_usd": 9070,
+   "live_liq_usd": 6523,
+   "live_chg24": -20.3
   },
   {
    "name": "Moltbook",
@@ -423,7 +423,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/qF2ypYau95TgBZR8?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$5,626,790",
    "first_mcap_usd": 5626790,
-   "live_mcap_usd": 5426033,
+   "live_mcap_usd": 5357136,
    "tier": "$5M–$20M档（优质小仓）",
    "stars": 3,
    "verdict": "yellow",
@@ -438,9 +438,9 @@
     "chips": 6,
     "weighted": 6.35
    },
-   "live_vol_usd": 199343,
-   "live_liq_usd": 364317,
-   "live_chg24": -1.77
+   "live_vol_usd": 201093,
+   "live_liq_usd": 361961,
+   "live_chg24": -3
   },
   {
    "name": "Live Until 2027",
@@ -457,7 +457,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/RKddClgtEXZgrq-e?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$289,128",
    "first_mcap_usd": 289128,
-   "live_mcap_usd": 65484,
+   "live_mcap_usd": 67132,
    "tier": "早期档（$120K–$500K）",
    "stars": 2,
    "verdict": "red",
@@ -472,9 +472,9 @@
     "chips": 4,
     "weighted": 4.25
    },
-   "live_vol_usd": 339019,
-   "live_liq_usd": 23625,
-   "live_chg24": -79.87
+   "live_vol_usd": 337969,
+   "live_liq_usd": 23938,
+   "live_chg24": -78.8
   },
   {
    "name": "The Colony",
@@ -491,7 +491,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/HBNGOf00rKw_o8ok?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$34,270",
    "first_mcap_usd": 34270,
-   "live_mcap_usd": 30128,
+   "live_mcap_usd": 30306,
    "tier": "地板下（<$120K）",
    "stars": 3,
    "verdict": "yellow",
@@ -506,9 +506,9 @@
     "chips": 4.5,
     "weighted": 6.05
    },
-   "live_vol_usd": 14272,
-   "live_liq_usd": 11401,
-   "live_chg24": -17.75
+   "live_vol_usd": 14252,
+   "live_liq_usd": 11430,
+   "live_chg24": -18.57
   },
   {
    "name": "Dogcz",
@@ -581,7 +581,7 @@
    },
    "live_vol_usd": 370275,
    "live_liq_usd": 19465,
-   "live_chg24": -10.35
+   "live_chg24": -68.47
   },
   {
    "name": "Agent-4",
@@ -597,7 +597,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/XlEYAPIue_yhwgP8?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$116,873",
    "first_mcap_usd": 116873,
-   "live_mcap_usd": 12497,
+   "live_mcap_usd": 12731,
    "tier": "地板下（<$120K）",
    "stars": 3,
    "verdict": "red",
@@ -616,9 +616,9 @@
     "chips": 4,
     "weighted": 5.5
    },
-   "live_vol_usd": 375760,
-   "live_liq_usd": 6874,
-   "live_chg24": -93.49
+   "live_vol_usd": 354399,
+   "live_liq_usd": 6952,
+   "live_chg24": -87.26
   },
   {
    "name": "Clav Riddle",
@@ -653,9 +653,9 @@
     "chips": 4,
     "weighted": 4.88
    },
-   "live_vol_usd": 493,
+   "live_vol_usd": 462,
    "live_liq_usd": 236,
-   "live_chg24": 10.25
+   "live_chg24": 56.18
   },
   {
    "name": "the curse is lifted",
@@ -671,7 +671,7 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/beaf775c3dbbe5318bcb9f192b9c9b17e731af1510c76c067de84293211d5b37.webp",
    "mcap_label": "$426,883",
    "first_mcap_usd": 426883,
-   "live_mcap_usd": 14082,
+   "live_mcap_usd": 15397,
    "tier": "早期档（$120K–$500K）",
    "stars": 3,
    "verdict": "red",
@@ -690,9 +690,9 @@
     "chips": 5,
     "weighted": 5.95
    },
-   "live_vol_usd": 494919,
-   "live_liq_usd": 8037,
-   "live_chg24": -81.86
+   "live_vol_usd": 471064,
+   "live_liq_usd": 8457,
+   "live_chg24": -84.01
   },
   {
    "name": "Newmemes",
@@ -729,7 +729,7 @@
    },
    "live_vol_usd": 2430,
    "live_liq_usd": 3872,
-   "live_chg24": -37.84
+   "live_chg24": -20.06
   },
   {
    "name": "Catoshi Rush",
@@ -746,7 +746,7 @@
    "image": "https://www.iconaves.com/ipfs/solana/HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b_888_20261218180742.webp",
    "mcap_label": "$975,008",
    "first_mcap_usd": 975008,
-   "live_mcap_usd": 632048,
+   "live_mcap_usd": 633926,
    "tier": "主档（$500K–$5M）",
    "stars": 3,
    "verdict": "red",
@@ -765,10 +765,10 @@
     "chips": 3,
     "weighted": 5.43
    },
-   "live_vol_usd": 224757,
-   "live_liq_usd": 121302,
+   "live_vol_usd": 225495,
+   "live_liq_usd": 120902,
    "signal": "🔥 多源共振",
-   "live_chg24": -29.7
+   "live_chg24": -26.14
   },
   {
    "name": "Trux",
@@ -785,7 +785,7 @@
    "image": "",
    "mcap_label": "$20,786",
    "first_mcap_usd": 20786,
-   "live_mcap_usd": 51607,
+   "live_mcap_usd": 51816,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -804,9 +804,9 @@
     "chips": 3.5,
     "weighted": 4.58
    },
-   "live_vol_usd": 122811,
-   "live_liq_usd": 24134,
-   "live_chg24": 148.28
+   "live_vol_usd": 123031,
+   "live_liq_usd": 24117,
+   "live_chg24": 63.14
   },
   {
    "name": "Cash Cow",
@@ -843,7 +843,7 @@
    },
    "live_vol_usd": 614,
    "live_liq_usd": 436,
-   "live_chg24": -25.49
+   "live_chg24": -30.34
   },
   {
    "name": "Hooke",
@@ -859,7 +859,7 @@
    "image": "",
    "mcap_label": "$8,529",
    "first_mcap_usd": 8529,
-   "live_mcap_usd": 5465,
+   "live_mcap_usd": 5449,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -878,9 +878,9 @@
     "chips": 3,
     "weighted": 3.9
    },
-   "live_vol_usd": 3816,
-   "live_liq_usd": 2811,
-   "live_chg24": -35.92
+   "live_vol_usd": 3827,
+   "live_liq_usd": 2796,
+   "live_chg24": -25.25
   },
   {
    "name": "3",
@@ -917,7 +917,7 @@
    },
    "live_vol_usd": 116,
    "live_liq_usd": 3874,
-   "live_chg24": -14.33
+   "live_chg24": -12.44
   },
   {
    "name": "👌",
@@ -934,7 +934,7 @@
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreidnq65t543lpk5gqrhk3l2nhmab2y4zlb5vab4lzc7o36agxtgd44",
    "mcap_label": "$10,122",
    "first_mcap_usd": 10122,
-   "live_mcap_usd": 8624,
+   "live_mcap_usd": 8198,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -953,9 +953,9 @@
     "chips": 3.5,
     "weighted": 4.22
    },
-   "live_vol_usd": 6212,
-   "live_liq_usd": 6556,
-   "live_chg24": -14.8
+   "live_vol_usd": 6353,
+   "live_liq_usd": 6428,
+   "live_chg24": -43.03
   },
   {
    "name": "Oicat",
@@ -992,7 +992,7 @@
    },
    "live_vol_usd": 1697,
    "live_liq_usd": 6975,
-   "live_chg24": -34.15
+   "live_chg24": -41.15
   },
   {
    "name": "Oblit",
@@ -1008,7 +1008,7 @@
    "image": "https://www.iconaves.com/ipfs/solana/6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR_888.webp",
    "mcap_label": "$599,931",
    "first_mcap_usd": 599931,
-   "live_mcap_usd": 272303,
+   "live_mcap_usd": 254917,
    "tier": "主档（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
@@ -1027,9 +1027,9 @@
     "chips": 6,
     "weighted": 6.0
    },
-   "live_vol_usd": 284699,
-   "live_liq_usd": 44857,
-   "live_chg24": -51.22
+   "live_vol_usd": 285706,
+   "live_liq_usd": 43357,
+   "live_chg24": -54.14
   },
   {
    "name": "Xeno inu",
@@ -1066,7 +1066,7 @@
    },
    "live_vol_usd": 1512,
    "live_liq_usd": 3262,
-   "live_chg24": -43.61
+   "live_chg24": -39.1
   },
   {
    "name": "Burn Goat",
@@ -1140,7 +1140,7 @@
    },
    "live_vol_usd": 540,
    "live_liq_usd": 94,
-   "live_chg24": -39.95
+   "live_chg24": -38.13
   },
   {
    "name": "XXX",
@@ -1175,8 +1175,8 @@
     "chips": 3,
     "weighted": 3.35
    },
-   "live_vol_usd": 5296,
-   "live_liq_usd": 8039,
+   "live_vol_usd": 5495,
+   "live_liq_usd": 7208,
    "live_chg24": null
   },
   {
@@ -1193,7 +1193,7 @@
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/h1095d9b225d39c081799b5c381a04009",
    "mcap_label": "$41,290",
    "first_mcap_usd": 41290,
-   "live_mcap_usd": 5152,
+   "live_mcap_usd": 5019,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -1212,9 +1212,9 @@
     "chips": 3.5,
     "weighted": 4.93
    },
-   "live_vol_usd": 16040,
-   "live_liq_usd": 4736,
-   "live_chg24": -87.52
+   "live_vol_usd": 14990,
+   "live_liq_usd": 4625,
+   "live_chg24": -72.38
   },
   {
    "name": "Kabto",
@@ -1230,7 +1230,7 @@
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreihyjleindppp5sts7ijnuxhlas4wonq2mbc5ceqn5tbhudnmre3q4",
    "mcap_label": "$13,950",
    "first_mcap_usd": 13950,
-   "live_mcap_usd": 5312,
+   "live_mcap_usd": 5160,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -1249,9 +1249,9 @@
     "chips": 3.5,
     "weighted": 4.15
    },
-   "live_vol_usd": 10190,
+   "live_vol_usd": 10146,
    "live_liq_usd": 15448,
-   "live_chg24": -61.92
+   "live_chg24": -63.01
   },
   {
    "name": "羊羊OK",
@@ -1268,7 +1268,7 @@
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/h4c24d302ffc010f4945508cb780b6c98",
    "mcap_label": "$5,634",
    "first_mcap_usd": 5634,
-   "live_mcap_usd": 2863,
+   "live_mcap_usd": 2843,
    "tier": "地板下（<$120K）",
    "stars": 2,
    "verdict": "red",
@@ -1287,9 +1287,9 @@
     "chips": 3,
     "weighted": 4.08
    },
-   "live_vol_usd": 4835,
-   "live_liq_usd": 3528,
-   "live_chg24": -49.18
+   "live_vol_usd": 4834,
+   "live_liq_usd": 3520,
+   "live_chg24": -49.73
   },
   {
    "name": "OK羊",
@@ -1379,7 +1379,7 @@
    "image": "",
    "mcap_label": "$148,085",
    "first_mcap_usd": 148085,
-   "live_mcap_usd": 92298,
+   "live_mcap_usd": 90378,
    "tier": "早期档（$120K–$500K）",
    "stars": 2,
    "verdict": "red",
@@ -1398,9 +1398,9 @@
     "chips": 4,
     "weighted": 4.9
    },
-   "live_vol_usd": 157888,
-   "live_liq_usd": 20003,
-   "live_chg24": -37.67
+   "live_vol_usd": 153713,
+   "live_liq_usd": 19814,
+   "live_chg24": -40.4
   },
   {
    "name": "Paper Moon",
@@ -1437,7 +1437,7 @@
    },
    "live_vol_usd": 2367,
    "live_liq_usd": 10319,
-   "live_chg24": -31.42
+   "live_chg24": -31.2
   },
   {
    "name": "20267",
@@ -1474,7 +1474,7 @@
    },
    "live_vol_usd": 806,
    "live_liq_usd": 4524,
-   "live_chg24": -26.29
+   "live_chg24": -26.22
   },
   {
    "name": "Anonymous Cat",
@@ -1509,9 +1509,9 @@
     "chips": 7,
     "weighted": 5.65
    },
-   "live_vol_usd": 350310,
-   "live_liq_usd": 649351,
-   "live_chg24": -19.03
+   "live_vol_usd": 346670,
+   "live_liq_usd": 649350,
+   "live_chg24": -19.67
   },
   {
    "name": "黑马",
@@ -1548,7 +1548,7 @@
    "live_mcap_usd": 2174,
    "live_vol_usd": 181,
    "live_liq_usd": 452,
-   "live_chg24": -17.04
+   "live_chg24": -17.46
   },
   {
    "name": "Pikku",
@@ -1585,7 +1585,7 @@
    "live_mcap_usd": 35007,
    "live_vol_usd": 8429,
    "live_liq_usd": 15455,
-   "live_chg24": -21.66
+   "live_chg24": -19.65
   },
   {
    "name": "sparky",
@@ -1622,7 +1622,7 @@
    "live_mcap_usd": 1893,
    "live_vol_usd": 480,
    "live_liq_usd": 2869,
-   "live_chg24": -43.72
+   "live_chg24": -42.79
   },
   {
    "name": "PATRICK STAR",
@@ -1656,10 +1656,10 @@
     "chips": 3.5,
     "weighted": 3.88
    },
-   "live_mcap_usd": 27727,
-   "live_vol_usd": 280942,
-   "live_liq_usd": 12590,
-   "live_chg24": 40.3
+   "live_mcap_usd": 26407,
+   "live_vol_usd": 281030,
+   "live_liq_usd": 12428,
+   "live_chg24": -63.91
   },
   {
    "name": "LayerOS App",
@@ -1696,7 +1696,7 @@
    "live_mcap_usd": 4882,
    "live_vol_usd": 8168,
    "live_liq_usd": 4600,
-   "live_chg24": -71.73
+   "live_chg24": -67.92
   },
   {
    "name": "Pino",
@@ -1730,10 +1730,10 @@
     "chips": 7,
     "weighted": 6.15
    },
-   "live_mcap_usd": 1721463,
-   "live_vol_usd": 103461,
-   "live_liq_usd": 110626,
-   "live_chg24": -11.15
+   "live_mcap_usd": 1702101,
+   "live_vol_usd": 100482,
+   "live_liq_usd": 109922,
+   "live_chg24": -13.75
   },
   {
    "name": "Sakura",
@@ -1769,9 +1769,9 @@
     "weighted": 5.18
    },
    "live_mcap_usd": 141680,
-   "live_vol_usd": 22474,
+   "live_vol_usd": 22416,
    "live_liq_usd": 41802,
-   "live_chg24": -15.08,
+   "live_chg24": -13.49,
    "signal": "🔥 多源共振"
   },
   {
@@ -1809,7 +1809,7 @@
    "live_mcap_usd": 1912,
    "live_vol_usd": 1695,
    "live_liq_usd": 2888,
-   "live_chg24": -46.65
+   "live_chg24": -35.77
   },
   {
    "name": "Chess Perps",
@@ -1846,7 +1846,7 @@
    "live_mcap_usd": 4370,
    "live_vol_usd": 3380,
    "live_liq_usd": 4356,
-   "live_chg24": -21.3
+   "live_chg24": -16.73
   },
   {
    "name": "rat-sdk",
@@ -1880,10 +1880,10 @@
     "label": "⚠️未完全验证=暂不可买：GoPlus显示mint/freeze/metadata/balance-mutable/closable权限均无、无转账税/hook，权限面干净；但Ave貔貅状态未知（is_honeypot=-1）、rug风险标记100、风险分55、phishing约2.8%。权限干净≠能接刷量退潮的砸盘。"
    },
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/c962bb5facf04b28175c49a76b6e703555d4c535910de3e2046ebe5f20da3c19.webp",
-   "live_mcap_usd": 38692,
-   "live_liq_usd": 13364,
-   "live_vol_usd": 129699,
-   "live_chg24": -58.16
+   "live_mcap_usd": 37798,
+   "live_liq_usd": 13198,
+   "live_vol_usd": 128559,
+   "live_chg24": -57.09
   },
   {
    "name": "Quiet Goose",
@@ -1920,7 +1920,7 @@
    "live_mcap_usd": 4838,
    "live_liq_usd": 4345,
    "live_vol_usd": 4224,
-   "live_chg24": -77.94
+   "live_chg24": -32.2
   },
   {
    "name": "SockCoin",
@@ -1956,9 +1956,9 @@
    },
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/622babce126655d8a064c994dd6742fc91860debd81f56e874112ccb346354be.webp",
    "live_mcap_usd": 19922,
-   "live_vol_usd": 14103,
+   "live_vol_usd": 14015,
    "live_liq_usd": 17435,
-   "live_chg24": -87.2
+   "live_chg24": -17.52
   },
   {
    "name": "SockCoin",
@@ -1994,10 +1994,10 @@
     "weighted": 3.6
    },
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/622babce126655d8a064c994dd6742fc91860debd81f56e874112ccb346354be.webp",
-   "live_mcap_usd": 21334,
-   "live_vol_usd": 30650,
-   "live_liq_usd": 10687,
-   "live_chg24": 1.62
+   "live_mcap_usd": 21380,
+   "live_vol_usd": 30668,
+   "live_liq_usd": 10693,
+   "live_chg24": 1.89
   },
   {
    "name": "Caisson One",
@@ -2031,10 +2031,10 @@
     "weighted": 4.3
    },
    "image": "",
-   "live_mcap_usd": 54888,
-   "live_vol_usd": 31652,
-   "live_liq_usd": 20854,
-   "live_chg24": -12.12
+   "live_mcap_usd": 53862,
+   "live_vol_usd": 31673,
+   "live_liq_usd": 19975,
+   "live_chg24": -15.42
   },
   {
    "name": "The Collective",
@@ -2071,7 +2071,7 @@
    "live_mcap_usd": 32162,
    "live_vol_usd": 8769,
    "live_liq_usd": 25461,
-   "live_chg24": -23.18
+   "live_chg24": -21.16
   },
   {
    "name": "TwoHands",
@@ -2106,9 +2106,9 @@
    },
    "image": "https://www.iconaves.com/ipfs/solana/13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump_888.webp",
    "live_mcap_usd": 3451,
-   "live_vol_usd": 1043,
+   "live_vol_usd": 1039,
    "live_liq_usd": 3136,
-   "live_chg24": -23.16
+   "live_chg24": -21.48
   },
   {
    "name": "Felon Musk",
@@ -2180,9 +2180,9 @@
    },
    "image": "https://www.iconaves.com/token_icon_request/6720e9bb728dd5069f2246fb_1730210577.png",
    "live_mcap_usd": 249970,
-   "live_vol_usd": 2622,
+   "live_vol_usd": 2620,
    "live_liq_usd": 166818,
-   "live_chg24": -6.83
+   "live_chg24": -7.22
   },
   {
    "name": "Market Maker",
@@ -2216,10 +2216,10 @@
     "weighted": 3.9
    },
    "image": "https://www.iconaves.com/ipfs/solana/7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump_888.webp",
-   "live_mcap_usd": 5761,
-   "live_vol_usd": 26109,
-   "live_liq_usd": 4878,
-   "live_chg24": -81.56
+   "live_mcap_usd": 6034,
+   "live_vol_usd": 25540,
+   "live_liq_usd": 5020,
+   "live_chg24": -80.79
   },
   {
    "name": "QFUN",
@@ -2256,7 +2256,7 @@
    "live_mcap_usd": 6963,
    "live_vol_usd": 4313,
    "live_liq_usd": 6869,
-   "live_chg24": -53.33
+   "live_chg24": -52.45
   },
   {
    "name": "OK宝藏",
@@ -2293,7 +2293,7 @@
    "live_mcap_usd": 2248,
    "live_vol_usd": 420,
    "live_liq_usd": 3744,
-   "live_chg24": -11.37
+   "live_chg24": -13.54
   },
   {
    "name": "灭霸",
@@ -2328,9 +2328,9 @@
    },
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiervviqne5z2daki4l5ojt2lhkwzf7oyy4fngdieyi55jvx6vh4yi",
    "live_mcap_usd": 139220,
-   "live_vol_usd": 54416,
+   "live_vol_usd": 54396,
    "live_liq_usd": 35504,
-   "live_chg24": 32.56
+   "live_chg24": 34.23
   },
   {
    "name": "Blood Client",
@@ -2360,10 +2360,10 @@
     "weighted": 5.8
    },
    "image": "https://www.iconaves.com/ipfs/solana/SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump_888.webp",
-   "live_mcap_usd": 154597,
-   "live_vol_usd": 161473,
-   "live_liq_usd": 27462,
-   "live_chg24": -49.81
+   "live_mcap_usd": 154575,
+   "live_vol_usd": 160904,
+   "live_liq_usd": 27437,
+   "live_chg24": -50.54
   },
   {
    "name": "羊羊得亿",
@@ -2393,10 +2393,10 @@
     "weighted": 5.6
    },
    "image": "https://www.iconaves.com/token_icon/bsc/0x1e3b06b979879c7f28cd21b8c04a8ffdfdd07777.webp",
-   "live_mcap_usd": 357630,
-   "live_vol_usd": 457427,
-   "live_liq_usd": 66357,
-   "live_chg24": 144.12
+   "live_mcap_usd": 419100,
+   "live_vol_usd": 462553,
+   "live_liq_usd": 71893,
+   "live_chg24": 199.98
   },
   {
    "name": "量子猫",
@@ -2426,10 +2426,10 @@
     "weighted": 5.5
    },
    "image": "https://www.iconaves.com/token_icon/xlayer/0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb.webp",
-   "live_mcap_usd": 3462100,
-   "live_vol_usd": 498068,
-   "live_liq_usd": 322588,
-   "live_chg24": -22.7,
+   "live_mcap_usd": 3481500,
+   "live_vol_usd": 498443,
+   "live_liq_usd": 323458,
+   "live_chg24": -14.72,
    "sources": [
     "X·@52hz_eth"
    ],
@@ -2463,10 +2463,10 @@
     "weighted": 5.8
    },
    "image": "https://www.iconaves.com/prod_ipfs/c/v1/bafybeieeuxjxs4f7rog253sa3pbebhfmhvj5eabwginoexhtzgpkvmdsna",
-   "live_mcap_usd": 12100,
-   "live_vol_usd": 13414,
-   "live_liq_usd": 13707,
-   "live_chg24": -34.96
+   "live_mcap_usd": 12614,
+   "live_vol_usd": 13362,
+   "live_liq_usd": 13999,
+   "live_chg24": -31.52
   },
   {
    "name": "瓦猫",
@@ -2499,7 +2499,7 @@
    "live_mcap_usd": 3241,
    "live_vol_usd": 33,
    "live_liq_usd": 76,
-   "live_chg24": 0.0
+   "live_chg24": -0.52
   },
   {
    "stars": 2,
@@ -2536,10 +2536,10 @@
     "X·@52hz_eth"
    ],
    "sender": "明明",
-   "live_mcap_usd": 1036763,
-   "live_vol_usd": 847444,
-   "live_liq_usd": 165768,
-   "live_chg24": -37.27,
+   "live_mcap_usd": 1046770,
+   "live_vol_usd": 845821,
+   "live_liq_usd": 164938,
+   "live_chg24": -33.35,
    "signal": "🔥 多源共振"
   },
   {
@@ -2606,7 +2606,7 @@
    "live_mcap_usd": 3223,
    "live_vol_usd": 81,
    "live_liq_usd": 1242,
-   "live_chg24": -5.79
+   "live_chg24": -5.95
   },
   {
    "name": "Lunarlink",
@@ -2639,7 +2639,7 @@
    "live_mcap_usd": 8289,
    "live_vol_usd": 142,
    "live_liq_usd": 4677,
-   "live_chg24": -4.02
+   "live_chg24": -3.45
   },
   {
    "stars": 2,
@@ -2669,10 +2669,10 @@
    "tier": "早期档（$120K–$500K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreih5yqtgzd6ekc7cphk2cfsx7xgfnt4jke2swoh74hs7lqrcqe7cgu",
-   "live_mcap_usd": 40936,
-   "live_vol_usd": 57153,
-   "live_liq_usd": 8325,
-   "live_chg24": -15.27
+   "live_mcap_usd": 46194,
+   "live_vol_usd": 55313,
+   "live_liq_usd": 20064,
+   "live_chg24": -4.74
   },
   {
    "chain": "Base",
@@ -2743,10 +2743,10 @@
     "CrazyDAO",
     "钻在OK"
    ],
-   "live_mcap_usd": 49489,
-   "live_vol_usd": 84532,
-   "live_liq_usd": 17193,
-   "live_chg24": -42.95
+   "live_mcap_usd": 50507,
+   "live_vol_usd": 84168,
+   "live_liq_usd": 17061,
+   "live_chg24": -33.41
   },
   {
    "chain": "Solana",
@@ -2776,10 +2776,10 @@
    "verdict": "red",
    "verdict_text": "不买（12-30 20:18每日复评降级🟡→🔴）：Mollop 1h约-54%腰斩，现市值约$78,572跌破$120K地板（首评约$306K），1h量约$65.8K为恐慌抛售量。回踩企稳条件被击穿，移出等触发名单。",
    "resonance": true,
-   "live_mcap_usd": 61472,
-   "live_vol_usd": 68761,
-   "live_liq_usd": 18913,
-   "live_chg24": -21.57
+   "live_mcap_usd": 61438,
+   "live_vol_usd": 68626,
+   "live_liq_usd": 18912,
+   "live_chg24": -21.72
   },
   {
    "chain": "BSC",
@@ -2842,10 +2842,10 @@
    "verdict": "red",
    "verdict_text": "不买：市值在地板下 + 安全未验证，两条红线。",
    "resonance": true,
-   "live_mcap_usd": 22344,
-   "live_vol_usd": 6955,
-   "live_liq_usd": 17025,
-   "live_chg24": 3.13
+   "live_mcap_usd": 23446,
+   "live_vol_usd": 7082,
+   "live_liq_usd": 17399,
+   "live_chg24": 7.7
   },
   {
    "chain": "Solana",
@@ -2875,10 +2875,10 @@
    "verdict": "red",
    "verdict_text": "现价不买：1 小时涨 13 倍多的位置追进去就是接早期大户的盘。",
    "resonance": true,
-   "live_mcap_usd": 1891495,
-   "live_vol_usd": 1143617,
-   "live_liq_usd": 118094,
-   "live_chg24": 109.25
+   "live_mcap_usd": 1925718,
+   "live_vol_usd": 1175969,
+   "live_liq_usd": 119091,
+   "live_chg24": 108.21
   },
   {
    "chain": "X Layer",
@@ -2916,7 +2916,7 @@
    "live_mcap_usd": 2662,
    "live_vol_usd": 368,
    "live_liq_usd": 874,
-   "live_chg24": -23.89
+   "live_chg24": -23.88
   },
   {
    "stars": 1,
@@ -2949,7 +2949,7 @@
    "live_mcap_usd": 3121,
    "live_vol_usd": 218,
    "live_liq_usd": 1193,
-   "live_chg24": -5.05
+   "live_chg24": -5.22
   },
   {
    "stars": 1,
@@ -3010,14 +3010,14 @@
    "tier": "主档（$500K–$5M）",
    "resonance": false,
    "image": "https://www.iconaves.com/ipfs/solana/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh_888_20261229160217.webp",
-   "live_mcap_usd": 1738436,
-   "live_vol_usd": 1649936,
-   "live_liq_usd": 122552,
+   "live_mcap_usd": 1744471,
+   "live_vol_usd": 1649456,
+   "live_liq_usd": 122844,
    "sources": [
     "X·@xuanbi6688"
    ],
    "signal": "🐦 X喊单",
-   "live_chg24": -52.43
+   "live_chg24": -51.84
   },
   {
    "stars": 2,
@@ -3047,14 +3047,14 @@
    "tier": "地板下（<$120K）",
    "resonance": false,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicbojijqu6bkfckngbaiksv4llkhk7rvytgriojqpykqarpati6oq",
-   "live_mcap_usd": 17150,
-   "live_vol_usd": 5740,
-   "live_liq_usd": 16170,
+   "live_mcap_usd": 17274,
+   "live_vol_usd": 5752,
+   "live_liq_usd": 16081,
    "sources": [
     "X·@xuanbi6688"
    ],
    "signal": "🐦 X喊单",
-   "live_chg24": -24.99
+   "live_chg24": -24.65
   },
   {
    "stars": 1,
@@ -3085,9 +3085,9 @@
    "resonance": true,
    "image": "https://cdn.vect.fun/ipfs/bafkreicncxt5d443dnvexhtdcj3sfl2vphtvdmelkliapw2ckzk7fzffay",
    "live_mcap_usd": 29673,
-   "live_vol_usd": 15803,
+   "live_vol_usd": 15780,
    "live_liq_usd": 13401,
-   "live_chg24": -18.7
+   "live_chg24": -22.91
   },
   {
    "stars": 1,
@@ -3120,7 +3120,7 @@
    "live_mcap_usd": 3695,
    "live_vol_usd": 0,
    "live_liq_usd": 134,
-   "live_chg24": 0.0
+   "live_chg24": 0.43
   },
   {
    "stars": 1,
@@ -3215,10 +3215,10 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000bdb78b7b145fb15d7f_888.webp",
-   "live_mcap_usd": 943234,
-   "live_vol_usd": 120543,
-   "live_liq_usd": 184980,
-   "live_chg24": -6.33
+   "live_mcap_usd": 940120,
+   "live_vol_usd": 120650,
+   "live_liq_usd": 184621,
+   "live_chg24": -5.08
   },
   {
    "stars": 2,
@@ -3284,7 +3284,7 @@
    "live_mcap_usd": 3872,
    "live_vol_usd": 1389,
    "live_liq_usd": 4136,
-   "live_chg24": -43.14
+   "live_chg24": -41.82
   },
   {
    "stars": 1,
@@ -3317,7 +3317,7 @@
    "live_mcap_usd": 4700,
    "live_vol_usd": 1723,
    "live_liq_usd": 4745,
-   "live_chg24": -5.27
+   "live_chg24": -6.43
   },
   {
    "stars": 1,
@@ -3350,7 +3350,7 @@
    "live_mcap_usd": 1940,
    "live_vol_usd": 1,
    "live_liq_usd": 3892,
-   "live_chg24": 0.0
+   "live_chg24": 1.36
   },
   {
    "stars": 1,
@@ -3380,10 +3380,10 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/xlayer/0x7d108e8812bccface2574644a8b705fbc3f0f204_888.webp",
-   "live_mcap_usd": 232020,
-   "live_vol_usd": 174947,
-   "live_liq_usd": 45683,
-   "live_chg24": -6.89
+   "live_mcap_usd": 227810,
+   "live_vol_usd": 165740,
+   "live_liq_usd": 45523,
+   "live_chg24": 3.48
   },
   {
    "stars": 1,
@@ -3416,7 +3416,7 @@
    "live_mcap_usd": 2710,
    "live_vol_usd": 363,
    "live_liq_usd": 3457,
-   "live_chg24": -29.78
+   "live_chg24": -26.6
   },
   {
    "stars": 1,
@@ -3446,9 +3446,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "live_mcap_usd": 4500,
-   "live_vol_usd": 3942,
+   "live_vol_usd": 3911,
    "live_liq_usd": 4188,
-   "live_chg24": -44.73
+   "live_chg24": -38.47
   },
   {
    "stars": 1,
@@ -3477,10 +3477,10 @@
    "first_mcap_usd": 22863,
    "tier": "地板下（<$120K）",
    "resonance": true,
-   "live_mcap_usd": 27167,
-   "live_vol_usd": 18715,
-   "live_liq_usd": 11989,
-   "live_chg24": 10.67
+   "live_mcap_usd": 27701,
+   "live_vol_usd": 18736,
+   "live_liq_usd": 12130,
+   "live_chg24": 29.87
   },
   {
    "stars": 1,
@@ -3510,9 +3510,9 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "live_mcap_usd": 4653,
-   "live_vol_usd": 2409,
+   "live_vol_usd": 2311,
    "live_liq_usd": 4316,
-   "live_chg24": -43.41
+   "live_chg24": -46.64
   },
   {
    "stars": 1,
@@ -3545,7 +3545,7 @@
    "live_mcap_usd": 4785,
    "live_vol_usd": 381,
    "live_liq_usd": 1735,
-   "live_chg24": -1.5
+   "live_chg24": -3.74
   },
   {
    "stars": 1,
@@ -3578,7 +3578,7 @@
    "live_mcap_usd": 9739,
    "live_vol_usd": 111,
    "live_liq_usd": 9749,
-   "live_chg24": 1.63
+   "live_chg24": 0.9
   },
   {
    "stars": 3,
@@ -3608,10 +3608,10 @@
    "tier": "早期档（$120K–$500K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicrrwntsw4nvpubf6hw4he3o5zaywwiopfunjlfmz5mi2lceikpom",
-   "live_mcap_usd": 421960,
-   "live_vol_usd": 70881,
-   "live_liq_usd": 61552,
-   "live_chg24": 59.91
+   "live_mcap_usd": 418142,
+   "live_vol_usd": 70685,
+   "live_liq_usd": 61316,
+   "live_chg24": 55.81
   },
   {
    "stars": 2,
@@ -3641,10 +3641,10 @@
    "tier": "地板下（<$120K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreihupdp65bcbxtudooiqbj2o4itsdve43bczutivecpxs2pohhdqdq",
-   "live_mcap_usd": 8360,
+   "live_mcap_usd": 8298,
    "live_vol_usd": 4546,
-   "live_liq_usd": 6708,
-   "live_chg24": -46.48
+   "live_liq_usd": 6692,
+   "live_chg24": -47.22
   },
   {
    "stars": 2,
@@ -3673,10 +3673,10 @@
    "first_mcap_usd": 68262,
    "tier": "地板下（<$120K）",
    "resonance": true,
-   "live_mcap_usd": 6868,
-   "live_vol_usd": 10477,
-   "live_liq_usd": 6755,
-   "live_chg24": -28.89
+   "live_mcap_usd": 6764,
+   "live_vol_usd": 10416,
+   "live_liq_usd": 6749,
+   "live_chg24": -26.0
   },
   {
    "stars": 2,
@@ -3707,9 +3707,9 @@
    "resonance": true,
    "image": "https://www.iconaves.com/token_icon/xlayer/0xa3382264c05ab4d5355f0d822c620bc1c090f204.webp",
    "live_mcap_usd": 17892,
-   "live_vol_usd": 32206,
-   "live_liq_usd": 11021,
-   "live_chg24": -52.13
+   "live_vol_usd": 32057,
+   "live_liq_usd": 10763,
+   "live_chg24": -49.59
   },
   {
    "stars": 2,
@@ -3745,9 +3745,9 @@
    ],
    "sender": "哎",
    "live_mcap_usd": 53070,
-   "live_vol_usd": 50406,
-   "live_liq_usd": 19375,
-   "live_chg24": 2.28
+   "live_vol_usd": 48347,
+   "live_liq_usd": 19367,
+   "live_chg24": -12.45
   },
   {
    "stars": 1,
@@ -3780,7 +3780,7 @@
    "live_mcap_usd": 4833,
    "live_vol_usd": 6,
    "live_liq_usd": 953,
-   "live_chg24": 0.0
+   "live_chg24": -1.08
   },
   {
    "stars": 1,
@@ -3813,7 +3813,7 @@
    "live_mcap_usd": 5710,
    "live_vol_usd": 1179,
    "live_liq_usd": 2591,
-   "live_chg24": -13.94
+   "live_chg24": -12.89
   },
   {
    "stars": 1,
@@ -3876,10 +3876,10 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/solana/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump_888.webp",
-   "live_mcap_usd": 1273992,
-   "live_vol_usd": 265804,
-   "live_liq_usd": 107506,
-   "live_chg24": -29.15
+   "live_mcap_usd": 1292561,
+   "live_vol_usd": 266261,
+   "live_liq_usd": 108370,
+   "live_chg24": -26.65
   },
   {
    "stars": 1,
@@ -3910,9 +3910,9 @@
    "resonance": true,
    "image": "https://www.iconaves.com/token_icon/bsc/0x1c049fbaecec99a4a22c81c41a1ca882b5167777.webp",
    "live_mcap_usd": 17833,
-   "live_vol_usd": 20483,
+   "live_vol_usd": 20602,
    "live_liq_usd": 17747,
-   "live_chg24": -4.43
+   "live_chg24": -4.16
   },
   {
    "stars": 2,
@@ -3941,10 +3941,10 @@
    "first_mcap_usd": 96065,
    "tier": "地板下（<$120K）",
    "resonance": true,
-   "live_mcap_usd": 44400,
-   "live_vol_usd": 24574,
-   "live_liq_usd": 21414,
-   "live_chg24": -53.13
+   "live_mcap_usd": 44670,
+   "live_vol_usd": 24630,
+   "live_liq_usd": 21491,
+   "live_chg24": -53.0
   },
   {
    "stars": 1,
@@ -3976,9 +3976,9 @@
    "live_mcap_usd": 1809,
    "live_vol_usd": 130,
    "live_liq_usd": 3719,
-   "live_chg24": -8.67
+   "live_chg24": -8.64
   }
  ],
  "updated_at": "2027-01-01 21:01 CST",
- "price_updated_at": "2027-01-02 00:24 CST"
+ "price_updated_at": "2027-01-02 00:34 CST"
 }
