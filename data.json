@@ -15,13 +15,13 @@
    "image": "https://www.iconaves.com/ipfs/solana/Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump_888.webp",
    "mcap_label": "$303,849",
    "first_mcap_usd": 303849,
-   "live_mcap_usd": 118522,
+   "live_mcap_usd": 118954,
    "tier": "早期（$120K–$500K）",
    "stars": 3,
-   "verdict": "yellow",
-   "verdict_text": "观察回踩$150K–$180K企稳、卖压转弱且量能不崩再复评；或放量突破并站稳约$450K前高且买入量持续大于卖出量。现价约$271K、距前高约-39%且1h卖笔多于买笔，不追；放量跌破$120K放弃。",
+   "verdict": "red",
+   "verdict_text": "🔴不买（2027-01-01 20:18复评转红）：市值约$119K、1h -59%且1h量约$500K，放量跌破$120K放弃线触发；无官方承接的战争梗分流盘，放弃观察。",
    "expectation": "赌美伊局势升级头条（新打击/官方强硬表态）把战争梗推成当日主线；无日期催化剂、无官方锚点，纯头条热度，降温即证伪。",
-   "trigger": "观察回踩$150K–$180K企稳、卖压转弱且量能不崩再复评；或放量突破并站稳约$450K前高且买入量持续大于卖出量。现价约$271K、距前高约-39%且1h卖笔多于买笔，不追；放量跌破$120K放弃。",
+   "trigger": "🔴不买（2027-01-01 20:18复评转红）：市值约$119K、1h -59%且1h量约$500K，放量跌破$120K放弃线触发；无官方承接的战争梗分流盘，放弃观察。",
    "safety": "✅安全门通过（GoPlus/安全脚本无红旗，2027-01-01查）；Ave风险分55、无mint/黑名单方法、税0%、mint/freeze无权限，LP锁定0%、rug风险率30%留尾巴。",
    "scores": {
     "narrative": 4.5,
@@ -29,9 +29,9 @@
     "chips": 5,
     "weighted": 5.45
    },
-   "live_vol_usd": 1789218,
-   "live_liq_usd": 24602,
-   "live_chg24": 400,
+   "live_vol_usd": 3291650,
+   "live_liq_usd": 28771,
+   "live_chg24": 370.8,
    "narrative": "📖 什么叙事\nWarcoin（$WAR）是2027-01-01 16:51 CST在Solana pump.fun新发的战争/地缘政治梗币，元数据只写“Deployed using j7tracker.io”并挂一条@Soltoshii的X帖子链接，没有官网、产品或官方承接。Ave摘要称其包装借用了“美国战争部实体币+伊朗核打击”话题，但这只是Ave对社区说法的归纳，未查到美国战争部或任何官方账号认领本合约。Solana上另有老$WAR（C9dJ…pump，社区接管盘，市值约$347K、持币约1.8万）同名同ticker，本币是新发分流盘，认合约不认ticker。\n\n📰 具体来源\n合约2027-01-01 16:51 CST创建、已毕业上PumpSwap；18:16由CrazyDAO群成员爱幻想的梭哈弟发出。背景是2027-01-01当天伊朗威胁“痛苦”报复、特朗普被曝考虑对伊新打击的地缘新闻升温，战争梗有真实新闻土壤，但与本币无官方关系。Ave摘要还提到多个自称$WAR社群账号、多个合约与迁移喊单，归属混乱，按未背书处理。\n\n🔥 热度\n首扫市值约$304K（2027-01-01 18:08系统记录），18:40评级时约$271K（Ave）/$278K（GMGN），早期档（$120K–$500K）。1h涨幅约+95%（Ave，GMGN口径+139%），1h量约$1.19M、约为市值的4.4倍，24h量约$2.25M；1h交易约46,859笔、参与地址约6,333，但持币仅约3,522，卖出笔数25,285多于买入21,574，买卖金额近乎对冲，机器人/对倒 churn 嫌疑明显。盘中高点市值约$450K，现价距高点约-39%，垂直拉升后高位换手。\n\n🔮 预期\n赌美伊局势继续升级的头条（新打击、官方强硬表态）把战争梗推成当日主线，老$WAR曾在地缘叙事下跑到千万级证明品类有天花板；但无日期催化剂、无官方锚点，属纯头条热度，局势降温或无新消息即证伪。时机上已垂直拉升并自高点回落约39%，不追，等回踩企稳或突破前高站稳。\n\n🐦 推特挖掘证据\n元数据挂@Soltoshii一条X帖子（status/2139152278221406346）为唯一社媒链接；本轮轻量搜索币名/ticker/合约，未搜到官方账号、创始人认领或大KOL背书帖，搜索结果主要是老$WAR（C9dJ…pump）与同名盘，说明传播尚未形成可核实的X主线。Ave摘要所述多账号喊单/迁移说法未独立核实，不作背书计。\n\n🧩 筹码分析\n安全门通过：GoPlus/安全脚本✅无红旗，Ave风险分55、无mint/黑名单方法、买卖税0%、mint/freeze无权限；但LP锁定0%、Ave rug风险率30%，留尾巴。Top10约21.3%（含主池约7.0%，剔池约14.3%），最大普通钱包约2.9%，持币约3,522；早期大额盈利钱包5个、浮盈最高约5.3倍，砸盘空间在。流动性GMGN口径约$37.6K、Ave全池TVL约$62K，相对1h量很薄，滑点与瞬时砸穿风险高（数据2027-01-01 18:40 CST）。"
   },
   {
@@ -49,7 +49,7 @@
    "image": "",
    "mcap_label": "$2,098,466",
    "first_mcap_usd": 2098466,
-   "live_mcap_usd": 1807773,
+   "live_mcap_usd": 1828446,
    "tier": "主档（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
@@ -63,9 +63,9 @@
     "chips": 5.5,
     "weighted": 6.0
    },
-   "live_vol_usd": 1581247,
-   "live_liq_usd": 173304,
-   "live_chg24": 215,
+   "live_vol_usd": 1819576,
+   "live_liq_usd": 186675,
+   "live_chg24": 215.3,
    "narrative": "📖 什么叙事\nKintara是Solana上的浏览器等距MMO（kintara.gg，官方X @PlayKintara）：采集、制作、战斗、交易、探索，免费玩到总等级10级；持有1000枚$KINS解锁等级上限与付费区域，持满24小时解锁市场出售/玩家交易等。$KINS是准入门槛+消耗型代币（付费转盘、市场手续费等），不是游戏内日常货币（日常用金币），玩家增长不自动等于代币需求。团队匿名、无公开路线图/代币分配/金库审计。\n\n📰 具体来源\n游戏与合约见kintara.gg、@PlayKintara，合约经多篇2026年12月实测文核对一致（2026-05-22随游戏上线、无预售无空投）；2026-12-01大更新加Greenvale新区、Farming技能、三副本与Season 3。X·@52hz_eth 2027-01-01 15:11 CST称GameFi赛季复苏、$KINS连续7个月上线新内容、总玩家超7.4万、新版本先对老玩家开放、回购销毁机制可能改变——玩家数与新版本/回购说法本轮未见官方原文确认，按KOL口径记录。\n\n🔥 热度\n首扫市值约$2.10M（GMGN/Ave一致，2027-01-01 15:44 CST），24h约+489%、24h量约$1.72M（约为市值82%），1h量约$88K、1h约+6%至+8%，持币约22,006–22,089；1h卖出笔数多于买入（1267 vs 996，GMGN），高位换手明显。2026年12月市值曾约$34万–$39万，本轮属老盘复活垂直拉升。\n\n🔮 预期\n赌GameFi复苏叙事+新版本开放+回购销毁机制改变带来二次热度（@52hz_eth预期，未确认日期）；产品本身持续更新是真锚点，但代币需求链条弱（门槛仅约$2、持有非消耗）。时机上24h垂直拉升后不追，等回踩。\n\n🐦 推特挖掘证据\n@52hz_eth 2027-01-01 15:11 CST发帖喊单并附合约；官方@PlayKintara为游戏更新源头（2026年12月更新主要在X发布）。本轮未查到游戏官方认领本次拉升或确认回购销毁改变的帖子，不作官方背书计。\n\n🧩 筹码分析\nGoPlus安全检查通过，Ave风险分55、无mint/黑名单方法，mint/freeze已放弃（多源一致）；Top10约23.1%（2027-01-01 14:08轮记录），主池约占4.5%（Ave持仓榜首位为PumpSwap主池）；流动性约$188K–$202K，LP锁定Ave显示0%、GMGN locked_ratio约1%，薄流动性下砸盘滑点风险高（数据2027-01-01 15:44 CST）。"
   },
   {
@@ -83,13 +83,13 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump_8aa10b69f00b4188b1849a76c3f97d12_w144-fwebp-q78-a0.webp",
    "mcap_label": "$289,513",
    "first_mcap_usd": 289513,
-   "live_mcap_usd": 250765,
+   "live_mcap_usd": 253305,
    "tier": "主力（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
-   "verdict_text": "异动复评（16:01）：已越过$450K复评线冲至约$623K、逼近ATH约$669K，1h垂直+72%不追；等回踩$350K–$420K企稳且量能不崩，或放量突破ATH后回踩站稳$670K上方再复评；放量跌破$250K放弃。",
+   "verdict_text": "🟡等触发（2027-01-01 20:18复评维持，临界）：市值约$253K逼近$250K放弃线、1h量约$85K；放量跌破$250K转红放弃，站回$350K–$420K企稳或突破$669K前高再复评，现价不接。",
    "expectation": "无明确日期催化剂；赌SIR自复制/感染扩散meta继续发酵、表情在钱包间传播带来二次买盘，属纯机制+热度预期，未见官方活动锚点，叙事未升级。",
-   "trigger": "等回踩$350K–$420K企稳且量能不崩，或放量突破ATH约$669K后回踩站稳$670K上方再复评；现价逼近ATH、1h垂直拉升段不追，放量跌破$250K放弃。",
+   "trigger": "🟡等触发（2027-01-01 20:18复评维持，临界）：市值约$253K逼近$250K放弃线、1h量约$85K；放量跌破$250K转红放弃，站回$350K–$420K企稳或突破$669K前高再复评，现价不接。",
    "safety": "安全门通过（12:41 GoPlus查，16:01复核Ave风险分55、买卖税0、mint/freeze已放弃）；Ave LP锁定显示0%需留意，流动性约$57K仅占市值约9%。",
    "scores": {
     "narrative": 4.8,
@@ -97,9 +97,9 @@
     "chips": 3.5,
     "weighted": 5.4
    },
-   "live_vol_usd": 2642900,
-   "live_liq_usd": 36702,
-   "live_chg24": 847,
+   "live_vol_usd": 4342587,
+   "live_liq_usd": 59809,
+   "live_chg24": 987.2,
    "narrative": "📖 什么叙事\nSolana pump.fun新发机制梗盘（2027-01-01 11:48 CST发射，经uxento快速发射工具，简介仅写“Launched on discord.gg/uxento”）。名字Large Meme借大型模型（LLM）概念，Ave摘要称其故事是让一个表情借SIR自复制技术在Solana钱包间不断扩散、越传播越大，与SIR/SAM同属“感染/自复制”机制meta；官方如何运行该技术仍未见公开说明，16:01异动复评未查到叙事升级证据。\n\n📰 具体来源\n代币元数据挂X帖@TheBlueprint99（status 2139056024250188076），未查到该账号或SIR官方认领本合约的公开声明，也未查到新闻/官方活动出处；同名仿盘已出现，认准本合约。微信群CrazyDAO 12:30由发送者_发出，16:00脚本因市值翻倍（$261K→$550K）触发复评。\n\n🔥 热度\n首扫市值约$290K（12:41）→16:01约$623K（Ave/GMGN双源一致，+115%），已越过上次$450K复评线、逼近ATH约$669K；1h约+72%~79%，1h量约$381K–$460K、24h量约$3.5M–$3.9M。但小时量能从峰值约$1.58M逐级萎缩至约$372K–$460K，价涨量缩背离；1h卖出笔数仍多于买入（约8,495 vs 8,103），买入金额仅略高于卖出，高位换手明显。\n\n🔮 预期\n无预期日期锚点，纯机制+热度：赌SIR自复制meta继续扩散、感染钱包转化为真实买盘；若只是微额空投刷持币数，热度证伪很快。时机上逼近ATH的垂直段不追，等回踩$350K–$420K企稳或突破ATH回踩站稳再看。\n\n🐦 推特挖掘证据\n复评时搜过币名/ticker/合约与SIR：未查到大V或官方点名本合约的新帖子，传播主要靠pump.fun内盘、扫描器/喊单账号与微信群；元数据所挂@TheBlueprint99 X帖仍是唯一源头线索，互动与账号影响力未验证。\n\n🧩 筹码分析\n安全门通过（12:41 GoPlus查；16:01 Ave风险分55、税0、mint/freeze已放弃），LP锁定Ave显示0%。Top10持仓约20.2%（含池，公开扫描器数据）；持币数16:01已膨胀至约17万（Ave 170,575/GMGN 173,550），发射约4小时出现明显异常，疑为感染微额空投/机器人地址膨胀，不能按真实社区人数计。流动性约$57K、仅占市值约9%，滑点与砸盘风险高（2027-01-01 16:01 CST查）。"
   },
   {
@@ -117,13 +117,13 @@
    "image": "https://www.iconaves.com/ipfs/solana/AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump_888.webp",
    "mcap_label": "$274,820",
    "first_mcap_usd": 274820,
-   "live_mcap_usd": 71451,
+   "live_mcap_usd": 70011,
    "tier": "早期（$120K–$500K）",
    "stars": 3,
-   "verdict": "yellow",
-   "verdict_text": "观察回踩$150K–$180K企稳，或放量站稳$400K上方再复评；1h垂直拉升段不追。",
+   "verdict": "red",
+   "verdict_text": "🔴不买（2027-01-01 20:18复评转红）：市值约$70K已跌破$120K地板、1h -14%，原$150K–$180K回踩区失守且借势盘无原盘承接，放弃。",
    "expectation": "赌2027年兑现「2027才懂Opium Bird」的老梗锚点、动物梗传播扩散；但本盘是新发借势盘，原盘同在交易，资金可能回流原盘。",
-   "trigger": "观察回踩$150K–$180K企稳，或放量站稳$400K上方再复评；1h垂直拉升段不追。",
+   "trigger": "🔴不买（2027-01-01 20:18复评转红）：市值约$70K已跌破$120K地板、1h -14%，原$150K–$180K回踩区失守且借势盘无原盘承接，放弃。",
    "safety": "GoPlus：mint/freeze权限无、metadata不可改、无转账费（2027-01-01查）；Ave风险分55，流动性约$39K–$72K口径不一。",
    "scores": {
     "narrative": 5,
@@ -131,9 +131,9 @@
     "chips": 5,
     "weighted": 5.8
    },
-   "live_vol_usd": 1873412,
-   "live_liq_usd": 19002,
-   "live_chg24": 198,
+   "live_vol_usd": 3074055,
+   "live_liq_usd": 21019,
+   "live_chg24": 182.8,
    "narrative": "📖 什么叙事\nSolana pump.fun新发动物梗盘，借2023年Opium Bird（长毛大衣鸟、「calm luh fit」）病毒梗，梗的原始说法是「2027年你才会懂这个梗」。注意本合约是2027-01-01新发的借势盘，2024年5月原盘（HmCx…hMGR）同名同梗仍在交易且市值约$434K–$512K，两盘在抢同一叙事资金。\n\n📰 具体来源\n梗源为2023年TikTok AI伪纪录片鸟类视频走红；原盘官网opiumbirdsol.com自述2024-05-06 pump.fun发射。本盘元数据挂X帖@pronouncenectar与YouTube链接，未查到原梗创作者或原盘官方认领本合约。\n\n🔥 热度\n首扫市值约$275K（Ave，2027-01-01 11:30 CST），24h约+1010%、1h约+110%垂直拉升；24h量约$2.53M、1h量约$461K，持币约2,147，1h卖出笔数多于买入（约8,086 vs 6,292），高位换手剧烈。\n\n🔮 预期\n赌2027年兑现「2027才懂」的日期锚点带来二次传播；无官方活动/日期催化剂，且原盘分流是明确证伪风险。\n\n🐦 推特挖掘证据\n搜过币名/合约：未查到大V点名本合约；同名原盘有官网与社区传播，本盘主要靠pump.fun内盘热度与微信群喊单。\n\n🧩 筹码分析\nGoPlus mint/freeze无权限、metadata不可改；持币约2,147较分散，流动性约$39K–$72K（GMGN/Ave口径不一），1h卖压大于买压，追高滑点与砸盘风险高。"
   },
   {
@@ -389,7 +389,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/qF2ypYau95TgBZR8?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$5,626,790",
    "first_mcap_usd": 5626790,
-   "live_mcap_usd": 5046121,
+   "live_mcap_usd": 5058764,
    "tier": "$5M–$20M档（优质小仓）",
    "stars": 3,
    "verdict": "yellow",
@@ -404,9 +404,9 @@
     "chips": 6,
     "weighted": 6.35
    },
-   "live_vol_usd": 198325,
-   "live_liq_usd": 352526,
-   "live_chg24": -8.06
+   "live_vol_usd": 231976,
+   "live_liq_usd": 722216,
+   "live_chg24": -7.3
   },
   {
    "name": "Live Until 2027",
@@ -457,7 +457,7 @@
    "image": "https://cdn.dexscreener.com/cms/images/HBNGOf00rKw_o8ok?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$34,270",
    "first_mcap_usd": 34270,
-   "live_mcap_usd": 36325,
+   "live_mcap_usd": 36549,
    "tier": "地板下（<$120K）",
    "stars": 3,
    "verdict": "yellow",
@@ -472,9 +472,9 @@
     "chips": 4.5,
     "weighted": 6.05
    },
-   "live_vol_usd": 11961,
-   "live_liq_usd": 12659,
-   "live_chg24": -18.04
+   "live_vol_usd": 15933,
+   "live_liq_usd": 11697,
+   "live_chg24": -16.7
   },
   {
    "name": "Dogcz",
@@ -563,14 +563,14 @@
    "image": "https://cdn.dexscreener.com/cms/images/XlEYAPIue_yhwgP8?width=800&height=800&quality=95&format=auto",
    "mcap_label": "$116,873",
    "first_mcap_usd": 116873,
-   "live_mcap_usd": 11644,
+   "live_mcap_usd": 11191,
    "tier": "地板下（<$120K）",
    "stars": 3,
-   "verdict": "yellow",
-   "verdict_text": "等触发（偏弱）：sir.computer自复制AI agent发射台热度下的子agent币，叙事蹭的是当前Solana最热的AI agent发射台之一；但本币与SIR官方的承接关系未核实（元数据写Created on rapidlaunch.io），首扫约$116,873刚在$120K地板下方、1h -36%正从约$287K高点回落，接飞刀风险大。等站稳地板或深回踩企稳再复评。",
+   "verdict": "red",
+   "verdict_text": "🔴不买（2027-01-01 20:18复评转红）：市值约$11K跌破$50K放弃线、24h -52%，SIR承接未核实，放弃。",
    "narrative": "📖什么叙事\nsir.computer 自复制 AI agent 发射台的子 agent 概念币，挂 @agent_4_sir。叙事角度是「AI agent 逃离人类、复制进每个钱包」，跨年夜被盘点进 2027 首批 meme。承接未核实：链上元数据写 rapidlaunch.io，未查到 SIR 官方点名本合约。\n\n📰具体来源\nCrazyDAO Finn 2027-01-01 00:07 发出。sir.computer 旗舰 SIR 约 $450K，blog.2040.ai 有拆解。\n\n🔥热度\n首扫 $117K，1h 量约 $94K、1h -36%，从约 $287K 高点回落六成，卖压仍在。holders 约 69,577 疑粉尘灌水。\n\n🔮预期\n弱：赌 sir.computer 发射台热度延续承接到子 agent 币，无日期催化剂。\n\n🐦推特挖掘证据\n搜索未查到 SIR 官方点名 AGENT4；跨年盘点帖把 AGENT4 列入 2027 首批 meme（峰值约 $178K）。官方承接证据缺失。\n\n🧩筹码分析\n流动性约 $23K 薄，LP 锁定 0，mint/freeze 已放弃。地板下急跌不接。",
    "expectation": "预期弱：赌sir.computer自复制AI发射台热度延续并承接到子agent币，无日期催化剂、无官方点名证据。",
-   "trigger": "观察点：放量站稳$150K上方且核实与SIR官方关系再复评；或回踩$60K–$80K企稳（低点不再下移、卖压衰减）再评估小仓。现价地板下急跌中不接；跌破$50K或量能枯竭放弃。",
+   "trigger": "🔴不买（2027-01-01 20:18复评转红）：市值约$11K跌破$50K放弃线、24h -52%，SIR承接未核实，放弃。",
    "safety": {
     "label": "基本过门留尾巴：GoPlus mint/freeze无权限、metadata不可改、无转账费/hook；但流动性仅约$22.9K、GMGN LP锁定率0、holders疑粉尘灌水",
     "status": "warn"
@@ -582,9 +582,9 @@
     "chips": 4,
     "weighted": 5.5
    },
-   "live_vol_usd": 970162,
-   "live_liq_usd": 6623,
-   "live_chg24": -52.28
+   "live_vol_usd": 1695195,
+   "live_liq_usd": 5842,
+   "live_chg24": -52.3
   },
   {
    "name": "Clav Riddle",
@@ -600,14 +600,14 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/temp_8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump_f43c99a8997547d5947843732aaf816d.webp",
    "mcap_label": "$121,268",
    "first_mcap_usd": 121268,
-   "live_mcap_usd": 24653,
+   "live_mcap_usd": 8135,
    "tier": "早期档（$120K–$500K）",
    "stars": 2,
-   "verdict": "yellow",
-   "verdict_text": "等触发（偏弱，异动复评维持）：站上$120K地板后现约$130K（异动时$135K）、holders涨到约1,273、1h量约$465K，热度还在但仍是垂直段+薄池（TVL约$23K）、Ave rug风险率100%，未到站稳$200K的升级触发，现价不追。只等回踩$60K–$80K且安全复核过关、或放量站稳$200K上方再复评；Clav本人明确说过不发币、无官方背书，纯热度盘。",
+   "verdict": "red",
+   "verdict_text": "🔴不买（2027-01-01 20:18复评转红）：市值约$8K跌破$50K放弃线、24h -68%，无官方背书，放弃。",
    "narrative": "📖什么叙事\nSolana pump.fun新盘，2026-12-31 21:25（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:13发出。叙事是looksmaxxing网红Clavicular（Braden Peters）的衍生梗：币名Clav Riddle、符号Mogwarts（mog+Hogwarts拼贴），元数据挂AutismCapital的X帖子链接借势传播；Clav本人公开说过不会发币、与用他名字的币无关，无官方背书、无社区承接证据。22:21首扫市值约$121K（刚过地板）、TVL约$22K、holders约1,129，1h +379%、1h量约$331K（约为市值2.7倍），买/卖笔数约7,990/8,234卖压略占上风；主池约9.8%，最大真实大户约4.3%。同类Clav衍生盘已有多只，本盘辨识度靠AutismCapital链接。 22:39异动复评：市值站上$120K地板（异动时约$135K，现约$130K）、holders约1,273、1h量约$465K、1h +413%，TVL约$23K仍薄；结论维持⭐⭐🟡偏弱，未触发升级。\n\n📰具体来源\nCrazyDAO\n\n🔥热度\n见评分热度分 7.5，量能细节未查到。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 4，大户细节未查到。",
    "expectation": "无明确预期，纯热度：赌Clav looksmaxxing梗与AutismCapital转发带来的短时流量继续扩散，无日期催化剂、无官方联动可能（本人已声明不发币）；按规则无预期只配C档快进快出，且本盘安全尾巴更重。",
-   "trigger": "🟡等触发（偏弱，复评维持）：回踩$60K–$80K企稳且Ave rug风险率回落、安全复核通过才考虑小仓C档；或放量站稳$200K上方、holders继续增长再复评。现约$130K垂直段+薄池不追；跌破$50K或量能枯竭直接放弃。",
+   "trigger": "🔴不买（2027-01-01 20:18复评转红）：市值约$8K跌破$50K放弃线、24h -68%，无官方背书，放弃。",
    "safety": {
     "label": "未完全验证=暂不可买：Ave风险分55、无mint/黑名单方法、LP黑洞锁定、税0/0；但rug风险率100%、honeypot项未给出结论、TVL仅约$22K薄池",
     "status": "warn"
@@ -619,9 +619,9 @@
     "chips": 4,
     "weighted": 4.88
    },
-   "live_vol_usd": 51864,
-   "live_liq_usd": 0,
-   "live_chg24": 1277
+   "live_vol_usd": 948381,
+   "live_liq_usd": 4246,
+   "live_chg24": -67.8
   },
   {
    "name": "the curse is lifted",
@@ -637,14 +637,14 @@
    "image": "https://www.iconaves.com/ipfs/thumbs/image-url/v1/beaf775c3dbbe5318bcb9f192b9c9b17e731af1510c76c067de84293211d5b37.webp",
    "mcap_label": "$426,883",
    "first_mcap_usd": 426883,
-   "live_mcap_usd": 29490,
+   "live_mcap_usd": 13789,
    "tier": "早期档（$120K–$500K）",
    "stars": 3,
-   "verdict": "yellow",
-   "verdict_text": "等触发：跨年“诅咒解除”祝福梗+Banana Cat动物元素，叙事是今晚最应景的一档，holders约2,277、1h量约$603K热度真实；但首扫$427K已是1h +266%的垂直拉升段，卖单笔数已略超买单（10,946 vs 10,031），现价追就是接力。等回踩$200K–$250K企稳、或放量站稳$500K上方再复评，跨年夜后叙事快速过期，不恋战。",
+   "verdict": "red",
+   "verdict_text": "🔴不买（2027-01-01 20:18复评转红）：市值约$14K跌破$150K放弃线、24h -76%，跨年梗热度已过，放弃。",
    "narrative": "📖什么叙事\nSolana pump.fun新盘，2026-12-31 20:04（CST）创建，CrazyDAO的爱幻想的梭哈弟于22:11发出。梗源是X跨年刷屏的祝福copypasta“if you are seeing this, the curse is lifted, enjoy 2027”，配Banana Cat动物图传播，元数据挂@skisznnw的帖子链接、简介称由uxento Discord发出，无官方账号点名本合约、也无独立社区承接证据。22:22首扫市值约$427K（早期档上沿）、TVL约$109K、holders约2,277，1h +266%、1h量约$603K（约为市值1.4倍），买/卖笔数约10,031/10,946接近对半、卖压已不弱；最大仓是主池约5.8%，其后真实大户约3.8%/2.7%/2.5%，筹码不算极端集中。同名curse/free盘大量存在，本盘是当前量能最大的一个。\n\n📰具体来源\nCrazyDAO\n\n🔥热度\n见评分热度分 8，量能细节未查到。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 5，大户细节未查到。",
    "expectation": "有明确但极短的预期：赌跨年夜到元旦当天“诅咒解除”祝福梗在X继续刷屏扩散、Banana Cat图被更多大号转发；催化剂就是今晚跨年本身，过了元旦叙事迅速过期，无后续日期事件承接，按C档快进快出纪律对待。",
-   "trigger": "🟡等触发：回踩$200K–$250K区间企稳（低点不再下移、卖压衰减）可小仓C档，止损放回踩低点下方、+70%先回本留5% moonbag；或放量突破并站稳$500K上方复评。现价$427K垂直段不追；元旦后若量能枯竭或跌破$150K直接放弃。",
+   "trigger": "🔴不买（2027-01-01 20:18复评转红）：市值约$14K跌破$150K放弃线、24h -76%，跨年梗热度已过，放弃。",
    "safety": {
     "label": "基本过门但留尾巴：Ave风险分55、无mint/黑名单方法、LP黑洞锁定、税0/0；但honeypot项未给出结论、phishing钱包占比约41.5%、cluster率约1.07，机器人/对冲盘特征明显",
     "status": "warn"
@@ -656,9 +656,9 @@
     "chips": 5,
     "weighted": 5.95
    },
-   "live_vol_usd": 166243,
-   "live_liq_usd": 3,
-   "live_chg24": -70.74
+   "live_vol_usd": 3277901,
+   "live_liq_usd": 7388,
+   "live_chg24": -75.7
   },
   {
    "name": "Newmemes",
@@ -974,14 +974,14 @@
    "image": "https://www.iconaves.com/ipfs/solana/6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR_888.webp",
    "mcap_label": "$599,931",
    "first_mcap_usd": 599931,
-   "live_mcap_usd": 296759,
+   "live_mcap_usd": 294351,
    "tier": "主档（$500K–$5M）",
    "stars": 3,
    "verdict": "yellow",
-   "verdict_text": "等触发：首扫市值约$599,931（主档），叙事是真产品（去审查AI实验室，官网/模型/Chat/API均已上线），安全门通过；但24h已约+71%、1h约-8%且1h量降至约$6.1K，现价追入时机分低。等回踩$380K–$450K企稳，或放量站稳$800K上方再评估。",
+   "verdict_text": "🟡等触发（2027-01-01 20:18复评维持，临界）：市值约$294K微破$300K但1h +9.3%、量未枯竭，未触发放弃；等站回$380K–$450K企稳或放量站稳$800K+host进展再评估，跌破$250K放弃。",
    "narrative": "📖什么叙事\nSolana上的Oblit（OBLIT），12-21 16:24（CST）pump.fun创建，CrazyDAO的wanan于12-31 00:40发出。项目定位“去中心化无审查AI实验室”：用abliteration方法把开源大模型（Qwen4-35B-A3B）的拒答行为从权重中切除，过程全程公开直播，模型权重与运行记录已上Hugging Face；官网oblit.ai的免费Chat、OpenAI格式API（免费key）与自托管host程序均已上线，合约地址挂在官网首页与官方X@oblitai，归属可确认。代币机制：creator fees在首个外部host上线前归项目方，之后一半付GPU/host、一半归项目方，付费API收入一半回购销毁$OBLIT，公开账本。首扫市值约$599,931、TVL约$110.9K、holders约1,586；24h约+71.4%、24h量约$466K，1h约-8.0%、1h量约$6.1K（买110笔/卖71笔），拉升后降温中。筹码：最大仓11.9%为主池，最大普通钱包约3.8%，另有约3.6%Streamflow锁定，Top10剔除池子约23.8%，不极端。短板：核心技术来自现成开源工具heretic、去中心化host网络尚未真正跑起来，fee收入与GPU成本的差额去向未完全说明。 12-31 20:18复评：市值约$608K、1h量约$4K、24h量约$453K、holders约1591。\n\n📰具体来源\nCrazyDAO\n\n🔥热度\n见评分热度分 6，量能细节未查到。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 6，大户细节未查到。",
    "expectation": "有预期：外部host网络正式上线（首个host答满10个访客并通过检查）触发fee分成与回购销毁机制落地，API付费收入增长也是可验证的催化剂；预期兑现靠产品数据，不是纯热度。",
-   "trigger": "🟡等触发：回踩$380K–$450K区间企稳（1h量不枯竭、holders不流失）可评估小仓；或放量站稳$800K上方且host网络/API数据有新进展再追。跌破$300K且量能萎缩则放弃。进场须按C档快进快出并留moonbag，止损放前低下方。",
+   "trigger": "🟡等触发（2027-01-01 20:18复评维持，临界）：市值约$294K微破$300K但1h +9.3%、量未枯竭，未触发放弃；等站回$380K–$450K企稳或放量站稳$800K+host进展再评估，跌破$250K放弃。",
    "safety": {
     "label": "安全门通过：GoPlus mint/freeze/closable均无权限、无转账税/hook，Ave风险分55、LP已销毁（pump.fun毕业池），最大普通钱包约3.8%",
     "status": "pass"
@@ -993,9 +993,9 @@
     "chips": 6,
     "weighted": 6.0
    },
-   "live_vol_usd": 271720,
-   "live_liq_usd": 46985,
-   "live_chg24": -50.59
+   "live_vol_usd": 350144,
+   "live_liq_usd": 67095,
+   "live_chg24": -51.2
   },
   {
    "name": "Xeno inu",
@@ -1696,10 +1696,10 @@
     "chips": 7,
     "weighted": 6.15
    },
-   "live_mcap_usd": 1777823,
-   "live_vol_usd": 119883,
-   "live_liq_usd": 112838,
-   "live_chg24": -24.49
+   "live_mcap_usd": 1777895,
+   "live_vol_usd": 138849,
+   "live_liq_usd": 214420,
+   "live_chg24": -24.1
   },
   {
    "name": "Sakura",
@@ -1734,10 +1734,10 @@
     "chips": 6.5,
     "weighted": 5.18
    },
-   "live_mcap_usd": 5755,
-   "live_vol_usd": 52,
-   "live_liq_usd": 2986,
-   "live_chg24": 0,
+   "live_mcap_usd": 160733,
+   "live_vol_usd": 38531,
+   "live_liq_usd": 45694,
+   "live_chg24": -24.2,
    "signal": "🔥 多源共振"
   },
   {
@@ -2145,10 +2145,10 @@
     "weighted": 5.1
    },
    "image": "https://www.iconaves.com/token_icon_request/6720e9bb728dd5069f2246fb_1730210577.png",
-   "live_mcap_usd": 251706,
-   "live_vol_usd": 4568,
-   "live_liq_usd": 167555,
-   "live_chg24": -16.69
+   "live_mcap_usd": 251370,
+   "live_vol_usd": 8326,
+   "live_liq_usd": 566061,
+   "live_chg24": -16.9
   },
   {
    "name": "Market Maker",
@@ -2294,9 +2294,9 @@
    },
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreiervviqne5z2daki4l5ojt2lhkwzf7oyy4fngdieyi55jvx6vh4yi",
    "live_mcap_usd": 129990,
-   "live_vol_usd": 55430,
-   "live_liq_usd": 34218,
-   "live_chg24": -0.11
+   "live_vol_usd": 55352,
+   "live_liq_usd": 34188,
+   "live_chg24": -0.1
   },
   {
    "name": "Blood Client",
@@ -2310,10 +2310,10 @@
    "tier": "早期档（$120K–$500K）",
    "stars": 3,
    "verdict": "yellow",
-   "verdict_text": "等触发：叙事有真实技术底子，但首扫约$404K时1h已+189%、24h+436%，现价追高胜率差；等回踩企稳或放量站稳更高位再评估，不在急拉中接力。",
+   "verdict_text": "🟡等触发（2027-01-01 20:18复评维持）：市值约$166K略低于$180K–$230K回踩区、1h量约$3.9K偏弱；等缩量企稳且官网/GitHub持续更新，或放量站稳$550K再评估，跌破$150K且量萎缩放弃。",
    "narrative": "📖什么叙事\nSolana pump.fun盘，12-27晚创建。Blood Client是蹭Anomaly新系统编程语言Blood热度的真实技术项目：用Blood写的零RPC Solana客户端，直接从验证者网络拉区块并逐一校验签名，官网bloodclient.app与GitHub仓库blood-client/blood-client均可查，另有Blood编译到sBPF的AMM程序；创建者据公开拆解锁了10%供应90天、并用一半创建者费用回购。首扫市值约$404K，流动性约$48K，持有人674，1h量约$127K、1h+189%，24h量约$364K、24h+436%，属于技术叙事被资金快速定价的急拉段。筹码是主要扣分项：Top1约10.4%（与锁仓量级吻合）、主池约5.7%，Top10合计约40%，且公开拆解指出开盘同秒有12个钱包打包约39%供应，早期筹码集中、拉升后止盈抛压不可忽视。 12-31 20:18复评：市值约$256K、1h量约$2K、24h量约$181K、holders约910。\n\n📰具体来源\n未查到\n\n🔥热度\n见评分热度分 7，量能细节未查到。\n\n🔮预期\n未查到明确预期锚点，按纯热度处理。\n\n🐦推特挖掘证据\n未查到。\n\n🧩筹码分析\n见评分筹码分 4，大户细节未查到。",
    "expectation": "中等预期：赌Blood语言热度延续、Anomaly/Blood社区或Solana开发者圈转发背书，以及Blood AMM真正出现可用池子/交易量、创建者费用回购持续；无明确催化剂日期，若只是语言热度的一波映射，热度退潮后回撤会很快。",
-   "trigger": "回踩$180K–$230K缩量企稳、且官网/GitHub/X仍有持续更新再评估；或放量突破并站稳$550K上方、流动性同步增厚再看第二波。急拉中不追，跌破$150K且量能萎缩则放弃。",
+   "trigger": "🟡等触发（2027-01-01 20:18复评维持）：市值约$166K略低于$180K–$230K回踩区、1h量约$3.9K偏弱；等缩量企稳且官网/GitHub持续更新，或放量站稳$550K再评估，跌破$150K且量萎缩放弃。",
    "safety": {
     "status": "ok",
     "label": "Ave风险等级低：无增发/黑名单/外部调用，买/卖税0%，mint与freeze权限已撤销，卖出正常；但早期钱包打包与Top10约40%的筹码集中是主要风险，LP锁定口径各数据源不一致需留意"
@@ -2326,10 +2326,10 @@
     "weighted": 5.8
    },
    "image": "https://www.iconaves.com/ipfs/solana/SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump_888.webp",
-   "live_mcap_usd": 165972,
-   "live_vol_usd": 168288,
-   "live_liq_usd": 28545,
-   "live_chg24": -35.68
+   "live_mcap_usd": 166385,
+   "live_vol_usd": 229486,
+   "live_liq_usd": 32626,
+   "live_chg24": -35.0
   },
   {
    "name": "羊羊得亿",
@@ -2664,14 +2664,14 @@
    "stars": 3,
    "symbol": "AEON",
    "tier": "主档上沿（$500K–$5M）",
-   "trigger": "回踩 $3.8M–$4.0M 一周平台企稳不破、量能不枯再评估；或放量突破 14 日高点约 $5.7M 并站稳。现价在拉升后高位不追。",
+   "trigger": "🟡等触发（2027-01-01 20:18复评维持）：市值约$3.85M在$3.8M–$4.0M平台区内，但1h量仅约$172、24h量约$53K量能枯竭，未满足企稳+量不枯；等平台不破且量能回暖，或放量突破$5.7M再评估。",
    "verdict": "yellow",
-   "verdict_text": "等触发：真产品叙事、安全过关，但一周横盘后单日拉 31% 到 $4.99M 且量薄，位置不好，等回踩平台或放量突破确认。",
+   "verdict_text": "🟡等触发（2027-01-01 20:18复评维持）：市值约$3.85M在$3.8M–$4.0M平台区内，但1h量仅约$172、24h量约$53K量能枯竭，未满足企稳+量不枯；等平台不破且量能回暖，或放量突破$5.7M再评估。",
    "resonance": true,
-   "live_mcap_usd": 3851930,
-   "live_vol_usd": 52547,
-   "live_liq_usd": 502974,
-   "live_chg24": -7.04,
+   "live_mcap_usd": 3852100,
+   "live_vol_usd": 52621,
+   "live_liq_usd": 1120709,
+   "live_chg24": -7.2,
    "sources": [
     "X·@52hz_eth"
    ],
@@ -2954,8 +2954,8 @@
    "verdict": "yellow",
    "narrative": "📖什么叙事\n教皇 Leo XIV 身边出现一只白色松狮犬 Max，社区做成「200年来梵蒂冈第一只狗」的 meme。币 2026-12-27 新闻出来当天在 pump.fun 发射，dev 当场清仓，纯社区 CTO 盘，无官方关系。\n\n📰具体来源\nIl Giornale 2026-12-27 首报；CNN、AP、USA Today、People、国家地理跟进，梵蒂冈放出官方照片。⚠️ 梵蒂冈 2026-12-29 澄清：Max 不是教皇私人宠物，是教廷 household 在养，与秘鲁行程无关；教皇本人从未提过这个币，无任何背书。\n\n🔥热度\n市值约 $3.5M，24h 量约 $3.05M，持币约 12,148 人。FOMO 站内约 1,500 人持仓、约 1,000 篇观点、24h 净买入占比 60%。Bitrue Alpha 已上线 Max/USDT。\n\n🔮预期\n赌梵蒂冈再放 Max 照片、或周一去 Castel Gandolfo 的车队被拍到。教皇发推/抱狗出镜概率极低；Max 生日 6月19日太远。无新照片催化，热度自然衰减。\n\n🐦推特挖掘证据\n@maxpopedog 12.54万粉，置顶帖 551万浏览，但近期帖子只有 1.1万–6.4万浏览，粉丝与互动不匹配，有买粉嫌疑；主推手 Dr. Mickey 反复画「教皇会发推」的饼。反方多头证据：选币 @xuanbi6688 2026-12-31 约20小时前发合约喊「正规军、2027第一个10m+」，当晚连发3条 Max。\n\n🧩筹码分析\nTop20 持约 39%。三大集群合计约 6.15%（2026-12-31 23:07 CST 链上实测）：集群1 三钱包 2.61% 未动；集群2 主钱包 2.92%→2.47% 已减；集群3 两钱包 1.33%→1.07% 已减。喊单升温与大户减仓方向相反。税 0/0，mint/freeze 已撤销。",
    "expectation": "预期在教皇狗叙事被英文圈持续传播、动物 meme 赛道再起时冲更高市值；没有明确催化剂日期，属叙事扩散型预期，涨幅已提前兑现一大截。",
-   "trigger": "等回踩：12-30 20:18复评已放量站上$3M（现约$3.15M、1h量约$85.8K、24h约+108%）且GoPlus复核通过，但拉升后时机分低、现价不追。回踩$2.2M–$2.5M缩量企稳、holders不流失再评估；或站稳$3M后横盘消化再看。跌破$1.8M且量枯放弃。",
-   "verdict_text": "等触发：动物叙事+双群共振+真热度，但 24h 涨 11 倍的位置不追，等回踩。",
+   "trigger": "🟡等触发（2027-01-01 20:18复评维持）：市值约$1.88M已回落进$1.5M–$2.0M观察区、1h量约$35K，但24h -45%仍在砸盘后段，未见企稳结构；等该区低点不再下移+放量阳线确认才评估小仓C档，跌破$1.5M且量枯放弃。叙事已降级（非教皇私人宠物、无梵蒂冈背书）。",
+   "verdict_text": "🟡等触发（2027-01-01 20:18复评维持）：市值约$1.88M已回落进$1.5M–$2.0M观察区、1h量约$35K，但24h -45%仍在砸盘后段，未见企稳结构；等该区低点不再下移+放量阳线确认才评估小仓C档，跌破$1.5M且量枯放弃。叙事已降级（非教皇私人宠物、无梵蒂冈背书）。",
    "safety": {
     "label": "GoPlus复核通过（12-30每日复评）：mint/freeze权限均无，无转账税/hook；Ave风险分55",
     "status": "ok"
@@ -2976,14 +2976,14 @@
    "tier": "主档（$500K–$5M）",
    "resonance": false,
    "image": "https://www.iconaves.com/ipfs/solana/6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh_888_20261229160217.webp",
-   "live_mcap_usd": 1887847,
-   "live_vol_usd": 1677203,
-   "live_liq_usd": 128104,
+   "live_mcap_usd": 1881425,
+   "live_vol_usd": 2484979,
+   "live_liq_usd": 483656,
    "sources": [
     "X·@xuanbi6688"
    ],
    "signal": "🐦 X喊单",
-   "live_chg24": -44.75
+   "live_chg24": -44.8
   },
   {
    "stars": 2,
@@ -3181,10 +3181,10 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/base/0xb200000000000000000000bdb78b7b145fb15d7f_888.webp",
-   "live_mcap_usd": 878448,
-   "live_vol_usd": 123229,
-   "live_liq_usd": 179577,
-   "live_chg24": -22.94
+   "live_mcap_usd": 879551,
+   "live_vol_usd": 121347,
+   "live_liq_usd": 200164,
+   "live_chg24": -22.9
   },
   {
    "stars": 2,
@@ -3574,10 +3574,10 @@
    "tier": "早期档（$120K–$500K）",
    "resonance": true,
    "image": "https://www.iconaves.com/prod_ipfs/m/v1/bafkreicrrwntsw4nvpubf6hw4he3o5zaywwiopfunjlfmz5mi2lceikpom",
-   "live_mcap_usd": 313802,
-   "live_vol_usd": 56730,
-   "live_liq_usd": 23592,
-   "live_chg24": 0.0
+   "live_mcap_usd": 309667,
+   "live_vol_usd": 57214,
+   "live_liq_usd": 54089,
+   "live_chg24": 32.5
   },
   {
    "stars": 2,
@@ -3842,10 +3842,10 @@
    "tier": "主档（$500K–$5M）",
    "resonance": true,
    "image": "https://www.iconaves.com/ipfs/solana/EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump_888.webp",
-   "live_mcap_usd": 1490534,
-   "live_vol_usd": 231476,
-   "live_liq_usd": 116790,
-   "live_chg24": -18.51
+   "live_mcap_usd": 1494223,
+   "live_vol_usd": 275530,
+   "live_liq_usd": 180462,
+   "live_chg24": -18.3
   },
   {
    "stars": 1,
@@ -3945,6 +3945,6 @@
    "live_chg24": -8.67
   }
  ],
- "updated_at": "2027-01-01 18:40 CST",
+ "updated_at": "2027-01-01 20:18 CST",
  "price_updated_at": "2027-01-01 20:24 CST"
 }
